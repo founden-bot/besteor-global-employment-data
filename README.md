@@ -6,7 +6,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Quick links for teams hiring abroad in 2027
 
-- **2027 EOR Buyer Guides:** [Best EOR Providers 2027](https://besteor.co/blog/best-eor-providers-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **2027 EOR Buyer Guides:** [Best EOR Providers 2027](https://besteor.co/blog/best-eor-providers-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [How Much Does an EOR Cost in 2027](https://besteor.co/blog/eor-cost-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Live Price Board & Discounts:** [EOR Price Board (93 providers)](https://besteor.co/prices?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Active EOR Discounts & Reader Offers](https://besteor.co/eor-discounts?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Interactive Tools:** [2027 EOR Cost Calculator](https://besteor.co/tools/eor-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Multi-Country Coverage Checker](https://besteor.co/tools/eor-coverage-checker?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Get Matched & Compare Quotes](https://besteor.co/match?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Country Hiring Guides (139 markets):** [Germany](https://besteor.co/countries/germany?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [United Kingdom](https://besteor.co/countries/united-kingdom?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Canada](https://besteor.co/countries/canada?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Brazil](https://besteor.co/countries/brazil?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Poland](https://besteor.co/countries/poland?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Mexico](https://besteor.co/countries/mexico?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [France](https://besteor.co/countries/france?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Spain](https://besteor.co/countries/spain?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), and [131 more countries](https://besteor.co/countries?utm_source=github&utm_medium=repo&utm_campaign=open-dataset).
@@ -22,6 +22,8 @@ Query live EOR fees, country employer costs, and side-by-side provider compariso
 ## Files in this repository
 
 - `data/eor-providers.csv`: Published monthly EOR fees, employment model (owned-entity, hybrid, aggregator), deposits, setup/offboarding fees, visa sponsorship, contract minimums, and primary source URLs for all tracked providers.
+
+- `data/eor-country-employment.csv`: Statutory employer contribution rates, annual leave, minimum wage, probation/notice terms, and source URLs across 139 countries.
 
 For always-current live exports (CSV and JSON), download directly from [https://besteor.co/data](https://besteor.co/data?utm_source=github&utm_medium=repo&utm_campaign=open-dataset).
 
