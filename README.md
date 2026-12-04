@@ -30,3 +30,12 @@ For always-current live exports (CSV and JSON), download directly from [https://
 ## License & Attribution
 
 Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: **BestEOR.co** (https://besteor.co/data).
+
+### Multi-Country EOR Hiring Corridors
+- [Multi-Country Hiring Corridors Hub](https://besteor.co/hire-across)
+- [Hire Across Europe (DE, UK, FR, NL, ES, PL)](https://besteor.co/hire-across/europe)
+- [Hire Across Latin America (BR, MX, CO, AR)](https://besteor.co/hire-across/latin-america)
+- [Hire Across US, Canada, UK, and Ireland](https://besteor.co/hire-across/north-america-and-uk)
+- [Hire Across Asia-Pacific (SG, PH, AU, JP)](https://besteor.co/hire-across/apac)
+- [Hire Across DACH (DE, AT, CH)](https://besteor.co/hire-across/dach)
+- [Hire Across the Nordics (SE, NO, DK, FI)](https://besteor.co/hire-across/nordics)
