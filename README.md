@@ -1,0 +1,30 @@
+# BestEOR.co Open Global Employment & EOR Pricing Dataset (2027)
+
+Open, source-cited dataset covering **93 Employer of Record (EOR) providers** and **139 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
+
+## Quick links for teams hiring abroad in 2027
+
+- **2027 EOR Buyer Guides:** [Best EOR Providers 2027](https://besteor.co/blog/best-eor-providers-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **Live Price Board & Discounts:** [EOR Price Board (93 providers)](https://besteor.co/prices?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Active EOR Discounts & Reader Offers](https://besteor.co/eor-discounts?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **Interactive Tools:** [2027 EOR Cost Calculator](https://besteor.co/tools/eor-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Multi-Country Coverage Checker](https://besteor.co/tools/eor-coverage-checker?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Get Matched & Compare Quotes](https://besteor.co/match?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **Country Hiring Guides (139 markets):** [Germany](https://besteor.co/countries/germany?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [United Kingdom](https://besteor.co/countries/united-kingdom?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Canada](https://besteor.co/countries/canada?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Brazil](https://besteor.co/countries/brazil?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Poland](https://besteor.co/countries/poland?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Mexico](https://besteor.co/countries/mexico?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [France](https://besteor.co/countries/france?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), [Spain](https://besteor.co/countries/spain?utm_source=github&utm_medium=repo&utm_campaign=open-dataset), and [131 more countries](https://besteor.co/countries?utm_source=github&utm_medium=repo&utm_campaign=open-dataset).
+
+## Live MCP Server for AI Assistants (Claude, ChatGPT, Cursor)
+
+Query live EOR fees, country employer costs, and side-by-side provider comparisons directly from any MCP client:
+
+- **Endpoint:** `https://besteor.co/api/mcp` (Streamable HTTP, public, read-only, no API key required)
+- **Setup instructions & tool schema:** [https://besteor.co/mcp-server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **Tools:** `list_eor_providers`, `get_eor_provider`, `compare_eor_providers`, `get_country_employment_costs`, `match_eor_providers`, `estimate_eor_cost`
+
+## Files in this repository
+
+- `data/eor-providers.csv`: Published monthly EOR fees, employment model (owned-entity, hybrid, aggregator), deposits, setup/offboarding fees, visa sponsorship, contract minimums, and primary source URLs for all tracked providers.
+
+For always-current live exports (CSV and JSON), download directly from [https://besteor.co/data](https://besteor.co/data?utm_source=github&utm_medium=repo&utm_campaign=open-dataset).
+
+## License & Attribution
+
+Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: **BestEOR.co** (https://besteor.co/data).
