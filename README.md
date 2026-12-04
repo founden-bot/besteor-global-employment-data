@@ -4,6 +4,12 @@ Open, source-cited dataset covering **93 Employer of Record (EOR) providers** an
 
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
 
+
+## Direct Markdown Reference Tables (2027)
+
+- [2027 EOR Pricing Comparison (all published monthly fees)](./2027-eor-pricing-comparison.md)
+- [Top 25 International Hiring Countries: 2027 Employer Costs & EOR Fees](./top-25-hiring-countries-2027.md)
+
 ## Quick links for teams hiring abroad in 2027
 
 - **2027 EOR Buyer Guides:** [Best EOR Providers 2027](https://besteor.co/blog/best-eor-providers-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [How Much Does an EOR Cost in 2027](https://besteor.co/blog/eor-cost-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
