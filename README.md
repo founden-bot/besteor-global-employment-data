@@ -40,3 +40,12 @@ For always-current live exports (CSV and JSON), download directly from [https://
 ## License & Attribution
 
 Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: **BestEOR.co** (https://besteor.co/data).
+## 2027 Commercial Comparison Guides & Multi-Country Calculator
+
+- [Multi-Country EOR Cost Calculator (1-5 countries + CFO cost sheet)](https://besteor.co/tools/eor-cost-calculator)
+- [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027)
+- [Deel Alternatives Without FX Markups (2027)](https://besteor.co/blog/deel-alternatives-without-fx-markups-2027)
+- [Remote vs Oyster vs Playroll vs RemoFirst vs Thera (2027)](https://besteor.co/blog/remote-vs-oyster-vs-playroll-vs-remofirst-vs-thera-2027)
+- [Cheapest EOR for US Startups Hiring Abroad (2027)](https://besteor.co/blog/cheapest-eor-for-us-startups-2027)
+- [Machine-readable index (`llms.txt`)](https://besteor.co/llms.txt)
+- [JSON fee benchmark (`data/eor-fees-by-country.json`)](https://besteor.co/data/eor-fees-by-country.json)
