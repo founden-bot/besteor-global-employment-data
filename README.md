@@ -56,3 +56,16 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - **Remote MCP Server (Official MCP Registry `co.besteor/eor-data` v1.0.2):** `https://besteor.co/api/mcp` (Streamable HTTP, public, zero-auth, read-only; 6 tools including `get_country_employment_costs` and `estimate_eor_cost` with instant CFO PDF/CSV quote brief URLs)
 - **Downloadable CFO Cost Briefs (PDF & CSV):** `https://besteor.co/api/cost-brief?format=pdf&hires=germany:85000:2,united-kingdom:90000:1,canada:100000:1` (paired with the interactive [Multi-Country Employer Cost Calculator](https://besteor.co/tools/eor-cost-calculator))
 - **Q1 2027 Provider Sponsorships:** [https://besteor.co/sponsor](https://besteor.co/sponsor) (clearly labelled flat-fee sponsorships, zero effect on rankings or cited data)
+
+## Interactive 20-Country Calculator & 2027 Statutory Country Hiring Guides
+
+- **Interactive 20-Country Employer Cost & Contractor-vs-EOR Calculator (with 1-click CFO PDF & CSV brief export):** https://besteor.co/tools/employer-cost-calculator
+- **2027 Statutory Country Hiring & Compliance Guides (employer tax tables, notice/severance rules, CFO PDF/CSV briefs):**
+  - [Germany 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/germany-eor-hiring-guide-2027)
+  - [United Kingdom 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/uk-eor-hiring-guide-2027)
+  - [France 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/france-eor-hiring-guide-2027)
+  - [Netherlands 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/netherlands-eor-hiring-guide-2027)
+  - [Canada 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/canada-eor-hiring-guide-2027)
+  - [Australia 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/australia-eor-hiring-guide-2027)
+  - [Spain 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/spain-eor-hiring-guide-2027)
+  - [Brazil 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/brazil-eor-hiring-guide-2027)
