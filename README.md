@@ -68,3 +68,17 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
   - [Australia 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/australia-eor-hiring-guide-2027)
   - [Spain 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/spain-eor-hiring-guide-2027)
   - [Brazil 2027 EOR Hiring & Compliance Guide](https://besteor.co/blog/brazil-eor-hiring-guide-2027)
+
+## Interactive CFO Tools & Global Hiring Playbooks (2027)
+
+- **Entity vs. EOR Break-Even Calculator (1 to 50 Hires, 16 Countries)**: https://besteor.co/tools/entity-vs-eor-breakeven (PDF/CSV reports via `/api/breakeven-brief` and MCP tool `compare_entity_vs_eor`)
+- **20-Country Employer Cost & Contractor-vs-EOR Calculator**: https://besteor.co/tools/employer-cost-calculator (instant CFO PDF/CSV briefs via `/api/cost-brief`)
+- **8 Deep Editorial CFO Global Hiring Playbooks**: https://besteor.co/playbooks
+  - [Entity Setup vs. EOR Break-Even by Headcount](https://besteor.co/playbooks/entity-setup-vs-eor-breakeven)
+  - [Contractor Misclassification Risk in the EU, UK, and LATAM](https://besteor.co/playbooks/contractor-misclassification-eu-uk-latam)
+  - [Switching EOR Providers Mid-Year Without Payroll Disruption](https://besteor.co/playbooks/switching-eor-providers-mid-year)
+  - [13th-Month Pay & Statutory Benefits Mandates](https://besteor.co/playbooks/thirteenth-month-statutory-benefits-mandates)
+  - [Granting Equity & ESOPs Under an EOR](https://besteor.co/playbooks/granting-equity-esop-under-eor)
+  - [Remote Engineer IP Assignment & Invention Protection](https://besteor.co/playbooks/remote-engineer-ip-assignment-protection)
+  - [SOC 2, ISO 27001 & GDPR Payroll Security Audit](https://besteor.co/playbooks/soc2-gdpr-payroll-security-audit)
+  - [Series A & B Global Hiring Budget Model](https://besteor.co/playbooks/series-a-b-global-hiring-budget-model)
