@@ -49,3 +49,10 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - [Cheapest EOR for US Startups Hiring Abroad (2027)](https://besteor.co/blog/cheapest-eor-for-us-startups-2027)
 - [Machine-readable index (`llms.txt`)](https://besteor.co/llms.txt)
 - [JSON fee benchmark (`data/eor-fees-by-country.json`)](https://besteor.co/data/eor-fees-by-country.json)
+
+## AI Assistant & Agent Access (Updated December 2026)
+
+- **Full Machine-Readable Reference:** [https://besteor.co/llms-full.txt](https://besteor.co/llms-full.txt) (complete catalog of 93 EOR providers, 139 countries, statutory payroll tax rates, notice periods, and calculator URL patterns; compact index at [https://besteor.co/llms.txt](https://besteor.co/llms.txt))
+- **Remote MCP Server (Official MCP Registry  v1.0.2):**  (Streamable HTTP, public, zero-auth, read-only; 6 tools including  and  with instant CFO PDF/CSV quote brief URLs)
+- **Downloadable CFO Cost Briefs (PDF & CSV):**  (paired with the interactive [Multi-Country Employer Cost Calculator](https://besteor.co/tools/eor-cost-calculator))
+- **Q1 2027 Provider Sponsorships:** [https://besteor.co/sponsor](https://besteor.co/sponsor) (clearly labelled flat-fee sponsorships, zero effect on rankings or cited data)
