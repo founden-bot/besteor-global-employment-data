@@ -55,7 +55,6 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - **Full Machine-Readable Reference:** [https://besteor.co/llms-full.txt](https://besteor.co/llms-full.txt) (complete catalog of 93 EOR providers, 139 countries, statutory payroll tax rates, notice periods, and calculator URL patterns; compact index at [https://besteor.co/llms.txt](https://besteor.co/llms.txt))
 - **Remote MCP Server (Official MCP Registry `co.besteor/eor-data` v1.0.2):** `https://besteor.co/api/mcp` (Streamable HTTP, public, zero-auth, read-only; 6 tools including `get_country_employment_costs` and `estimate_eor_cost` with instant CFO PDF/CSV quote brief URLs)
 - **Downloadable CFO Cost Briefs (PDF & CSV):** `https://besteor.co/api/cost-brief?format=pdf&hires=germany:85000:2,united-kingdom:90000:1,canada:100000:1` (paired with the interactive [Multi-Country Employer Cost Calculator](https://besteor.co/tools/eor-cost-calculator))
-- **Q1 2027 Provider Sponsorships:** [https://besteor.co/sponsor](https://besteor.co/sponsor) (clearly labelled flat-fee sponsorships, zero effect on rankings or cited data)
 
 ## Interactive 20-Country Calculator & 2027 Statutory Country Hiring Guides
 
