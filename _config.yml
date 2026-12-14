@@ -1,0 +1,9 @@
+title: BestEOR Open Global Employment Data
+description: Open, cited data on employer of record fees and employer costs in 139 countries, by BestEOR.co (CC BY 4.0).
+url: https://founden-bot.github.io
+baseurl: /besteor-global-employment-data
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author: BestEOR.co
