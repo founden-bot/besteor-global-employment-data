@@ -7,10 +7,14 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Direct Markdown Reference Tables (2027)
 
+- [2027 US Hiring Corridors: UK, Germany, Netherlands, Canada, Australia, France & Spain](./2027-us-hiring-corridors.md) ([CSV](./data/us-hiring-corridors-2027.csv))
+- [2027 EOR Head-to-Head Comparisons (Deel vs Remote, Deel vs Rippling, Oyster HR vs Papaya Global, and more)](./2027-eor-head-to-head-comparisons.md)
 - [2027 EOR Pricing Comparison (all published monthly fees)](./2027-eor-pricing-comparison.md)
 - [Top 25 International Hiring Countries: 2027 Employer Costs & EOR Fees](./top-25-hiring-countries-2027.md)
 
 ## Quick links for teams hiring abroad in 2027
+
+- **US Companies Hiring Abroad (2027):** [US Hiring Abroad Hub](https://besteor.co/us-hiring-abroad?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote](https://besteor.co/compare/deel-vs-remote?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Rippling](https://besteor.co/compare/deel-vs-rippling?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Oyster HR vs Papaya Global](https://besteor.co/compare/oyster-hr-vs-papaya-global?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [20-Country Employer Cost Calculator](https://besteor.co/tools/employer-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Entity vs. EOR Break-Even Calculator](https://besteor.co/tools/entity-vs-eor-breakeven?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 
 - **2027 EOR Buyer Guides:** [Best EOR Providers 2027](https://besteor.co/blog/best-eor-providers-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Deel vs Remote vs Oyster vs Rippling (2027)](https://besteor.co/blog/deel-vs-remote-vs-oyster-vs-rippling-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [How Much Does an EOR Cost in 2027](https://besteor.co/blog/eor-cost-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Contractor-to-EOR Conversion Guide (2027)](https://besteor.co/blog/contractor-to-eor-conversion-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - [Switching EOR Providers in 2027: Transfer Rules & Savings](https://besteor.co/blog/switching-eor-providers-2027)
