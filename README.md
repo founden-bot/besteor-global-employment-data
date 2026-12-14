@@ -7,6 +7,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Direct Markdown Reference Tables (2027)
 
+- [Country-specific EOR fees for 30 markets](https://founden-bot.github.io/besteor-global-employment-data/countries/) ([218 observations](./study/observations.csv), [replication files](./study/))
 - [2027 US Hiring Corridors: UK, Germany, Netherlands, Canada, Australia, France & Spain](./2027-us-hiring-corridors.md) ([CSV](./data/us-hiring-corridors-2027.csv))
 - [2027 EOR Head-to-Head Comparisons (Deel vs Remote, Deel vs Rippling, Oyster HR vs Papaya Global, and more)](./2027-eor-head-to-head-comparisons.md)
 - [2027 EOR Pricing Comparison (all published monthly fees)](./2027-eor-pricing-comparison.md)

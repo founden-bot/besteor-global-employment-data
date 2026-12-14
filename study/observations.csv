@@ -1,0 +1,219 @@
+country,iso2,market,provider,provider_key,monthly_usd,annualized_usd,qualification,commitment_monthly_usd,source_url,checked_utc,figure_url
+Argentina,AR,argentina,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-argentina,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.argentina
+Argentina,AR,argentina,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/argentina,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.argentina
+Argentina,AR,argentina,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/argentina/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.argentina
+Argentina,AR,argentina,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/argentina/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.argentina
+Argentina,AR,argentina,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/argentina/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.argentina
+Argentina,AR,argentina,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/argentina,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.argentina
+Argentina,AR,argentina,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/argentina,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.argentina
+Australia,AU,australia,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-australia,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.australia
+Australia,AU,australia,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/australia,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.australia
+Australia,AU,australia,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/australia/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.australia
+Australia,AU,australia,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/australia/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.australia
+Australia,AU,australia,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/australia/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.australia
+Australia,AU,australia,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/australia,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.australia
+Australia,AU,australia,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/australia,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.australia
+Australia,AU,australia,Toku,toku,599,7188,Starting fee,,https://www.toku.com/resources/employer-of-record-australia,2026-12-14,https://besteor.co/data/figures/provider.toku.fee.australia
+Brazil,BR,brazil,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-brazil,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.brazil
+Brazil,BR,brazil,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/brazil,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.brazil
+Brazil,BR,brazil,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/brazil/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.brazil
+Brazil,BR,brazil,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/brazil/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.brazil
+Brazil,BR,brazil,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/brazil/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.brazil
+Brazil,BR,brazil,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/brazil/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.brazil
+Brazil,BR,brazil,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/brazil,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.brazil
+Brazil,BR,brazil,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/brazil,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.brazil
+Canada,CA,canada,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-canada,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.canada
+Canada,CA,canada,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/canada,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.canada
+Canada,CA,canada,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/canada/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.canada
+Canada,CA,canada,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/canada/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.canada
+Canada,CA,canada,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/canada/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.canada
+Canada,CA,canada,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/canada,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.canada
+Canada,CA,canada,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/canada,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.canada
+China,CN,china,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-china,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.china
+China,CN,china,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/china,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.china
+China,CN,china,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/china/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.china
+China,CN,china,Gini Talent,gini-talent,429,5148,Listed fee,,https://ginitalent.com/employer-of-record/china/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.china
+China,CN,china,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/china/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.china
+China,CN,china,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/china,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.china
+China,CN,china,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/china,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.china
+Colombia,CO,colombia,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-colombia,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.colombia
+Colombia,CO,colombia,Skuad (Payoneer),skuad,309,3708,Volume discount,259,https://www.skuad.io/employer-of-record/colombia,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.colombia
+Colombia,CO,colombia,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/colombia/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.colombia
+Colombia,CO,colombia,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/colombia/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.colombia
+Colombia,CO,colombia,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/colombia/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.colombia
+Colombia,CO,colombia,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/colombia/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.colombia
+Colombia,CO,colombia,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/colombia,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.colombia
+Colombia,CO,colombia,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/colombia,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.colombia
+Costa Rica,CR,costa-rica,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-costa-rica,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.costa-rica
+Costa Rica,CR,costa-rica,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/costa-rica,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.costa-rica
+Costa Rica,CR,costa-rica,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/costa-rica/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.costa-rica
+Costa Rica,CR,costa-rica,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/costa-rica/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.costa-rica
+Costa Rica,CR,costa-rica,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/costa-rica/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.costa-rica
+Costa Rica,CR,costa-rica,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/costa-rica,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.costa-rica
+Costa Rica,CR,costa-rica,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/costa-rica,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.costa-rica
+Egypt,EG,egypt,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-egypt,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.egypt
+Egypt,EG,egypt,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/egypt,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.egypt
+Egypt,EG,egypt,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/egypt/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.egypt
+Egypt,EG,egypt,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/egypt/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.egypt
+Egypt,EG,egypt,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/egypt/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.egypt
+Egypt,EG,egypt,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/egypt,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.egypt
+Egypt,EG,egypt,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/egypt,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.egypt
+France,FR,france,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-france,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.france
+France,FR,france,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/france/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.france
+France,FR,france,Skuad (Payoneer),skuad,499,5988,Volume discount,449,https://www.skuad.io/employer-of-record/france,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.france
+France,FR,france,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/france/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.france
+France,FR,france,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/france,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.france
+France,FR,france,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/france,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.france
+France,FR,france,Toku,toku,599,7188,Starting fee,,https://www.toku.com/resources/employer-of-record-france,2026-12-14,https://besteor.co/data/figures/provider.toku.fee.france
+France,FR,france,Gini Talent,gini-talent,649,7788,Listed fee,,https://ginitalent.com/employer-of-record/france/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.france
+Germany,DE,germany,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-germany,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.germany
+Germany,DE,germany,Skuad (Payoneer),skuad,349,4188,Volume discount,299,https://www.skuad.io/employer-of-record/germany,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.germany
+Germany,DE,germany,Gini Talent,gini-talent,449,5388,Listed fee,,https://ginitalent.com/employer-of-record/germany/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.germany
+Germany,DE,germany,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/germany/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.germany
+Germany,DE,germany,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/germany/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.germany
+Germany,DE,germany,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/germany,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.germany
+Germany,DE,germany,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/germany,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.germany
+Indonesia,ID,indonesia,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-indonesia,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.indonesia
+Indonesia,ID,indonesia,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/indonesia,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.indonesia
+Indonesia,ID,indonesia,Asanify,asanify,299,3588,Starting fee,,https://asanify.com/global-employer-of-record/indonesia/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.indonesia
+Indonesia,ID,indonesia,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/indonesia/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.indonesia
+Indonesia,ID,indonesia,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/indonesia/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.indonesia
+Indonesia,ID,indonesia,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/indonesia,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.indonesia
+Indonesia,ID,indonesia,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/indonesia,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.indonesia
+Ireland,IE,ireland,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-ireland,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.ireland
+Ireland,IE,ireland,Skuad (Payoneer),skuad,349,4188,Volume discount,299,https://www.skuad.io/employer-of-record/ireland,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.ireland
+Ireland,IE,ireland,Gini Talent,gini-talent,449,5388,Listed fee,,https://ginitalent.com/employer-of-record/ireland/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.ireland
+Ireland,IE,ireland,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/ireland/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.ireland
+Ireland,IE,ireland,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/ireland/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.ireland
+Ireland,IE,ireland,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/ireland,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.ireland
+Ireland,IE,ireland,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/ireland,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.ireland
+Japan,JP,japan,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-japan,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.japan
+Japan,JP,japan,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/japan/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.japan
+Japan,JP,japan,Skuad (Payoneer),skuad,499,5988,Volume discount,449,https://www.skuad.io/employer-of-record/japan,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.japan
+Japan,JP,japan,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/japan/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.japan
+Japan,JP,japan,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/japan,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.japan
+Japan,JP,japan,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/japan,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.japan
+Malaysia,MY,malaysia,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-malaysia,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.malaysia
+Malaysia,MY,malaysia,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/malaysia,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.malaysia
+Malaysia,MY,malaysia,Asanify,asanify,299,3588,Starting fee,,https://asanify.com/global-employer-of-record/malaysia/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.malaysia
+Malaysia,MY,malaysia,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/malaysia/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.malaysia
+Malaysia,MY,malaysia,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/malaysia/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.malaysia
+Malaysia,MY,malaysia,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/malaysia,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.malaysia
+Malaysia,MY,malaysia,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/malaysia,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.malaysia
+Mexico,MX,mexico,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-mexico,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.mexico
+Mexico,MX,mexico,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/mexico,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.mexico
+Mexico,MX,mexico,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/mexico/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.mexico
+Mexico,MX,mexico,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/mexico/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.mexico
+Mexico,MX,mexico,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/mexico/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.mexico
+Mexico,MX,mexico,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/mexico/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.mexico
+Mexico,MX,mexico,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/mexico,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.mexico
+Mexico,MX,mexico,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/mexico,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.mexico
+Netherlands,NL,netherlands,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-netherland,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.netherlands
+Netherlands,NL,netherlands,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/netherlands,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.netherlands
+Netherlands,NL,netherlands,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/netherlands/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.netherlands
+Netherlands,NL,netherlands,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/netherlands/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.netherlands
+Netherlands,NL,netherlands,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/netherlands/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.netherlands
+Netherlands,NL,netherlands,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/netherlands,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.netherlands
+Netherlands,NL,netherlands,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/netherlands,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.netherlands
+Nigeria,NG,nigeria,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-nigeria,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.nigeria
+Nigeria,NG,nigeria,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/nigeria,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.nigeria
+Nigeria,NG,nigeria,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/nigeria/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.nigeria
+Nigeria,NG,nigeria,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/nigeria/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.nigeria
+Nigeria,NG,nigeria,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/nigeria/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.nigeria
+Nigeria,NG,nigeria,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/nigeria,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.nigeria
+Nigeria,NG,nigeria,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/nigeria,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.nigeria
+Philippines,PH,philippines,Asanify,asanify,199,2388,Starting fee,,https://asanify.com/global-employer-of-record/philippines/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.philippines
+Philippines,PH,philippines,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-philippines,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.philippines
+Philippines,PH,philippines,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/philippines,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.philippines
+Philippines,PH,philippines,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/philippines/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.philippines
+Philippines,PH,philippines,KMC Solutions,kmc-solutions,349,4188,Scope dependent,,https://kmc.solutions/teams/employer-of-record,2026-12-14,https://besteor.co/data/figures/provider.kmc-solutions.fee.philippines
+Philippines,PH,philippines,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/philippines/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.philippines
+Philippines,PH,philippines,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/philippines,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.philippines
+Philippines,PH,philippines,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/philippines,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.philippines
+Philippines,PH,philippines,Toku,toku,599,7188,Starting fee,,https://www.toku.com/resources/employer-of-record-philippines,2026-12-14,https://besteor.co/data/figures/provider.toku.fee.philippines
+Poland,PL,poland,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-poland,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.poland
+Poland,PL,poland,Skuad (Payoneer),skuad,349,4188,Volume discount,299,https://www.skuad.io/employer-of-record/poland,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.poland
+Poland,PL,poland,Gini Talent,gini-talent,449,5388,Listed fee,,https://ginitalent.com/employer-of-record/poland/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.poland
+Poland,PL,poland,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/poland/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.poland
+Poland,PL,poland,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/poland/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.poland
+Poland,PL,poland,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/poland,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.poland
+Poland,PL,poland,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/poland,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.poland
+Romania,RO,romania,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-romania,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.romania
+Romania,RO,romania,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/romania,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.romania
+Romania,RO,romania,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/romania/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.romania
+Romania,RO,romania,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/romania/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.romania
+Romania,RO,romania,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/romania/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.romania
+Romania,RO,romania,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/romania,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.romania
+Romania,RO,romania,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/romania,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.romania
+Singapore,SG,singapore,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-singapore,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.singapore
+Singapore,SG,singapore,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/singapore,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.singapore
+Singapore,SG,singapore,Asanify,asanify,299,3588,Starting fee,,https://asanify.com/global-employer-of-record/singapore/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.singapore
+Singapore,SG,singapore,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/singapore/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.singapore
+Singapore,SG,singapore,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/singapore/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.singapore
+Singapore,SG,singapore,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/singapore,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.singapore
+Singapore,SG,singapore,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/singapore,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.singapore
+South Korea,KR,south-korea,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-south-korea,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.south-korea
+South Korea,KR,south-korea,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/south-korea/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.south-korea
+South Korea,KR,south-korea,Skuad (Payoneer),skuad,449,5388,Volume discount,399,https://www.skuad.io/employer-of-record/south-korea,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.south-korea
+South Korea,KR,south-korea,Gini Talent,gini-talent,549,6588,Listed fee,,https://ginitalent.com/employer-of-record/south-korea/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.south-korea
+South Korea,KR,south-korea,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/south-korea/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.south-korea
+South Korea,KR,south-korea,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/south-korea,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.south-korea
+South Korea,KR,south-korea,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/south-korea,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.south-korea
+Spain,ES,spain,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-spain,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.spain
+Spain,ES,spain,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/spain,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.spain
+Spain,ES,spain,Gini Talent,gini-talent,399,4788,Listed fee,,https://ginitalent.com/employer-of-record/spain/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.spain
+Spain,ES,spain,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/spain/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.spain
+Spain,ES,spain,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/spain/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.spain
+Spain,ES,spain,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/spain,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.spain
+Spain,ES,spain,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/spain,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.spain
+Thailand,TH,thailand,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-thailand,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.thailand
+Thailand,TH,thailand,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/thailand,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.thailand
+Thailand,TH,thailand,Asanify,asanify,299,3588,Starting fee,,https://asanify.com/global-employer-of-record/thailand/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.thailand
+Thailand,TH,thailand,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/thailand/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.thailand
+Thailand,TH,thailand,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/thailand/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.thailand
+Thailand,TH,thailand,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/thailand,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.thailand
+Thailand,TH,thailand,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/thailand,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.thailand
+Turkey,TR,turkey,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-turkey,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.turkey
+Turkey,TR,turkey,Gini Talent,gini-talent,249,2988,Listed fee,,https://ginitalent.com/employer-of-record/turkey/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.turkey
+Turkey,TR,turkey,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/turkey,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.turkey
+Turkey,TR,turkey,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/turkey/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.turkey
+Turkey,TR,turkey,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/turkey/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.turkey
+Turkey,TR,turkey,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/turkey,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.turkey
+Turkey,TR,turkey,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/turkiye,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.turkey
+United Arab Emirates,AE,united-arab-emirates,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-uae,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Skuad (Payoneer),skuad,349,4188,Volume discount,299,https://www.skuad.io/employer-of-record/united-arab-emirates,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/united-arab-emirates/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Gini Talent,gini-talent,499,5988,Listed fee,,https://ginitalent.com/employer-of-record/united-arab-emirates/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/united-arab-emirates/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/united-arab-emirates,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.united-arab-emirates
+United Arab Emirates,AE,united-arab-emirates,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/united-arab-emirates,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.united-arab-emirates
+United Kingdom,GB,united-kingdom,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-uk,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.united-kingdom
+United Kingdom,GB,united-kingdom,RemotePeople (formerly Horizons),remote-people,199,2388,Starting fee,,https://remotepeople.com/countries/united-kingdom/employer-of-record/,2026-12-14,https://besteor.co/data/figures/provider.remote-people.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Skuad (Payoneer),skuad,299,3588,Volume discount,249,https://www.skuad.io/employer-of-record/united-kingdom,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/united-kingdom/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/united-kingdom/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/the-united-kingdom/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/united-kingdom,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/united-kingdom,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.united-kingdom
+United Kingdom,GB,united-kingdom,Toku,toku,599,7188,Starting fee,,https://www.toku.com/resources/employer-of-record-uk,2026-12-14,https://besteor.co/data/figures/provider.toku.fee.united-kingdom
+United States,US,united-states,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-usa,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.united-states
+United States,US,united-states,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/united-states,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.united-states
+United States,US,united-states,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/united-states/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.united-states
+United States,US,united-states,Asanify,asanify,499,5988,Starting fee,,https://asanify.com/global-employer-of-record/united-states/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.united-states
+United States,US,united-states,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/united-states/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.united-states
+United States,US,united-states,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/united-states,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.united-states
+United States,US,united-states,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/united-states,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.united-states
+Uruguay,UY,uruguay,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-uruguay,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.uruguay
+Uruguay,UY,uruguay,Employ Latam,employ-latam,349,4188,Starting fee,,https://employlatam.com/countries/uruguay/,2026-12-14,https://besteor.co/data/figures/provider.employ-latam.fee.uruguay
+Uruguay,UY,uruguay,Asanify,asanify,399,4788,Starting fee,,https://asanify.com/global-employer-of-record/uruguay/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.uruguay
+Uruguay,UY,uruguay,Skuad (Payoneer),skuad,549,6588,Volume discount,499,https://www.skuad.io/employer-of-record/uruguay,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.uruguay
+Uruguay,UY,uruguay,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/uruguay/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.uruguay
+Uruguay,UY,uruguay,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/uruguay,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.uruguay
+Uruguay,UY,uruguay,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/uruguay,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.uruguay
+Vietnam,VN,vietnam,Gloroots,gloroots,199,2388,Starting fee,,https://www.gloroots.com/country-explorer/employer-of-record-vietnam,2026-12-14,https://besteor.co/data/figures/provider.gloroots.fee.vietnam
+Vietnam,VN,vietnam,Skuad (Payoneer),skuad,249,2988,Volume discount,199,https://www.skuad.io/employer-of-record/vietnam,2026-12-14,https://besteor.co/data/figures/provider.skuad.fee.vietnam
+Vietnam,VN,vietnam,Asanify,asanify,299,3588,Starting fee,,https://asanify.com/global-employer-of-record/viet-nam/,2026-12-14,https://besteor.co/data/figures/provider.asanify.fee.vietnam
+Vietnam,VN,vietnam,Gini Talent,gini-talent,349,4188,Listed fee,,https://ginitalent.com/employer-of-record/vietnam/,2026-12-14,https://besteor.co/data/figures/provider.gini-talent.fee.vietnam
+Vietnam,VN,vietnam,Deel,deel,599,7188,Starting fee,,https://www.deel.com/hiring/employees/vietnam/,2026-12-14,https://besteor.co/data/figures/provider.deel.fee.vietnam
+Vietnam,VN,vietnam,Remote,remote,599,7188,Annual contract,,https://remote.com/country-explorer/vietnam,2026-12-14,https://besteor.co/data/figures/provider.remote.fee.vietnam
+Vietnam,VN,vietnam,Teamed,teamed,599,7188,Starting fee,,https://www.teamed.global/country-hiring-guides/vietnam,2026-12-14,https://besteor.co/data/figures/provider.teamed.fee.vietnam

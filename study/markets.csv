@@ -1,0 +1,31 @@
+country,iso2,market,observations,min_usd,median_usd,max_usd,annual_median_usd,staggered_hires_usd,country_url
+Argentina,AR,argentina,7,199,399,599,4788,8379,https://besteor.co/countries/argentina
+Australia,AU,australia,8,199,549.0,599,6588,11529,https://besteor.co/countries/australia
+Brazil,BR,brazil,8,199,374.0,599,4488,7854,https://besteor.co/countries/brazil
+Canada,CA,canada,7,199,499,599,5988,10479,https://besteor.co/countries/canada
+China,CN,china,7,199,429,599,5148,9009,https://besteor.co/countries/china
+Colombia,CO,colombia,8,199,399.0,599,4788,8379,https://besteor.co/countries/colombia
+Costa Rica,CR,costa-rica,7,199,399,599,4788,8379,https://besteor.co/countries/costa-rica
+Egypt,EG,egypt,7,199,399,599,4788,8379,https://besteor.co/countries/egypt
+France,FR,france,8,199,599.0,649,7188,12579,https://besteor.co/countries/france
+Germany,DE,germany,7,199,499,599,5988,10479,https://besteor.co/countries/germany
+Indonesia,ID,indonesia,7,199,349,599,4188,7329,https://besteor.co/countries/indonesia
+Ireland,IE,ireland,7,199,499,599,5988,10479,https://besteor.co/countries/ireland
+Japan,JP,japan,6,199,549.0,599,6588,11529,https://besteor.co/countries/japan
+Malaysia,MY,malaysia,7,199,349,599,4188,7329,https://besteor.co/countries/malaysia
+Mexico,MX,mexico,8,199,399.0,599,4788,8379,https://besteor.co/countries/mexico
+Netherlands,NL,netherlands,7,199,499,599,5988,10479,https://besteor.co/countries/netherlands
+Nigeria,NG,nigeria,7,199,399,599,4788,8379,https://besteor.co/countries/nigeria
+Philippines,PH,philippines,9,199,349,599,4188,7329,https://besteor.co/countries/philippines
+Poland,PL,poland,7,199,499,599,5988,10479,https://besteor.co/countries/poland
+Romania,RO,romania,7,199,499,599,5988,10479,https://besteor.co/countries/romania
+Singapore,SG,singapore,7,199,349,599,4188,7329,https://besteor.co/countries/singapore
+South Korea,KR,south-korea,7,199,549,599,6588,11529,https://besteor.co/countries/south-korea
+Spain,ES,spain,7,199,499,599,5988,10479,https://besteor.co/countries/spain
+Thailand,TH,thailand,7,199,349,599,4188,7329,https://besteor.co/countries/thailand
+Turkey,TR,turkey,7,199,499,599,5988,10479,https://besteor.co/countries/turkey
+United Arab Emirates,AE,united-arab-emirates,7,199,499,599,5988,10479,https://besteor.co/countries/united-arab-emirates
+United Kingdom,GB,united-kingdom,9,199,499,599,5988,10479,https://besteor.co/countries/united-kingdom
+United States,US,united-states,7,199,499,599,5988,10479,https://besteor.co/countries/united-states
+Uruguay,UY,uruguay,7,199,549,599,6588,11529,https://besteor.co/countries/uruguay
+Vietnam,VN,vietnam,7,199,349,599,4188,7329,https://besteor.co/countries/vietnam
