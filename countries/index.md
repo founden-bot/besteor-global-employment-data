@@ -7,6 +7,8 @@ description: "Compare 218 locally advertised EOR fees for one full-year hire or 
 
 How much of a provider’s advertised fee depends on the country? We found a price on a local page for each of five providers in all 30 markets. Four showed the same headline fee across the sample. Skuad published seven different volume-based prices, from $249 to $549. That represents a **$3,600 annual difference** between the lowest and highest advertised rates for the same provider.
 
+For Belgium, Denmark, Finland, Italy, Norway, Portugal, Sweden and Switzerland, see the separate [European budget supplement](../europe/).
+
 ## Compare hiring plans
 
 Choose a country for the providers, contract conditions, source records and a local quote checklist. The single-hire column covers January through December. The three-hire column assumes one January, one July and one October start, or 21 active months in total. Both use the local median monthly service fee in USD.
