@@ -38,6 +38,10 @@ For a team adding one employee in January, one in July and one in October, the s
 
 A full-year contract can change that calculation. [Skuad’s page for Japan](https://besteor.co/data/figures/provider.skuad.fee.japan) lists $499 a month subject to volume and $449 with a 12-month commitment. For an October start, three active months at the first rate would cost $1,497. The full commitment totals $5,388, including the nine months after December. Ask whether the lower rate is available for one hire and whether a departing employee can be replaced under the same commitment.
 
+## Why the live list includes another price
+
+On 15 December, after the [14 December study](https://doi.org/10.5281/zenodo.25216681) closed, we confirmed [Gini Talent’s Japan fee](https://besteor.co/data/figures/provider.gini-talent.fee.japan) of $599 per month on the provider’s Chinese-language page. The English URL we checked for the study showed an article about Japanese companies hiring overseas. The table and calculations above use the six prices in the original sample.
+
 ## A question for your quote
 
 Ask for the monthly invoice in yen and your funding currency. Request separate amounts for bonus processing, year-end adjustments and the cost of closing the payroll account.
