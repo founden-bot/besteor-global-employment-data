@@ -88,3 +88,12 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
   - [Remote Engineer IP Assignment & Invention Protection](https://besteor.co/playbooks/remote-engineer-ip-assignment-protection)
   - [SOC 2, ISO 27001 & GDPR Payroll Security Audit](https://besteor.co/playbooks/soc2-gdpr-payroll-security-audit)
   - [Series A & B Global Hiring Budget Model](https://besteor.co/playbooks/series-a-b-global-hiring-budget-model)
+
+## Q1 2027 Expansion: Hidden-Fees Audit, 16-Country Benchmarks & Agent Discovery (Updated December 19, 2026)
+
+- **2027 Cheapest EOR With No Hidden Fees Audit:** [Markdown Benchmark](./2027-cheapest-eor-no-hidden-fees.md) | [Full Cited Guide on BestEOR.co](https://besteor.co/blog/cheapest-employer-of-record-no-hidden-fees-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **16-Country Q1 2027 Employer Tax & EOR Cost Summary Table:** [Markdown Benchmark](./2027-country-hiring-guides.md) (adds [Philippines](https://besteor.co/blog/philippines-eor-hiring-guide-2027), [Colombia](https://besteor.co/blog/colombia-eor-hiring-guide-2027), [Singapore](https://besteor.co/blog/singapore-eor-hiring-guide-2027), [Ireland](https://besteor.co/blog/ireland-eor-hiring-guide-2027), [Portugal](https://besteor.co/blog/portugal-eor-hiring-guide-2027), [Vietnam](https://besteor.co/blog/vietnam-eor-hiring-guide-2027), [Mexico](https://besteor.co/blog/mexico-eor-hiring-guide-2027), and [Poland](https://besteor.co/blog/poland-eor-hiring-guide-2027) alongside Germany, UK, Netherlands, France, Spain, Canada, Brazil, and Australia)
+- **Agent & Assistant Discovery Endpoints:**
+  - A2A Agent Card: `https://besteor.co/.well-known/agent-card.json`
+  - MCP Server Card: `https://besteor.co/.well-known/mcp/server-card.json`
+  - Live Streamable HTTP MCP Endpoint (7 tools incl. `compare_entity_vs_eor`): `https://besteor.co/api/mcp`
