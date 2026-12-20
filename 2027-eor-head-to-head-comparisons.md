@@ -10,7 +10,19 @@ Every monthly fee, country count, owned-entity footprint, deposit rule, FX conve
 
 ## Deel vs Remote (2027)
 
-**Live cited comparison:** https://besteor.co/compare/deel-vs-remote
+[Compare Deel and Remote across countries](https://besteor.co/compare/deel-vs-remote?utm_source=github&utm_medium=repo&utm_campaign=country-terms#local-fees)
+
+### What would one employee in the Philippines cost?
+
+[Deel](https://besteor.co/countries/philippines?utm_source=github&utm_medium=repo&utm_campaign=country-hiring-2027#fees) and [Remote](https://besteor.co/countries/philippines?utm_source=github&utm_medium=repo&utm_campaign=country-hiring-2027#fees) each list a starting monthly fee of $599 for a hire in the Philippines. That is $7,188 for twelve months of administration at the published rate. Remote quotes this price for an annual agreement. Ask for the same term and headcount on each quote.
+
+The first payroll can require different amounts of cash. [Deel’s standard deposit](https://besteor.co/deposits-and-fees?utm_source=github&utm_medium=repo&utm_campaign=country-hiring-2027) is based on salary, employer charges and the fee. [Remote’s reserve](https://besteor.co/deposits-and-fees?utm_source=github&utm_medium=repo&utm_campaign=country-hiring-2027) depends on the customer. Request the exact funding amount, refund date and name of the employing company before choosing.
+
+- [Philippines fees and deposits](https://besteor.co/compare/deel-vs-remote/philippines?utm_source=github&utm_medium=repo&utm_campaign=country-terms#country-terms)
+- [Germany fees and deposits](https://besteor.co/compare/deel-vs-remote/germany?utm_source=github&utm_medium=repo&utm_campaign=country-terms#country-terms)
+- [United Kingdom fees and deposits](https://besteor.co/compare/deel-vs-remote/united-kingdom?utm_source=github&utm_medium=repo&utm_campaign=country-terms#country-terms)
+
+### Global plans
 
 Both Deel and Remote run owned-entity infrastructure across major hiring markets and publish transparent list pricing. The operational choice usually comes down to whether you want Deel's broader multi-product suite (EOR, global payroll, IT equipment, immigration, and US PEO under one roof) or Remote's wholly-owned-entity posture and streamlined self-serve onboarding.
 
