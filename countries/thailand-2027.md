@@ -45,4 +45,10 @@ Request a quote for a local hire in baht and an alternative that includes visa s
 
 [Estimate salary and employer costs in Thailand](https://besteor.co/tools/eor-cost-calculator?country=thailand&salary=80000&utm_source=github-pages&utm_medium=dataset&utm_campaign=2027-country-fees#costs) or [request itemised quotes](https://besteor.co/countries/thailand?utm_source=github-pages&utm_medium=dataset&utm_campaign=2027-country-fees#get-quotes). The calculator starts at an illustrative US$80,000 salary. Replace it with your offer.
 
+### Work it out for your own salary
+
+<iframe src="https://besteor.co/embed/employer-cost/thailand?utm_source=github-pages" title="Employer cost calculator for Thailand" width="100%" height="580" style="border:0;width:100%;max-width:680px" loading="lazy"></iframe>
+<script>addEventListener("message",function(e){if(e.origin!=="https://besteor.co"||!e.data||!e.data.besteorEmbedHeight)return;document.querySelectorAll("iframe").forEach(function(f){if(f.contentWindow===e.source)f.style.height=e.data.besteorEmbedHeight+"px"})});</script>
+
+
 [Download the observations and their source URLs](../study/observations.csv) · [Study method](../study/) · BestEOR.co, CC BY 4.0
