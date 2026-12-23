@@ -53,4 +53,8 @@ Ask for an example that includes a thirteenth-month payment. Does a provider cha
 <script>addEventListener("message",function(e){if(e.origin!=="https://besteor.co"||!e.data||!e.data.besteorEmbedHeight)return;document.querySelectorAll("iframe").forEach(function(f){if(f.contentWindow===e.source)f.style.height=e.data.besteorEmbedHeight+"px"})});</script>
 
 
+### Are you the one being hired in the Philippines?
+
+If a company abroad says it cannot employ you in the Philippines because it has no company there, an employer of record may be the way to do it. [See what it would cost them, what it means for your contract and rights, when it is not the answer, and a message you can send](https://besteor.co/hired-from-abroad/philippines?utm_source=github-pages&utm_medium=dataset&utm_campaign=hired-from-abroad).
+
 [Download the observations and their source URLs](../study/observations.csv) · [Study method](../study/) · BestEOR.co, CC BY 4.0
