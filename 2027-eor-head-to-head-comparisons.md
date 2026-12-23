@@ -91,7 +91,7 @@ Oyster HR publishes transparent list pricing and self-guided distributed hiring 
 | Dimension | Oyster HR | Papaya Global |
 | --- | --- | --- |
 | Provider model | Aggregator EOR | Aggregator EOR |
-| Published monthly EOR fee | $699 /mo | $499 /mo |
+| Published monthly EOR fee | $599 /mo | $499 /mo |
 | Countries covered | 120+ | 180+ |
 | Owned entities | Partner-entity network | Partner-entity network |
 | Security deposit | About 1 month of the hire's total cost of services; more in some situations | Not published |
@@ -122,7 +122,7 @@ Deel and Oyster HR both publish monthly EOR list fees and target distributed com
 | Dimension | Deel | Oyster HR |
 | --- | --- | --- |
 | Provider model | Hybrid EOR | Aggregator EOR |
-| Published monthly EOR fee | $599 /mo | $699 /mo |
+| Published monthly EOR fee | $599 /mo | $599 /mo |
 | Countries covered | 130+ | 120+ |
 | Owned entities | 130+ owned-entity countries | Partner-entity network |
 | Security deposit | 1 to 1.5 times all monthly charges (salary, employer costs, fee) | About 1 month of the hire's total cost of services; more in some situations |
@@ -130,7 +130,7 @@ Deel and Oyster HR both publish monthly EOR list fees and target distributed com
 | Visa sponsorship | Offered: 70+ countries. Monthly management fee while the visa is active, plus one-time fees (amounts not published) | Offered: 60+ countries. Costs vary by country, shared once it confirms it can help |
 
 ### When to choose Deel
-- You want wider wholly-owned-entity coverage and a lower published starting EOR list fee.
+- You want wider wholly-owned-entity coverage.
 - You need integrated contractor-of-record, immigration support, and global payroll in one vendor.
 
 ### When to choose Oyster HR
@@ -150,7 +150,7 @@ Remote builds around wholly owned local entities with published list pricing and
 | Dimension | Oyster HR | Remote |
 | --- | --- | --- |
 | Provider model | Aggregator EOR | Owned-entity EOR |
-| Published monthly EOR fee | $699 /mo | $599 /mo |
+| Published monthly EOR fee | $599 /mo | $599 /mo |
 | Countries covered | 120+ | 90+ |
 | Owned entities | Partner-entity network | 100% owned entities, no third parties |
 | Security deposit | About 1 month of the hire's total cost of services; more in some situations | In some cases: No standard deposit; a refundable reserve payment in certain circumstances, amount confirmed at onboarding |
@@ -163,7 +163,7 @@ Remote builds around wholly owned local entities with published list pricing and
 
 ### When to choose Remote
 - You want your employee hired directly through the provider's own local legal entity rather than an in-country partner.
-- You prefer a lower published starting list fee and direct self-serve signup with transparent billing.
+- You prefer direct self-serve signup with transparent billing.
 
 ### 2027 budget checks before signing
 - Verify entity ownership for each specific country on your hiring plan, especially in regulated markets like Germany and France.
@@ -206,7 +206,7 @@ Oyster HR is a dedicated distributed-hiring and EOR platform with published star
 | Dimension | Oyster HR | Rippling |
 | --- | --- | --- |
 | Provider model | Aggregator EOR | Hybrid EOR |
-| Published monthly EOR fee | $699 /mo | Quote only |
+| Published monthly EOR fee | $599 /mo | Quote only |
 | Countries covered | 120+ | 115+ |
 | Owned entities | Partner-entity network | Owned + partner mix |
 | Security deposit | About 1 month of the hire's total cost of services; more in some situations | Required under its EOR terms; amount not published |
