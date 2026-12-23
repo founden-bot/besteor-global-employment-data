@@ -2,7 +2,7 @@
 
 Independent, primary-source-cited 2027 audit from [BestEOR.co](https://besteor.co/blog/cheapest-employer-of-record-no-hidden-fees-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) covering **95 EOR providers** (CC BY 4.0).
 
-- **Published monthly EOR fees:** $99 to $699 per employee/month (median $349)
+- **Published monthly EOR fees:** $99 to $699 per employee/month (median $300, 63 providers, read 23 December 2026)
 - **Security deposits:** 5 providers state zero security deposit; 37 state they require or sometimes hold a deposit (1 to 3 months of salary/payroll); 53 do not publish deposit terms.
 - **FX conversion fees:** 11 providers state zero FX markup; 17 disclose a currency spread or fee.
 - **Offboarding fees:** 21 providers state no offboarding fee; 5 state an offboarding charge.
@@ -15,7 +15,7 @@ Independent, primary-source-cited 2027 audit from [BestEOR.co](https://besteor.c
 | **[Thera](https://besteor.co/providers/thera)** | **$199 /mo** | 150+ countries | Own and local partner entities; count not published | Not published | Not published |
 | **[RemotePeople (formerly Horizons)](https://besteor.co/providers/remotepeople-formerly-horizons)** | **$199 /mo** | 150+ countries | Owned in core markets + partners | 1 mo | Not published |
 | **[Remote](https://besteor.co/providers/remote)** | **$599 /mo** | 90+ countries | 100% owned entities, no third parties | Case by case | FX markup |
-| **[Oyster HR](https://besteor.co/providers/oyster-hr)** | **$699 /mo** | 120+ countries | Partner-entity network | 1 mo | FX markup |
+| **[Oyster HR](https://besteor.co/providers/oyster-hr)** | **$599 /mo** | 120+ countries | Partner-entity network | 1 mo | FX markup |
 | **[Deel](https://besteor.co/providers/deel)** | **$599 /mo** | 130+ countries | 130+ owned-entity countries | 1 to 1.5 mo | FX markup |
 
 ## Providers Publishing Zero FX Conversion Markup (2027)
