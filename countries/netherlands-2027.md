@@ -55,4 +55,8 @@ Ask for gross pay, holiday allowance and pension costs on separate lines, then c
 
 If a company abroad says it cannot employ you in the Netherlands because it has no company there, an employer of record may be the way to do it. [See what it would cost them, what it means for your contract and rights, when it is not the answer, and a message you can send](https://besteor.co/hired-from-abroad/netherlands?utm_source=github-pages&utm_medium=dataset&utm_campaign=hired-from-abroad).
 
+### Closing your own company in the Netherlands?
+
+The people you want to keep can move to an employer of record before the company closes. [See the order, the notice, severance and leave you owe if a job ends, and how long closing takes, each with its official source](https://besteor.co/closing-a-foreign-entity?utm_source=github-pages&utm_medium=dataset&utm_campaign=closing-a-company#netherlands).
+
 [Download the observations and their source URLs](../study/observations.csv) · [Study method](../study/) · BestEOR.co, CC BY 4.0
