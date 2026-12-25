@@ -79,3 +79,14 @@ This edition corrects the earlier table, which used worldwide starting fees even
 | United States | [Best Employer of Record in the US (2027)](https://besteor.co/blog/us-eor-hiring-guide-2027) | FICA/FUTA/SUTA payroll taxes, at-will rules, health benefits |
 | Europe (14 hubs) | [Best EOR for Hiring Developers in Europe (2027)](https://besteor.co/blog/best-eor-hiring-developers-europe-2027) | 14 European hubs compared on payroll tax, AUG/SECO/KRAZ & fees |
 | Asia-Pacific (5 hubs) | [Best EOR for Hiring Developers in Asia-Pacific (2027)](https://besteor.co/blog/best-eor-hiring-developers-apac-2027) | Philippines, Vietnam, Singapore, Australia, Japan compared |
+| Global Payroll vs. EOR | [Global Payroll vs. Employer of Record (2027)](https://besteor.co/blog/global-payroll-vs-eor-2027) | Legal employer vs. own-entity payroll, break-even headcount, migration rules |
+| Middle East & GCC (6 hubs) | [Best Employer of Record in the Middle East & GCC (2027)](https://besteor.co/blog/best-eor-middle-east-gcc-2027) | UAE, Saudi Arabia, Qatar, Bahrain, Oman, Kuwait expat rates, visas & gratuity |
+| Visa Sponsorship & Relocation | [Best EOR for Visa Sponsorship & Relocation (2027)](https://besteor.co/blog/best-eor-visa-sponsorship-2027) | Sponsor licenses, owned-entity requirements, immigration fees & timelines |
+| Africa (5 hubs) | [Best Employer of Record in Africa (2027)](https://besteor.co/blog/best-eor-africa-2027) | South Africa, Kenya, Nigeria, Egypt, Morocco payroll taxes & regional EORs |
+
+## Native European Home-Market Editions (2027)
+
+- **Deutsch (Germany hiring abroad):** [/de](https://besteor.co/de) + country pages for Spanien, Portugal, Polen, Oesterreich, Schweiz, Italien, Frankreich, Niederlande
+- **Español (Spain hiring abroad):** [/es](https://besteor.co/es) + country pages at [/es/mexico](https://besteor.co/es/mexico), [/es/colombia](https://besteor.co/es/colombia), [/es/argentina](https://besteor.co/es/argentina), [/es/portugal](https://besteor.co/es/portugal), [/es/francia](https://besteor.co/es/francia), [/es/alemania](https://besteor.co/es/alemania)
+- **Français (France hiring abroad):** [/fr](https://besteor.co/fr) + country pages at [/fr/espagne](https://besteor.co/fr/espagne), [/fr/belgique](https://besteor.co/fr/belgique), [/fr/suisse](https://besteor.co/fr/suisse), [/fr/allemagne](https://besteor.co/fr/allemagne), [/fr/portugal](https://besteor.co/fr/portugal), [/fr/maroc](https://besteor.co/fr/maroc)
+- **Nederlands (Netherlands hiring abroad):** [/nl](https://besteor.co/nl) + country pages at [/nl/belgie](https://besteor.co/nl/belgie), [/nl/duitsland](https://besteor.co/nl/duitsland), [/nl/spanje](https://besteor.co/nl/spanje), [/nl/portugal](https://besteor.co/nl/portugal), [/nl/polen](https://besteor.co/nl/polen), [/nl/frankrijk](https://besteor.co/nl/frankrijk)
