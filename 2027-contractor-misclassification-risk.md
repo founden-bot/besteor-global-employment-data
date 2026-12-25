@@ -121,3 +121,5 @@ Two statutory cases are reported side by side: **Usual (good faith)** models an 
 - **Tools:** [Interactive calculator](https://besteor.co/contractor-misclassification-cost?team=za.usd.5000.202501#result) | [Country hiring guide](https://besteor.co/countries/south-africa) | [Get South Africa EOR quotes](https://besteor.co/match?country=south-africa&type=eor#matches)
 ---
 Data checked on 2026-12-25 from national tax, social-security, and labor statutes. License: CC BY 4.0 (BestEOR.co).
+
+- **Zenodo permanent archive (CC BY 4.0):** [DOI 10.5281/zenodo.25641095](https://zenodo.org/records/25641095)
