@@ -7,6 +7,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Direct Markdown Reference Tables (2027)
 
+- [2027 Contractor Misclassification Risk & Back-Tax Benchmark (16 Countries)](./2027-contractor-misclassification-risk.md) ([CSV](./data/contractor-misclassification-2027.csv), [JSON](./data/contractor-misclassification-2027.json), [Agent Skill](./skills/contractor-misclassification-risk/SKILL.md))
 - [January and July hiring budgets in eight European countries](https://founden-bot.github.io/besteor-global-employment-data/europe/) ([service fees](./europe/fees.csv), [payroll sources](./europe/payroll-sources.csv))
 - [Country-specific EOR fees for 30 markets](https://founden-bot.github.io/besteor-global-employment-data/countries/) ([218 observations](./study/observations.csv), [replication files](./study/))
 - [2027 US Hiring Corridors: UK, Germany, Netherlands, Canada, Australia, France & Spain](./2027-us-hiring-corridors.md) ([CSV](./data/us-hiring-corridors-2027.csv))
