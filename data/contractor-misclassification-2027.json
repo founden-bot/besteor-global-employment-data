@@ -1,0 +1,2851 @@
+{
+  "name": "BestEOR.co 2027 Contractor Misclassification Risk Dataset",
+  "description": "Cited 2027 statutory contractor reclassification exposure across 16 hiring countries: look-back periods, employer and employee social-security back-contributions, late interest, statutory surcharges, income tax liability, per-worker fines, paid leave and mandatory extra months, with an illustrative 24-month USD 5,000/month benchmark (2025-01 to 2027-01) computed from January 2027 rates.",
+  "publisher": "BestEOR.co",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "read_on": "2026-12-25",
+  "benchmark_assumptions": {
+    "monthly_fee_usd": 5000,
+    "started": "2025-01",
+    "as_of": "2027-01"
+  },
+  "source": "https://besteor.co",
+  "calculator": "https://besteor.co/contractor-misclassification-cost",
+  "conversion_file": "https://besteor.co/contractor-conversion-file",
+  "json": "https://besteor.co/data/contractor-misclassification-2027.json",
+  "csv": "https://besteor.co/data/contractor-misclassification-2027.csv",
+  "country_count": 16,
+  "countries": [
+    {
+      "country": "Australia",
+      "country_code": "AU",
+      "slug": "australia",
+      "currency": "AUD",
+      "reach_years": 99,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 0,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 11.93,
+        "capPct": null
+      },
+      "extra_pct_low": 0,
+      "extra_pct_high": 60,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 0,
+      "fine_local_high": 546000,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 6,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 33991,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 403030,
+        "one_more_month_usd": 1530,
+        "usual_parts_usd": {
+          "employer": 22023,
+          "late": 2737,
+          "leave": 9231
+        },
+        "deliberate_parts_usd": {
+          "employer": 22023,
+          "late": 2737,
+          "extra": 13214,
+          "fine": 355826,
+          "leave": 9231
+        }
+      },
+      "left_out": [
+        "State payroll tax and workers compensation arrears (set by each state or territory).",
+        "Superannuation shortfalls before 1 July 2026 (which follow the pre-Payday Super charge and 10% nominal interest).",
+        "Income tax withholding penalties already offset or remitted by the Commissioner."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "The real substance, practical reality and true nature of the whole relationship decide whether a person is an employee, including how the contract is performed.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+              "label": "Fair Work Act 2009, s 15AA (legislation.gov.au)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "Superannuation guarantee is a charge on the employer alone, and there is no compulsory employee social contribution to claim.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2004A04402/latest/text",
+              "label": "Superannuation Guarantee (Administration) Act 1992, s 16A (legislation.gov.au)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "The Commissioner may assess superannuation guarantee charge at any time; the law sets no limit for the first assessment.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2004A04402/latest/text",
+              "label": "Superannuation Guarantee (Administration) Act 1992, s 36 (legislation.gov.au)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Notional earnings accrue daily at the general interest charge: the August to November bank bill yield plus 7 points, which is 11.93% a year for January to March 2027.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+              "label": "Taxation Administration Act 1953, s 8AAD (legislation.gov.au)"
+            },
+            {
+              "url": "https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv",
+              "label": "Reserve Bank of Australia, table F1.1, 30/11/2026, 3-month bank bills (rba.gov.au)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "An administrative uplift of 60% of the shortfall and notional earnings is added; regulations allow it to be reduced, for example after voluntary disclosure.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2004A04402/latest/text",
+              "label": "Superannuation Guarantee (Administration) Act 1992, s 19B (legislation.gov.au)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "An employer that failed to withhold income tax owes a penalty equal to the amount not withheld; the Commissioner has power to remit penalties.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+              "label": "Taxation Administration Act 1953, Sch 1 s 16-30 (legislation.gov.au)"
+            },
+            {
+              "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+              "label": "Taxation Administration Act 1953, Sch 1 s 298-20 (legislation.gov.au)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Maximum civil penalty for a company misrepresenting employment as contracting: low for small businesses, high for others in underpayment cases. No liability if the belief was reasonable.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+              "label": "Fair Work Act 2009, s 357 (legislation.gov.au)"
+            },
+            {
+              "url": "https://www.legislation.gov.au/F2026N00424/asmade/2026-06-16/text/original/pdf",
+              "label": "Crimes (Amount of a Penalty Unit) Instrument 2026, s 5 (legislation.gov.au)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Four weeks of paid annual leave for each year of service, 20 working days for a five-day week.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+              "label": "Fair Work Act 2009, s 87 (legislation.gov.au)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "A claim must be filed within six years after the day the contravention occurred.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+              "label": "Fair Work Act 2009, s 544 (legislation.gov.au)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "An employer may lodge a voluntary disclosure statement, on which the Commissioner can base the assessment; the 60% uplift can be reduced under the regulations.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.au/C2004A04402/latest/text",
+              "label": "Superannuation Guarantee (Administration) Act 1992, s 36(2) (legislation.gov.au)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.legislation.gov.au/C2009A00028/latest/text",
+        "https://www.legislation.gov.au/C2004A04402/latest/text",
+        "https://www.legislation.gov.au/C1953A00001/latest/text",
+        "https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv",
+        "https://www.legislation.gov.au/F2026N00424/asmade/2026-06-16/text/original/pdf"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=au.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=au.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/australia",
+      "get_quotes_url": "https://besteor.co/match?country=australia&type=eor#matches"
+    },
+    {
+      "country": "Belgium",
+      "country_code": "BE",
+      "slug": "belgium",
+      "currency": "EUR",
+      "reach_years": 3,
+      "reach_year_end": false,
+      "reach_years_deliberate": 10,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 7,
+        "capPct": null
+      },
+      "extra_pct_low": 10,
+      "extra_pct_high": 10,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 2400,
+      "fine_local_high": 28000,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 5,
+      "extra_months_per_year": 0.92,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 77890,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 105291,
+        "one_more_month_usd": 3286,
+        "usual_parts_usd": {
+          "employer": 32820,
+          "employee": 15684,
+          "late": 3537,
+          "extra": 4850,
+          "fine": 2569,
+          "leave": 9231,
+          "thirteenth": 9200
+        },
+        "deliberate_parts_usd": {
+          "employer": 32820,
+          "employee": 15684,
+          "late": 3537,
+          "extra": 4850,
+          "fine": 29970,
+          "leave": 9231,
+          "thirteenth": 9200
+        }
+      },
+      "left_out": [
+        "Wage tax (precompte professionnel) and any offset for income tax the person already paid.",
+        "Additional statutory decimes multipliers on older criminal-code fine texts."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Work done under the employer's authority decides it: freedom to organise working time and work, hierarchical control, and the parties' agreed wishes where practice matches them.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/loi/2006/12/27/2006021362/justel",
+              "label": "Programme law of 27 December 2006, art. 333 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer owes the employee's 13.07% as well as its own, and cannot take back from the person what it failed to withhold in time.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1969062704&table_name=loi",
+              "label": "Law of 27 June 1969 on social security for employees, art. 23 and 26 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Claims lapse three years after each contribution fell due, or ten years where the authority finds fraud or knowingly false or incomplete declarations.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1969062704&table_name=loi",
+              "label": "Law of 27 June 1969 on social security for employees, art. 42 (ejustice.just.fgov.be)"
+            },
+            {
+              "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1969062704&table_name=loi",
+              "label": "Law of 27 June 1969 on social security for employees, art. 42 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Late contributions bear interest of 7% a year from the due date until payment.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/arrete/1969/11/28/1969112813/justel",
+              "label": "Royal decree of 28 November 1969, art. 54 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "A one-off increase of 10% of the unpaid contributions is added on top of the interest.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/arrete/1969/11/28/1969112813/justel",
+              "label": "Royal decree of 28 November 1969, art. 54 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Not filing the start-of-work declaration (Dimona) is a level 4 offence: an administrative fine of EUR 2,400 to 28,000 per worker. Prosecution carries higher criminal penalties instead.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/loi/2010/06/06/2010A09589/justel",
+              "label": "Social Criminal Code, art. 101 (ejustice.just.fgov.be)"
+            },
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/loi/2010/06/06/2010A09589/justel",
+              "label": "Social Criminal Code, art. 181 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "A full year of work gives 20 days of paid leave the following year on a five-day week.",
+          "sources": [
+            {
+              "url": "https://emploi.belgique.be/sites/default/files/content/documents/Sur%20le%20SPF/CBO%20Brochure%20FR_Corrig%C3%A9e.pdf",
+              "label": "FPS Employment brochure, annual holiday example (emploi.belgique.be)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Contract claims lapse five years after the event, and no later than one year after the contract ends.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/loi/1978/07/03/1978070303/justel",
+              "label": "Employment Contracts Act of 3 July 1978, art. 15 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "Double holiday pay: for a full year, a supplement of 92% of a month's gross pay, ordered by law for white-collar employees.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1967033001&table_name=loi",
+              "label": "Royal decree of 30 March 1967 on annual holidays, art. 38 (ejustice.just.fgov.be)"
+            }
+          ]
+        },
+        "criminal": {
+          "label": "Criminal law",
+          "text": "Failing to file the start-of-work declaration is a level 4 offence that can be prosecuted, with six months to three years in prison or criminal fines.",
+          "sources": [
+            {
+              "url": "https://www.ejustice.just.fgov.be/eli/loi/2010/06/06/2010A09589/justel",
+              "label": "Social Criminal Code, art. 101 (ejustice.just.fgov.be)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.ejustice.just.fgov.be/eli/loi/2006/12/27/2006021362/justel",
+        "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1969062704&table_name=loi",
+        "https://www.ejustice.just.fgov.be/eli/arrete/1969/11/28/1969112813/justel",
+        "https://www.ejustice.just.fgov.be/eli/loi/2010/06/06/2010A09589/justel",
+        "https://emploi.belgique.be/sites/default/files/content/documents/Sur%20le%20SPF/CBO%20Brochure%20FR_Corrig%C3%A9e.pdf",
+        "https://www.ejustice.just.fgov.be/eli/loi/1978/07/03/1978070303/justel",
+        "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1967033001&table_name=loi",
+        "https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/contributions.html"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=be.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=be.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/belgium",
+      "get_quotes_url": "https://besteor.co/match?country=belgium&type=eor#matches"
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "slug": "canada",
+      "currency": "CAD",
+      "reach_years": 4,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 7,
+        "capPct": null
+      },
+      "extra_pct_low": 10,
+      "extra_pct_high": 20,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 10,
+      "worker_claim_years": 2,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 26906,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 28806,
+        "one_more_month_usd": 987,
+        "usual_parts_usd": {
+          "employer": 10996,
+          "employee": 8009,
+          "late": 1386,
+          "extra": 1900,
+          "leave": 4615
+        },
+        "deliberate_parts_usd": {
+          "employer": 10996,
+          "employee": 8009,
+          "late": 1386,
+          "extra": 3801,
+          "leave": 4615
+        }
+      },
+      "left_out": [
+        "Provincial employment standards leave, statutory notice, and provincial misclassification fines (federal minimum used as baseline).",
+        "Income tax already paid by the worker on their own return."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "The question is whether the person is in business on their own account or is an employee, judged on the whole working relationship (Quebec applies its Civil Code).",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html",
+              "label": "CRA guide RC4110, Employee or Self-employed? (canada.ca)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "For federally regulated employers only, a paid person is presumed an employee under the Canada Labour Code unless the employer proves otherwise.",
+          "sources": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-167.01.html",
+              "label": "Canada Labour Code, s.167.01(1) (Justice Laws)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer owes both shares of CPP and EI; it can deduct the employee's share from later pay, but not amounts outstanding more than 12 months.",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+              "label": "CRA guide T4001, Recovering CPP contributions (canada.ca)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "CPP can be assessed for four years from when it was due, EI for three years after that year; misrepresentation or fraud removes the limit.",
+          "sources": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-22.html",
+              "label": "Canada Pension Plan, s.22(3) (Justice Laws)"
+            },
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-85.html",
+              "label": "Employment Insurance Act, s.85(3) (Justice Laws)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Interest on overdue pension contributions and EI premiums is 7% a year for January to March 2027 and is reset every quarter.",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html",
+              "label": "CRA prescribed interest rates, first quarter 2027 (canada.ca)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "Failing to deduct costs 10%; a second failure in the same year, made knowingly or through gross negligence, costs 20%.",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+              "label": "CRA guide T4001, Penalty for failure to deduct (canada.ca)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "For a Canadian resident the employer is not made to pay the undeducted income tax itself, but owes the 10% penalty and interest on it.",
+          "sources": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-227.html",
+              "label": "Income Tax Act, s.227(8.4) (Justice Laws)"
+            },
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+              "label": "CRA guide T4001, Penalty for failure to deduct (canada.ca)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Under the federal code, an employee gets at least two weeks of paid vacation after one year, three after five and four after ten.",
+          "sources": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-184.html",
+              "label": "Canada Labour Code, s.184 (Justice Laws)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "A federal wage recovery order covers the 24 months before the complaint or the end of employment.",
+          "sources": [
+            {
+              "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-251.1.html",
+              "label": "Canada Labour Code, s.251.1(1.1) (Justice Laws)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "An unprompted voluntary disclosure that is accepted gets 100% relief of penalties and 75% relief of interest.",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program/changes-vdp.html",
+              "label": "CRA: Changes to the Voluntary Disclosures Program (canada.ca)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "From January 2027 the employee pension rate falls from 5.95% to 5.75%.",
+          "sources": [
+            {
+              "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+              "label": "Canada Revenue Agency: CPP contribution rates, maximums and exemptions (canada.ca)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-167.01.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-22.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-85.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-227.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-184.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-251.1.html",
+        "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program/changes-vdp.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=ca.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=ca.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/canada",
+      "get_quotes_url": "https://besteor.co/match?country=canada&type=eor#matches"
+    },
+    {
+      "country": "Chile",
+      "country_code": "CL",
+      "slug": "chile",
+      "currency": "CLP",
+      "reach_years": 5,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "none",
+        "pct": 0,
+        "capPct": null
+      },
+      "extra_pct_low": null,
+      "extra_pct_high": null,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 72802,
+      "fine_local_high": 364010,
+      "leave_days_per_year": 15,
+      "worker_claim_years": 2,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 29665,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 29952,
+        "one_more_month_usd": 945,
+        "usual_parts_usd": {
+          "employer": 6822,
+          "employee": 15848,
+          "fine": 72,
+          "leave": 6923
+        },
+        "deliberate_parts_usd": {
+          "employer": 6822,
+          "employee": 15848,
+          "fine": 359,
+          "leave": 6923
+        }
+      },
+      "left_out": [
+        "Variable AFP pension fund commission and current bank penal-interest spread above statutory base rates.",
+        "Dismissal, severance, and overtime claims decided by a labour court."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "A person who serves another under dependence and subordination, for pay, is an employee.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+              "label": "Código del Trabajo, art. 7 (bcn.cl)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "Any service provided on those terms is presumed to be under an employment contract.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+              "label": "Código del Trabajo, art. 8 (bcn.cl)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "Once pay has been paid, the law conclusively treats the employee's contributions as withheld, so the employer pays any that were not.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=28919",
+              "label": "Ley 17.322, art. 3 (bcn.cl)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Claims for unpaid pension contributions lapse five years after the services end, so the whole period of work can be claimed while it continues.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=7147",
+              "label": "Decreto Ley 3.500, art. 19 (bcn.cl)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "Tax that should have been withheld is owed by the employer too; the tax service may also assess it on the person who received the income.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=6368",
+              "label": "Ley sobre Impuesto a la Renta, art. 83 (bcn.cl)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Not putting the employment contract in writing in time is fined one to five monthly tax units (UTM) for the worker.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+              "label": "Código del Trabajo, art. 9 (bcn.cl)"
+            },
+            {
+              "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+              "label": "Servicio de Impuestos Internos: UTM 2026, December (sii.cl)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "After one year of service the worker has 15 working days of paid annual leave.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+              "label": "Código del Trabajo, art. 67 (bcn.cl)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Rights lapse two years after they fell due, and claims must be brought within six months after the work ends.",
+          "sources": [
+            {
+              "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+              "label": "Código del Trabajo, art. 510 (bcn.cl)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+        "https://www.bcn.cl/leychile/navegar?idNorma=28919",
+        "https://www.bcn.cl/leychile/navegar?idNorma=7147",
+        "https://www.bcn.cl/leychile/navegar?idNorma=6368",
+        "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+        "https://www.superdesalud.gob.cl/tax-temas-de-orientacion/cotizaciones-de-salud-3954/",
+        "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=cl.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=cl.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/chile",
+      "get_quotes_url": "https://besteor.co/match?country=chile&type=eor#matches"
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "slug": "france",
+      "currency": "EUR",
+      "reach_years": 3,
+      "reach_year_end": false,
+      "reach_years_deliberate": 5,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "monthlyPct",
+        "pct": 0.2,
+        "capPct": null
+      },
+      "extra_pct_low": 5,
+      "extra_pct_high": 35,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 25,
+      "worker_claim_years": 3,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 92562,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 115174,
+        "one_more_month_usd": 3935,
+        "usual_parts_usd": {
+          "employer": 50348,
+          "employee": 25023,
+          "late": 1884,
+          "extra": 3769,
+          "leave": 11538
+        },
+        "deliberate_parts_usd": {
+          "employer": 50348,
+          "employee": 25023,
+          "late": 1884,
+          "extra": 26380,
+          "leave": 11538
+        }
+      },
+      "left_out": [
+        "Whether the employer can recover paid employee social contributions from the worker.",
+        "Concealed-work lump-sum indemnity (six months' pay) and criminal sanctions for intentional travail dissimule."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Someone is an employee when they work in a relationship of permanent legal subordination to the client.",
+          "sources": [
+            {
+              "url": "https://code.travail.gouv.fr/code-du-travail/l8221-6",
+              "label": "Code du travail, L. 8221-6 (code.travail.gouv.fr)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "People registered as self-employed are presumed not to be employees of the client for the registered activity, unless subordination is shown.",
+          "sources": [
+            {
+              "url": "https://code.travail.gouv.fr/code-du-travail/l8221-6",
+              "label": "Code du travail, L. 8221-6 (code.travail.gouv.fr)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The authority claims the unpaid contributions from the employer; recovery of the employee's share from the person is not settled by a source we could open.",
+          "sources": [
+            {
+              "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31490",
+              "label": "Service-Public: undeclared work, reassessment (entreprendre.service-public.gouv.fr)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Three years counted from the end of the year the contributions should have been paid; five for fraud or concealed work.",
+          "sources": [
+            {
+              "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F21209",
+              "label": "Service-Public: limitation of social contributions (entreprendre.service-public.gouv.fr)"
+            },
+            {
+              "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F21209",
+              "label": "Service-Public: limitation of social contributions (entreprendre.service-public.gouv.fr)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "A further 0.2% of the contributions for each month or part month from the due date, on top of a one-off 5%.",
+          "sources": [
+            {
+              "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38145",
+              "label": "Service-Public: late-payment surcharges (entreprendre.service-public.gouv.fr)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "A one-off 5% late surcharge; for concealed employment the reassessment is raised by 35%, or 50% with aggravating circumstances.",
+          "sources": [
+            {
+              "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38145",
+              "label": "Service-Public: late-payment surcharges (entreprendre.service-public.gouv.fr)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "Missing income tax withholding leads to a penalty on the employer, generally 10% when no return was filed, rather than the employer paying the person's tax.",
+          "sources": [
+            {
+              "url": "https://bofip.impots.gouv.fr/bofip/11471-PGP.html/identifiant=BOI-IR-PAS-30-10-60-20220608",
+              "label": "BOFiP, BOI-IR-PAS-30-10-60, CGI art. 1759-0 A (bofip.impots.gouv.fr)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Two and a half days a month, at most 30 six-day-week days a year, which is 25 working days.",
+          "sources": [
+            {
+              "url": "https://code.travail.gouv.fr/code-du-travail/l3141-3",
+              "label": "Code du travail, L. 3141-3 (code.travail.gouv.fr)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Pay claims lapse three years from when the person knew of them; after the contract ends, the three years before the break can be claimed.",
+          "sources": [
+            {
+              "url": "https://code.travail.gouv.fr/code-du-travail/l3245-1",
+              "label": "Code du travail, L. 3245-1 (code.travail.gouv.fr)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://code.travail.gouv.fr/code-du-travail/l8221-6",
+        "https://entreprendre.service-public.gouv.fr/vosdroits/F31490",
+        "https://entreprendre.service-public.gouv.fr/vosdroits/F21209",
+        "https://entreprendre.service-public.gouv.fr/vosdroits/F38145",
+        "https://bofip.impots.gouv.fr/bofip/11471-PGP.html/identifiant=BOI-IR-PAS-30-10-60-20220608",
+        "https://code.travail.gouv.fr/code-du-travail/l3141-3",
+        "https://code.travail.gouv.fr/code-du-travail/l3245-1",
+        "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971",
+        "https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes/cotisations-au-regime-agirc-arrco-en-2027.html"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=fr.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=fr.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/france",
+      "get_quotes_url": "https://besteor.co/match?country=france&type=eor#matches"
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "slug": "germany",
+      "currency": "EUR",
+      "reach_years": 4,
+      "reach_year_end": true,
+      "reach_years_deliberate": 30,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "monthlyPct",
+        "pct": 1,
+        "capPct": null
+      },
+      "extra_pct_low": null,
+      "extra_pct_high": null,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 0,
+      "fine_local_high": 25000,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 3,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 68790,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 95549,
+        "one_more_month_usd": 3142,
+        "usual_parts_usd": {
+          "employer": 26482,
+          "employee": 26460,
+          "late": 6618,
+          "leave": 9231
+        },
+        "deliberate_parts_usd": {
+          "employer": 26482,
+          "employee": 26460,
+          "late": 6618,
+          "fine": 26759,
+          "leave": 9231
+        }
+      },
+      "left_out": [
+        "Wage tax (Lohnsteuer) already paid by the person as income tax.",
+        "Individual health insurer spreads above the 2.9% average additional rate, and Saxony's higher employee care share.",
+        "Criminal sanctions under StGB section 266a (which require intent)."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Employment turns on working under another's instructions and being integrated into their work organisation.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__7.html",
+              "label": "SGB IV, § 7 (1) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer owes both shares and can take the employee's back only from pay, in the next three payments, later only if not at fault.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__28g.html",
+              "label": "SGB IV, § 28g (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Contributions lapse four years after the end of the calendar year in which they fell due, thirty if deliberately withheld.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__25.html",
+              "label": "SGB IV, § 25 (1) (gesetze-im-internet.de)"
+            },
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__25.html",
+              "label": "SGB IV, § 25 (1) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "1% of the arrears per month begun; none on a backdated assessment if the employer shows it did not know of the duty without fault.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__24.html",
+              "label": "SGB IV, § 24 (1) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The employer is liable, jointly with the person, for wage tax it should have withheld; tax one of them pays counts for both.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/estg/__42d.html",
+              "label": "EStG, § 42d (1) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Failing to report an employee: up to EUR 25,000 if deliberate, half that if reckless (grossly negligent); simple negligence is not fined.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/sgb_4/__111.html",
+              "label": "SGB IV, § 111 (4) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "24 days on a six-day week, which is 20 working days on a five-day week.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+              "label": "BUrlG, § 3 (1) (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Pay and leave claims lapse after three years, counted from the end of the year the claim arose and was known.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/bgb/__195.html",
+              "label": "BGB, § 195 (gesetze-im-internet.de)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "From 1 January 2027 the care surcharge for childless employees rises from 0.6 to 0.9 points.",
+          "sources": [
+            {
+              "url": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege",
+              "label": "Federal Health Ministry: what changes in care in 2027 (bundesgesundheitsministerium.de)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.gesetze-im-internet.de/sgb_4/__7.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__28g.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__25.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__24.html",
+        "https://www.gesetze-im-internet.de/estg/__42d.html",
+        "https://www.gesetze-im-internet.de/sgb_4/__111.html",
+        "https://www.gesetze-im-internet.de/burlg/__3.html",
+        "https://www.gesetze-im-internet.de/bgb/__195.html",
+        "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege",
+        "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-rentenversicherungsbericht-2026.html",
+        "https://www.gesetze-im-internet.de/sgb_3/__341.html",
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=de.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=de.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/germany",
+      "get_quotes_url": "https://besteor.co/match?country=germany&type=eor#matches"
+    },
+    {
+      "country": "Ireland",
+      "country_code": "IE",
+      "slug": "ireland",
+      "currency": "EUR",
+      "reach_years": 4,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 10,
+        "capPct": null
+      },
+      "extra_pct_low": 15,
+      "extra_pct_high": 100,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 0.5,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 28269,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 45864,
+        "one_more_month_usd": 1172,
+        "usual_parts_usd": {
+          "employer": 15480,
+          "employee": 5220,
+          "late": 2156,
+          "extra": 3105,
+          "leave": 2308
+        },
+        "deliberate_parts_usd": {
+          "employer": 15480,
+          "employee": 5220,
+          "late": 2156,
+          "extra": 20700,
+          "leave": 2308
+        }
+      },
+      "left_out": [
+        "Auto-enrolment pension arrears (opt-out available).",
+        "Court fines under section 252, which are set per case rather than as a fixed amount per worker."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Five questions from the Supreme Court's Karshan judgment decide it: pay for work, personal service, sufficient control, all the circumstances, and the legislative context.",
+          "sources": [
+            {
+              "url": "https://assets.gov.ie/static/documents/code-of-practice-on-determining-employment-status-cb301d37-93cb-4fbf-b45c-6997ed370f04.pdf",
+              "label": "Code of Practice on Determining Employment Status (assets.gov.ie)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer is liable for both shares of social insurance and may recover the employee's share only by deductions from later pay, as regulations allow.",
+          "sources": [
+            {
+              "url": "https://revisedacts.lawreform.ie/eli/2005/act/26/section/13/revised/en/html",
+              "label": "Social Welfare Consolidation Act 2005, s.13 (revisedacts.lawreform.ie)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Revenue has four years from the end of the year after the tax year to assess payroll; the limit does not apply in cases of fraud or neglect.",
+          "sources": [
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-42/42-04-72.pdf",
+              "label": "Revenue TDM 42-04-72, Guidelines on PAYE Assessments (revenue.ie)"
+            },
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-42/42-04-72.pdf",
+              "label": "Revenue TDM 42-04-72, Guidelines on PAYE Assessments (revenue.ie)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Late employer tax and social insurance carries interest of 0.0274% a day, about 10% a year.",
+          "sources": [
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/collection/debt-management/guidelines-for-charging-interest-on-late-payment.pdf",
+              "label": "Revenue: Guidelines for charging interest on late payment (revenue.ie)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "Without a qualifying disclosure, careless defaults cost 20% or 40% of the shortfall by its size, less with full cooperation; deliberate defaults cost 100%.",
+          "sources": [
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/documents/code-of-practice-revenue-compliance-interventions.pdf",
+              "label": "Revenue Code of Practice for Compliance Interventions, s.2.14 (revenue.ie)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "Revenue can assess the payroll taxes not deducted on the employer and may gross up the pay; credit for tax the worker paid was described only for the closed 2024 settlement.",
+          "sources": [
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/compliance/audit-and-other-compliance-interventions/karshan-settlement-guidance/karshan-disclosure-opportunity-guidance.pdf",
+              "label": "Revenue: Karshan disclosure opportunity guidance (revenue.ie)"
+            },
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/compliance/audit-and-other-compliance-interventions/karshan-settlement-guidance/karshan-disclosure-opportunity-guidance.pdf",
+              "label": "Revenue: Karshan disclosure opportunity guidance (revenue.ie)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Full-year workers get at least four working weeks of paid leave, which is 20 days on a five-day week.",
+          "sources": [
+            {
+              "url": "https://revisedacts.lawreform.ie/eli/1997/act/20/section/19/revised/en/html",
+              "label": "Organisation of Working Time Act 1997, s.19(1) (revisedacts.lawreform.ie)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "A workplace complaint must be made within six months of the breach, extendable to twelve for reasonable cause.",
+          "sources": [
+            {
+              "url": "https://revisedacts.lawreform.ie/eli/2015/act/16/section/41/revised/en/html",
+              "label": "Workplace Relations Act 2015, s.41(6) (revisedacts.lawreform.ie)"
+            }
+          ]
+        },
+        "criminal": {
+          "label": "Criminal law",
+          "text": "An employer who fails to pay a social insurance contribution on time commits an offence punishable by fine or imprisonment.",
+          "sources": [
+            {
+              "url": "https://revisedacts.lawreform.ie/eli/2005/act/26/section/252/revised/en/html",
+              "label": "Social Welfare Consolidation Act 2005, s.252(1)(a) (revisedacts.lawreform.ie)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "A qualifying disclosure to Revenue lowers the penalty; the special penalty-free settlement for 2024 and 2025 misclassification closed on 30 January 2026.",
+          "sources": [
+            {
+              "url": "https://www.revenue.ie/en/tax-professionals/tdm/compliance/audit-and-other-compliance-interventions/karshan-settlement-guidance/karshan-disclosure-opportunity-guidance.pdf",
+              "label": "Revenue: Karshan disclosure opportunity guidance (revenue.ie)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "All social insurance rates, including the employee's, rise by a further 0.15 points on 1 October 2027.",
+          "sources": [
+            {
+              "url": "https://assets.gov.ie/static/documents/7a9ac225/202610019_Advance_notice_for_January_2027_CON_final_obs.docx_FINAL.pdf",
+              "label": "Department of Social Protection: PRSI advance notice for January 2027 (assets.gov.ie)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://assets.gov.ie/static/documents/code-of-practice-on-determining-employment-status-cb301d37-93cb-4fbf-b45c-6997ed370f04.pdf",
+        "https://revisedacts.lawreform.ie/eli/2005/act/26/section/13/revised/en/html",
+        "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-42/42-04-72.pdf",
+        "https://www.revenue.ie/en/tax-professionals/tdm/collection/debt-management/guidelines-for-charging-interest-on-late-payment.pdf",
+        "https://www.revenue.ie/en/tax-professionals/documents/code-of-practice-revenue-compliance-interventions.pdf",
+        "https://www.revenue.ie/en/tax-professionals/tdm/compliance/audit-and-other-compliance-interventions/karshan-settlement-guidance/karshan-disclosure-opportunity-guidance.pdf",
+        "https://revisedacts.lawreform.ie/eli/1997/act/20/section/19/revised/en/html",
+        "https://revisedacts.lawreform.ie/eli/2015/act/16/section/41/revised/en/html",
+        "https://revisedacts.lawreform.ie/eli/2005/act/26/section/252/revised/en/html",
+        "https://assets.gov.ie/static/documents/7a9ac225/202610019_Advance_notice_for_January_2027_CON_final_obs.docx_FINAL.pdf"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=ie.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=ie.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/ireland",
+      "get_quotes_url": "https://besteor.co/match?country=ireland&type=eor#matches"
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "slug": "netherlands",
+      "currency": "EUR",
+      "reach_years": 5,
+      "reach_year_end": true,
+      "reach_years_deliberate": 5,
+      "reach_from": "2025-01",
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 5,
+        "capPct": null
+      },
+      "extra_pct_low": 0,
+      "extra_pct_high": 50,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 5,
+      "extra_months_per_year": 0.96,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 67580,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 90748,
+        "one_more_month_usd": 2916,
+        "usual_parts_usd": {
+          "employer": 23052,
+          "employee": 23284,
+          "late": 2413,
+          "leave": 9231,
+          "thirteenth": 9600
+        },
+        "deliberate_parts_usd": {
+          "employer": 23052,
+          "employee": 23284,
+          "late": 2413,
+          "extra": 23168,
+          "leave": 9231,
+          "thirteenth": 9600
+        }
+      },
+      "left_out": [
+        "Wage tax and national insurance credits offset by income tax the person already paid.",
+        "Late-payment default penalties under AWR art. 67c if reimposed in 2027 (suspended in 2026).",
+        "2027 Belastingrente rate (the published 2026 rate of 5% is used)."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "An employment contract exists when a person undertakes to work in another's service, for pay, for a certain time.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+              "label": "Burgerlijk Wetboek 7, art. 610 (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "Paid work for another for three consecutive months, weekly or at least 20 hours a month, is presumed to be employment.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+              "label": "Burgerlijk Wetboek 7, art. 610a (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer must pay the national insurance premiums with the wage tax and may recover them from the person; employee insurance premiums are the employer's own.",
+          "sources": [
+            {
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/werken-in-loondienst-gevolgen-opdrachtgever",
+              "label": "Belastingdienst: consequences for the client (belastingdienst.nl)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Five years from the end of the year the debt arose, but never before 1 January 2025 unless there was bad faith or an ignored instruction.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002320/2026-10-01_0/xml/BWBR0002320_2026-10-01_0.xml",
+              "label": "Algemene wet inzake rijksbelastingen, art. 20(3) (wetten.overheid.nl data)"
+            },
+            {
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/handhaving",
+              "label": "Belastingdienst: enforcement of employment relationships (belastingdienst.nl)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Tax interest of 5% a year (rate from 1 January 2026) is charged on a back assessment of payroll taxes.",
+          "sources": [
+            {
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belastingrente/overzicht_percentages_belastingrente",
+              "label": "Belastingdienst: tax interest percentages (belastingdienst.nl)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "No offence penalty for ordinary negligence; 25% of the unpaid tax and premiums for gross negligence and 50% for intent.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0038145/2026-11-01_0/xml/BWBR0038145_2026-11-01_0.xml",
+              "label": "Besluit Bestuurlijke Boeten Belastingdienst, § 25 (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The employer must pay the wage tax and may recover it from the person, who sets it off in their income tax return; 52% applies if it could have known.",
+          "sources": [
+            {
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/werken-in-loondienst-gevolgen-opdrachtgever",
+              "label": "Belastingdienst: consequences for the client (belastingdienst.nl)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "At least four times the agreed weekly working time a year, which is 20 days on a five-day week.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+              "label": "Burgerlijk Wetboek 7, art. 634 (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Claims for periodic pay lapse five years after the day following the date each payment fell due.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/2025-07-01_0/xml/BWBR0005291_2025-07-01_0.xml",
+              "label": "Burgerlijk Wetboek 3, art. 308 (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "Holiday allowance of at least 8% of pay (0.96 of a month), not owed on pay above three times the minimum wage.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002638/2026-07-01_0/xml/BWBR0002638_2026-07-01_0.xml",
+              "label": "Wet minimumloon en minimumvakantiebijslag, art. 15 (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "No offence penalty if the employer files correctly within two years, before it knows or should suspect the tax office is aware.",
+          "sources": [
+            {
+              "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002320/2026-10-01_0/xml/BWBR0002320_2026-10-01_0.xml",
+              "label": "Algemene wet inzake rijksbelastingen, art. 67n(1) (wetten.overheid.nl data)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "From 31 December 2026, work paid at no more than EUR 36 an hour is presumed to be employment (amount indexed).",
+          "sources": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/stb-2026-158.html",
+              "label": "Staatsblad 2026, 158: new art. 7:610aa BW (officielebekendmakingen.nl)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-12-09_0/xml/BWBR0005290_2026-12-09_0.xml",
+        "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/werken-in-loondienst-gevolgen-opdrachtgever",
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002320/2026-10-01_0/xml/BWBR0002320_2026-10-01_0.xml",
+        "https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/handhaving",
+        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belastingrente/overzicht_percentages_belastingrente",
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0038145/2026-11-01_0/xml/BWBR0038145_2026-11-01_0.xml",
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005291/2025-07-01_0/xml/BWBR0005291_2025-07-01_0.xml",
+        "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002638/2026-07-01_0/xml/BWBR0002638_2026-07-01_0.xml",
+        "https://zoek.officielebekendmakingen.nl/stb-2026-158.html",
+        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/sociale_verzekeringen/premies_volks_en_werknemersverzekeringen/volksverzekeringen/hoeveel_moet_u_betalen"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=nl.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=nl.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/netherlands",
+      "get_quotes_url": "https://besteor.co/match?country=netherlands&type=eor#matches"
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "slug": "philippines",
+      "currency": "PHP",
+      "reach_years": 20,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "monthlyPct",
+        "pct": 2,
+        "capPct": null
+      },
+      "extra_pct_low": null,
+      "extra_pct_high": null,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 5,
+      "worker_claim_years": 3,
+      "extra_months_per_year": 1,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 17305,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 17305,
+        "one_more_month_usd": 763,
+        "usual_parts_usd": {
+          "employer": 2332,
+          "employee": 1666,
+          "late": 999,
+          "leave": 2308,
+          "thirteenth": 10000
+        },
+        "deliberate_parts_usd": {
+          "employer": 2332,
+          "employee": 1666,
+          "late": 999,
+          "leave": 2308,
+          "thirteenth": 10000
+        }
+      },
+      "left_out": [
+        "PhilHealth and Pag-IBIG separate look-back periods (the 20-year SSS rule is applied).",
+        "Withholding tax already paid by the worker and whether past employee contributions can be reclaimed."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Courts apply a two-tiered test: who hired, pays, may dismiss and controls the person, and whether the person economically depends on the business.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/judjuris/juri2022/sep2022/gr_246892_2022.html",
+              "label": "Supreme Court, G.R. 246892, Ditiangkin v. Lazada (lawphil.net)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "When status is disputed, the employer must prove that the person is an independent contractor.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/judjuris/juri2022/sep2022/gr_246892_2022.html",
+              "label": "Supreme Court, G.R. 246892, Ditiangkin v. Lazada (lawphil.net)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "An employer required to deduct contributions is liable for paying them; no official rule found on taking back past employee shares from the person.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+              "label": "Republic Act 11199, Section 22(a) (lawphil.net)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "SSS may sue within 20 years from when the delinquency is known, the assessment is made or the benefit accrues.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+              "label": "Republic Act 11199, Section 22(b) (lawphil.net)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "SSS charges 2% per month from the due date until paid; Pag-IBIG charges 3% per month, and PhilHealth up to 3% per month.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+              "label": "Republic Act 11199, Section 22(a) (lawphil.net)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "If the employer fails to withhold the correct tax, it is collected from the employer together with penalties.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra1997/ra_8424_1997.html",
+              "label": "National Internal Revenue Code, Section 80(A) (lawphil.net)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Criminal fine for failing to register employees or to deduct and remit SSS contributions; the court sets it between the two amounts, with imprisonment.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+              "label": "Republic Act 11199, Section 28(e) (lawphil.net)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Five days of service incentive leave a year after one year of service; establishments with fewer than ten employees are exempt.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/presdecs/pd1974/pd_442_1974.html",
+              "label": "Labor Code, Article 95 (lawphil.net)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Money claims must be filed within three years from when the cause of action accrued.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/presdecs/pd1974/pd_442_1974.html",
+              "label": "Labor Code, Article 291 (now 306) (lawphil.net)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "A 13th month pay of one twelfth of the basic salary earned in the calendar year.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html",
+              "label": "Rules implementing Presidential Decree 851 (lawphil.net)"
+            }
+          ]
+        },
+        "criminal": {
+          "label": "Criminal law",
+          "text": "Failing to register an employee or to deduct and remit SSS contributions carries six years and one day to twelve years in prison, besides the fine.",
+          "sources": [
+            {
+              "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+              "label": "Republic Act 11199, Section 28(e) (lawphil.net)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://lawphil.net/judjuris/juri2022/sep2022/gr_246892_2022.html",
+        "https://lawphil.net/statutes/repacts/ra2019/ra_11199_2019.html",
+        "https://lawphil.net/statutes/repacts/ra1997/ra_8424_1997.html",
+        "https://lawphil.net/statutes/presdecs/pd1974/pd_442_1974.html",
+        "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html",
+        "https://www.sss.gov.ph/pay-contribution/",
+        "https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",
+        "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=ph.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=ph.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/philippines",
+      "get_quotes_url": "https://besteor.co/match?country=philippines&type=eor#matches"
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "slug": "poland",
+      "currency": "PLN",
+      "reach_years": 5,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 10.5,
+        "capPct": null
+      },
+      "extra_pct_low": 0,
+      "extra_pct_high": 100,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 2000,
+      "fine_local_high": 60000,
+      "leave_days_per_year": 20,
+      "worker_claim_years": 3,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 64237,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 127412,
+        "one_more_month_usd": 2880,
+        "usual_parts_usd": {
+          "employer": 23376,
+          "employee": 25771,
+          "late": 5375,
+          "fine": 484,
+          "leave": 9231
+        },
+        "deliberate_parts_usd": {
+          "employer": 23376,
+          "employee": 25771,
+          "late": 5375,
+          "extra": 49147,
+          "fine": 14511,
+          "leave": 9231
+        }
+      },
+      "left_out": [
+        "Income tax advances (PIT) already settled by the contractor.",
+        "Illegal-employment shift under art. 16(1e) for deliberate concealment."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Work of a set kind, under the employer's direction, at a place and time it sets, for pay, is employment whatever the contract is called.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+              "label": "Kodeks pracy, article 22 (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer as payer must calculate and pay the employee's contributions too; the Supreme Court has treated a claim to recover them from the person as possible, but courts have refused it.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf",
+              "label": "Social insurance system act, art. 46(1) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Contributions lapse five years after the day each fell due.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf",
+              "label": "Social insurance system act, art. 24(4) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Late contributions bear the tax late-payment interest, 10.50% a year since 5 March 2026.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/269/text.pdf",
+              "label": "Monitor Polski 2026 item 269, late-payment interest rate (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "The social insurer may, at its discretion, add an extra charge of up to 100% of the unpaid contributions.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf",
+              "label": "Social insurance system act, art. 24(1a) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The employer answers for income tax it did not withhold, unless the tax went uncollected through the person's own fault.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf",
+              "label": "Ordynacja podatkowa, art. 30(5) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Signing a civil-law contract where an employment contract was required is punished by a fine of PLN 2,000 to 60,000, set case by case.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+              "label": "Kodeks pracy, article 281(1) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "20 working days a year with under ten years of counted service, 26 with ten or more.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+              "label": "Kodeks pracy, article 154(1) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Pay and leave claims lapse three years after the day each fell due.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+              "label": "Kodeks pracy, article 291(1) (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "An employer that voluntarily signs an employment contract by 8 July 2027 is not fined for having used a civil-law contract.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf",
+              "label": "Act of 11 March 2026 (Dz.U. 2026 item 473), art. 16 (api.sejm.gov.pl)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "The fine amnesty for voluntarily converting civil-law contracts ends on 8 July 2027.",
+          "sources": [
+            {
+              "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf",
+              "label": "Act of 11 March 2026 (Dz.U. 2026 item 473), art. 16 (api.sejm.gov.pl)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2026/1474/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/MP/2026/269/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=pl.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=pl.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/poland",
+      "get_quotes_url": "https://besteor.co/match?country=poland&type=eor#matches"
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "slug": "portugal",
+      "currency": "EUR",
+      "reach_years": 5,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "none",
+        "pct": 0,
+        "capPct": null
+      },
+      "extra_pct_low": null,
+      "extra_pct_high": null,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 2040,
+      "fine_local_high": 30600,
+      "leave_days_per_year": 22,
+      "worker_claim_years": 1,
+      "extra_months_per_year": 2,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 58961,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 89530,
+        "one_more_month_usd": 1738,
+        "usual_parts_usd": {
+          "employer": 28500,
+          "employee": 13200,
+          "fine": 2184,
+          "leave": 5077,
+          "thirteenth": 10000
+        },
+        "deliberate_parts_usd": {
+          "employer": 28500,
+          "employee": 13200,
+          "fine": 32753,
+          "leave": 5077,
+          "thirteenth": 10000
+        }
+      },
+      "left_out": [
+        "2027 State-debt late-interest notice if revised from the 2026 rate.",
+        "Personal income tax (IRS) already declared by the worker."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "An employee is a person who, for pay, works for another within its organisation and under its authority.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 11 (portal.act.gov.pt)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "Employment is presumed when some signs are present, such as the client's premises or equipment, set hours, a fixed periodic sum or a management role.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 12(1) (portal.act.gov.pt)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer is responsible for paying the employee's 11% as well as its own; recovering unwithheld amounts from the person was not confirmed.",
+          "sources": [
+            {
+              "url": "https://files.diariodarepublica.pt/1s/2009/09/18000/0649006528.pdf",
+              "label": "Código Contributivo, Lei 110/2009, artigo 42(1) (files.diariodarepublica.pt)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Contributions lapse five years after the date they should have been paid; collection steps notified to the debtor interrupt the period.",
+          "sources": [
+            {
+              "url": "https://files.diariodarepublica.pt/1s/2009/09/18000/0649006528.pdf",
+              "label": "Código Contributivo, Lei 110/2009, artigo 187(1) (files.diariodarepublica.pt)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "Where withholding is only an advance, the person owes the unwithheld tax first; the employer is secondarily liable and pays compensatory interest.",
+          "sources": [
+            {
+              "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/lgt/Pages/lgt28.aspx",
+              "label": "Lei Geral Tributária, artigo 28(2) (info.portaldasfinancas.gov.pt)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Disguised self-employment, negligent: EUR 2,040 (turnover under 500,000) to EUR 30,600 (10 million or more); intentional cases reach EUR 61,200.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 554(4) (portal.act.gov.pt)"
+            },
+            {
+              "url": "https://www.dgert.gov.pt/legislacao-nacional-contraordenacoes-laborais",
+              "label": "DGERT, unidade de conta (dgert.gov.pt)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "At least 22 working days of holiday a year.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 238(1) (portal.act.gov.pt)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Pay claims lapse one year after the day following the end of the contract, so during it they do not run out.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 337(1) (portal.act.gov.pt)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "A Christmas subsidy of one month and a holiday subsidy covering the minimum holiday.",
+          "sources": [
+            {
+              "url": "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+              "label": "Código do Trabalho, artigo 263(1) (portal.act.gov.pt)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://portal.act.gov.pt/AnexosPDF/Legisla%C3%A7%C3%A3o%20nacional/C%C3%B3digo%20do%20trabalho.pdf",
+        "https://files.diariodarepublica.pt/1s/2009/09/18000/0649006528.pdf",
+        "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/lgt/Pages/lgt28.aspx",
+        "https://www.dgert.gov.pt/legislacao-nacional-contraordenacoes-laborais"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=pt.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=pt.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/portugal",
+      "get_quotes_url": "https://besteor.co/match?country=portugal&type=eor#matches"
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "slug": "south-africa",
+      "currency": "ZAR",
+      "reach_years": 5,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 10.5,
+        "capPct": null
+      },
+      "extra_pct_low": 10,
+      "extra_pct_high": 200,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 15,
+      "worker_claim_years": 3,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 8954,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 12145,
+        "one_more_month_usd": 381,
+        "usual_parts_usd": {
+          "employer": 1440,
+          "employee": 240,
+          "late": 184,
+          "extra": 168,
+          "leave": 6923
+        },
+        "deliberate_parts_usd": {
+          "employer": 1440,
+          "employee": 240,
+          "late": 184,
+          "extra": 3359,
+          "leave": 6923
+        }
+      },
+      "left_out": [
+        "Employees' tax (PAYE) offset for provisional tax the person already paid.",
+        "Labour court awards for unfair dismissal or overtime."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "An employee is anyone, excluding an independent contractor, who works for another person and is paid, or who assists in carrying on the business.",
+          "sources": [
+            {
+              "url": "https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf",
+              "label": "Labour Relations Act 66 of 1995, s 213 (labour.gov.za)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "Below an earnings threshold, a person is presumed an employee if any one listed factor, such as control or direction, is present.",
+          "sources": [
+            {
+              "url": "https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf",
+              "label": "Labour Relations Act 66 of 1995, s 200A (labour.gov.za)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "An employer that failed to deduct UIF contributions is liable for them and may not deduct arrears after that financial year ends.",
+          "sources": [
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a4-02.pdf",
+              "label": "Unemployment Insurance Contributions Act 4 of 2002, s 7(4) (gov.za)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Self-assessed taxes prescribe after five years, but no limit applies where negligent or intentional non-disclosure or a missing return caused the shortfall.",
+          "sources": [
+            {
+              "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/LAPD-TAdm-G01-Short-Guide-to-the-Tax-Administration-Act-2011.pdf",
+              "label": "SARS: Short Guide to the Tax Administration Act, periods of limitation (sars.gov.za)"
+            },
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a282011.pdf",
+              "label": "Tax Administration Act 28 of 2011, s 99(2)(b) (gov.za)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Interest runs at the prescribed rate on late amounts, 10.50% a year from 1 September 2026.",
+          "sources": [
+            {
+              "url": "https://www.sars.gov.za/wp-content/uploads/Legal/Rates/Legal-Pub-IRT-01-Interest-Rates-Table-1.pdf",
+              "label": "SARS: Table 1, interest rates on outstanding taxes (sars.gov.za)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "Unpaid UIF contributions carry a 10% penalty on top of interest, which may be remitted; intent to evade adds up to double the amount.",
+          "sources": [
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a4-02.pdf",
+              "label": "Unemployment Insurance Contributions Act 4 of 2002, s 13(1) (gov.za)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The employer is personally liable for employees' tax it did not withhold and may recover it from the employee unless SARS absolves the employer.",
+          "sources": [
+            {
+              "url": "https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Drafts-2024-05-Draft-IN-Consequences-of-an-employers-failure-to-deduct-or-withhold-employees-tax.pdf",
+              "label": "SARS draft interpretation note quoting Income Tax Act, Fourth Schedule para 5(3) (sars.gov.za)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "21 consecutive days of paid annual leave per 12-month cycle, which is 15 working days for a five-day week.",
+          "sources": [
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf",
+              "label": "Basic Conditions of Employment Act 75 of 1997, s 20(2)(a) (gov.za)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Debts prescribe after three years from when they fall due, later if the debtor wilfully hides them.",
+          "sources": [
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-68-1969.pdf",
+              "label": "Prescription Act 68 of 1969, s 11(d) (gov.za)"
+            }
+          ]
+        },
+        "criminal": {
+          "label": "Criminal law",
+          "text": "Failing to deduct employees' tax is an offence carrying a fine or imprisonment of up to two years, where wilful or negligent.",
+          "sources": [
+            {
+              "url": "https://www.sars.gov.za/types-of-tax/pay-as-you-earn/",
+              "label": "SARS: Pay As You Earn (sars.gov.za)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "Under the Voluntary Disclosure Programme a valid disclosure removes criminal prosecution and grants penalty relief.",
+          "sources": [
+            {
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a282011.pdf",
+              "label": "Tax Administration Act 28 of 2011, s 229 (gov.za)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.labour.gov.za/DocumentCenter/Acts/Labour%20Relations/Labour%20Relations%20Act.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/a4-02.pdf",
+        "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/LAPD-TAdm-G01-Short-Guide-to-the-Tax-Administration-Act-2011.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/a282011.pdf",
+        "https://www.sars.gov.za/wp-content/uploads/Legal/Rates/Legal-Pub-IRT-01-Interest-Rates-Table-1.pdf",
+        "https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Drafts-2024-05-Draft-IN-Consequences-of-an-employers-failure-to-deduct-or-withhold-employees-tax.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/201505/act-68-1969.pdf",
+        "https://www.sars.gov.za/types-of-tax/pay-as-you-earn/",
+        "https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=za.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=za.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/south-africa",
+      "get_quotes_url": "https://besteor.co/match?country=south-africa&type=eor#matches"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "slug": "spain",
+      "currency": "EUR",
+      "reach_years": 4,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "none",
+        "pct": 0,
+        "capPct": null
+      },
+      "extra_pct_low": 20,
+      "extra_pct_high": 35,
+      "tax_pct_of_pay": null,
+      "fine_local_low": 3750,
+      "fine_local_high": 12000,
+      "leave_days_per_year": 22,
+      "worker_claim_years": 1,
+      "extra_months_per_year": 2,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 74890,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 90696,
+        "one_more_month_usd": 2325,
+        "usual_parts_usd": {
+          "employer": 38676,
+          "employee": 7824,
+          "extra": 9300,
+          "fine": 4014,
+          "leave": 5077,
+          "thirteenth": 10000
+        },
+        "deliberate_parts_usd": {
+          "employer": 38676,
+          "employee": 7824,
+          "extra": 16275,
+          "fine": 12844,
+          "leave": 5077,
+          "thirteenth": 10000
+        }
+      },
+      "left_out": [
+        "Income tax withholding (IRPF) offset for tax the person already paid.",
+        "Dismissal compensation and severance claims."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Employment is paid work done for another, within that person's organisation and direction.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+              "label": "Estatuto de los Trabajadores, art. 1.1 (boe.es)"
+            }
+          ]
+        },
+        "presumption": {
+          "label": "Who has to prove it",
+          "text": "An employment contract is presumed whenever someone works for another, within their organisation and direction, in exchange for pay.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+              "label": "Estatuto de los Trabajadores, art. 8.1 (boe.es)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer must pay the employee's contributions too and, having not deducted them at payment, cannot take them back later.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "label": "Ley General de la Seguridad Social, art. 142.2 (boe.es)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Social Security can assess and claim unpaid contributions for four years; inspection action and claims interrupt the count.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "label": "Ley General de la Seguridad Social, art. 24.1 (boe.es)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Late interest is charged only if the debt stays unpaid 15 days after enforcement starts; before that the surcharge below applies.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "label": "Ley General de la Seguridad Social, art. 31.1 (boe.es)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "With no returns filed, the surcharge is 20% if paid within the period set in the inspection assessment and 35% afterwards.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "label": "Ley General de la Seguridad Social, art. 30.1.b (boe.es)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The person may deduct withholding the payer should have made, even though it was never paid in; the payer remains answerable for withholding it failed to make.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+              "label": "Ley 35/2006 (IRPF), art. 99.5 (boe.es)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "Serious offence of not registering a worker: EUR 3,750 to 7,500 at the lowest grade, up to EUR 12,000 at the highest.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060",
+              "label": "LISOS, art. 40.1.e (boe.es)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "At least 30 calendar days a year, about 22 working days on a five-day week.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+              "label": "Estatuto de los Trabajadores, art. 38.1 (boe.es)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Pay claims lapse one year from the day they could first be brought.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+              "label": "Estatuto de los Trabajadores, art. 59.2 (boe.es)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "The law orders two extra payments a year; a collective agreement sets their amount and may spread them over twelve months.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+              "label": "Estatuto de los Trabajadores, art. 31 (boe.es)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "Registering a worker late is this per-worker serious offence only when it follows action by the labour inspectorate.",
+          "sources": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060",
+              "label": "LISOS, art. 22.2 (boe.es)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060",
+        "https://participacion.inclusion.gob.es/participacion/downloadFile?blob=Texto+Orden+cotizacion+2027.pdf&amp=&norma=2026033"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=es.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=es.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/spain",
+      "get_quotes_url": "https://besteor.co/match?country=spain&type=eor#matches"
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "slug": "sweden",
+      "currency": "SEK",
+      "reach_years": 6,
+      "reach_year_end": true,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 0,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 2.5,
+        "capPct": null
+      },
+      "extra_pct_low": 20,
+      "extra_pct_high": 20,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 25,
+      "worker_claim_years": 2,
+      "extra_months_per_year": 0.11,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 58865,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 58865,
+        "one_more_month_usd": 1967,
+        "usual_parts_usd": {
+          "employer": 37704,
+          "late": 982,
+          "extra": 7541,
+          "leave": 11538,
+          "thirteenth": 1100
+        },
+        "deliberate_parts_usd": {
+          "employer": 37704,
+          "late": 982,
+          "extra": 7541,
+          "leave": 11538,
+          "thirteenth": 1100
+        }
+      },
+      "left_out": [
+        "Workers approved for Swedish F-tax when paid (no employer contributions apply unless obvious unreported employment).",
+        "The 7% general pension fee and withheld income tax, which the Tax Agency collects only to the extent the worker's own final tax is unpaid."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "The overall picture decides, especially the agreement, how dependent the person is on the client and how far they are integrated into its business.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-1999-1229.text",
+              "label": "Income Tax Act (1999:1229), 13 kap. 1 § (riksdagen.se)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The 7% pension fee is part of the person's own tax. A payer that withheld nothing can be charged up to what that tax needs, then reclaim it from them.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+              "label": "Tax Procedures Act (2011:1244), 59 kap. 5 § (riksdagen.se)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Where pay was left out or wrongly reported, the Tax Agency can reassess for six years after the calendar year in which the tax year ended; otherwise two.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+              "label": "Tax Procedures Act (2011:1244), 66 kap. 27 § (riksdagen.se)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Cost interest runs at the base rate, 2.5% a year since 1 December 2024. It changes with treasury bill rates and is not deductible.",
+          "sources": [
+            {
+              "url": "https://www.skatteverket.se/privat/skatter/skattekontobetalaochfatillbaka/rantapaskattekontot.4.18e1b10334ebe8bc80002582.html",
+              "label": "Swedish Tax Agency: interest on the tax account"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "Wrong information on employer contributions or withholding brings a tax surcharge of 20% of the amount that would have been lost.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+              "label": "Tax Procedures Act (2011:1244), 49 kap. 11 § (riksdagen.se)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The Tax Agency can make the payer pay tax it should have withheld, but no more than the person's final tax for that year still needs.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+              "label": "Tax Procedures Act (2011:1244), 59 kap. 3 § (riksdagen.se)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "The law gives 25 days of annual leave each leave year; how much of it is paid depends on days earned the year before.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-1977-480.text",
+              "label": "Annual Leave Act (1977:480), 4 § (riksdagen.se)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Claims for holiday pay must be brought within two years from the end of the leave year in which it was due.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-1977-480.text",
+              "label": "Annual Leave Act (1977:480), 33 § (riksdagen.se)"
+            }
+          ]
+        },
+        "thirteenth": {
+          "label": "The extra month of pay",
+          "text": "Holiday supplement: monthly-paid staff get 0.43% of monthly pay on top for each paid leave day, about 11% of a month over 25 days.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-1977-480.text",
+              "label": "Annual Leave Act (1977:480), 16 a § (riksdagen.se)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "No tax surcharge applies if the payer corrects the wrong information, or reports the missing withholding, on its own initiative.",
+          "sources": [
+            {
+              "url": "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+              "label": "Tax Procedures Act (2011:1244), 49 kap. 10 § (riksdagen.se)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "The pension fee ceiling follows the 2027 income base amount of SEK 86,600, giving 8.07 times that: SEK 698,862 a year.",
+          "sources": [
+            {
+              "url": "https://arkiv.regeringen.se/artiklar/2026/11/inkomstbasbelopp-och-inkomstindex-for-ar-2027-faststallt/",
+              "label": "Government Offices: income base amount for 2027 (regeringen.se)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://data.riksdagen.se/dokument/sfs-1999-1229.text",
+        "https://data.riksdagen.se/dokument/sfs-2011-1244.text",
+        "https://www.skatteverket.se/privat/skatter/skattekontobetalaochfatillbaka/rantapaskattekontot.4.18e1b10334ebe8bc80002582.html",
+        "https://data.riksdagen.se/dokument/sfs-1977-480.text",
+        "https://arkiv.regeringen.se/artiklar/2026/11/inkomstbasbelopp-och-inkomstindex-for-ar-2027-faststallt/"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=se.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=se.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/sweden",
+      "get_quotes_url": "https://besteor.co/match?country=sweden&type=eor#matches"
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "slug": "united-kingdom",
+      "currency": "GBP",
+      "reach_years": 6,
+      "reach_year_end": false,
+      "reach_years_deliberate": null,
+      "reach_from": null,
+      "employee_share_usual": 1,
+      "employee_share_deliberate": null,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 8,
+        "capPct": null
+      },
+      "extra_pct_low": 0,
+      "extra_pct_high": 100,
+      "tax_pct_of_pay": null,
+      "fine_local_low": null,
+      "fine_local_high": null,
+      "leave_days_per_year": 28,
+      "worker_claim_years": 2,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 41989,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 68820,
+        "one_more_month_usd": 1304,
+        "usual_parts_usd": {
+          "employer": 19803,
+          "employee": 7028,
+          "late": 2236,
+          "leave": 12923
+        },
+        "deliberate_parts_usd": {
+          "employer": 19803,
+          "employee": 7028,
+          "late": 2236,
+          "extra": 26830,
+          "leave": 12923
+        }
+      },
+      "left_out": [
+        "Workplace pension auto-enrolment arrears (workers can opt out).",
+        "PAYE income tax offset under the Income Tax (PAYE) Regulations for tax the contractor already declared."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "Someone is probably an employee if they must do the work personally, the business controls how and when, and the other signs of an employment contract are present.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/employment-status/employee",
+              "label": "Employment status: employee (gov.uk)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "The employer is liable for the employee's National Insurance and may recover it only by deductions from later earnings, within the limits set by regulations.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/1992/4/schedule/1",
+              "label": "Social Security Contributions and Benefits Act 1992, Sch 1 para 3(1) (legislation.gov.uk)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "Unpaid contributions can be sued for within six years of the date they fell due; fraud or deliberate concealment postpones the start of that period.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9",
+              "label": "Limitation Act 1980, s.9(1) (legislation.gov.uk)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "Late payment interest is the Bank of England base rate plus 4 points, currently 8% a year.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
+              "label": "HMRC interest rates for late and early payments (gov.uk)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "A careless inaccuracy costs up to 30%, reducible to nothing on unprompted disclosure; deliberate and concealed conduct up to 100%.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2007/11/schedule/24/paragraph/4",
+              "label": "Finance Act 2007, Schedule 24 para 4 (legislation.gov.uk)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "HMRC can determine the income tax the employer should have deducted and require the employer to pay it; the 2024 set-off of tax already paid covers off-payroll cases only.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/uksi/2003/2682/regulation/80",
+              "label": "Income Tax (PAYE) Regulations 2003, reg 80(2) (legislation.gov.uk)"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10037",
+              "label": "HMRC Employment Status Manual ESM10037 (gov.uk)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Workers on a five-day week get at least 28 days of paid leave a year, which may include public holidays.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/holiday-entitlement-rights",
+              "label": "Holiday entitlement (gov.uk)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "A wage deduction claim reaches back two years; leave the employer never recognised carries forward and can fall due when the work ends.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/23",
+              "label": "Employment Rights Act 1996, s.23(4A) (legislation.gov.uk)"
+            },
+            {
+              "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/13",
+              "label": "Working Time Regulations 1998, reg 13(17) (legislation.gov.uk)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "Telling HMRC unprompted about a careless error can reduce the penalty on it from 30% to nothing.",
+          "sources": [
+            {
+              "url": "https://www.legislation.gov.uk/ukpga/2007/11/schedule/24/paragraph/10",
+              "label": "Finance Act 2007, Schedule 24 para 10 (legislation.gov.uk)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.gov.uk/employment-status/employee",
+        "https://www.legislation.gov.uk/ukpga/1992/4/schedule/1",
+        "https://www.legislation.gov.uk/ukpga/1980/58/section/9",
+        "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates",
+        "https://www.legislation.gov.uk/ukpga/2007/11/schedule/24/paragraph/4",
+        "https://www.legislation.gov.uk/uksi/2003/2682/regulation/80",
+        "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10037",
+        "https://www.gov.uk/holiday-entitlement-rights",
+        "https://www.legislation.gov.uk/ukpga/1996/18/section/23",
+        "https://www.legislation.gov.uk/uksi/1998/1833/regulation/13",
+        "https://www.legislation.gov.uk/ukpga/2007/11/schedule/24/paragraph/10",
+        "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=gb.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=gb.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/united-kingdom",
+      "get_quotes_url": "https://besteor.co/match?country=united-kingdom&type=eor#matches"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "slug": "united-states",
+      "currency": "USD",
+      "reach_years": 3,
+      "reach_year_end": true,
+      "reach_years_deliberate": 99,
+      "reach_from": null,
+      "employee_share_usual": 0.2,
+      "employee_share_deliberate": 1,
+      "late_charge": {
+        "kind": "annualPct",
+        "pct": 8,
+        "capPct": null
+      },
+      "extra_pct_low": 10,
+      "extra_pct_high": 75,
+      "tax_pct_of_pay": 1.5,
+      "fine_local_low": 680,
+      "fine_local_high": 1380,
+      "leave_days_per_year": 0,
+      "worker_claim_years": 2,
+      "extra_months_per_year": 0,
+      "benchmark_24m_5k_usd": {
+        "months_worked": 24,
+        "usual_months_reached": 24,
+        "usual_total_usd": 16195,
+        "deliberate_months_reached": 24,
+        "deliberate_total_usd": 37892,
+        "one_more_month_usd": 687,
+        "usual_parts_usd": {
+          "employer": 9754,
+          "employee": 1836,
+          "late": 966,
+          "extra": 1159,
+          "tax": 1800,
+          "fine": 680
+        },
+        "deliberate_parts_usd": {
+          "employer": 9754,
+          "employee": 9180,
+          "late": 1578,
+          "extra": 14201,
+          "tax": 1800,
+          "fine": 1380
+        }
+      },
+      "left_out": [
+        "State payroll taxes, state unemployment insurance, state paid leave, and state penalties (such as California's USD 5,000 to 25,000 willful misclassification penalty).",
+        "Higher Section 3509(b) rates (40% of employee FICA and 3% income tax withholding) when Forms 1099 were not filed."
+      ],
+      "rules": {
+        "test": {
+          "label": "What decides",
+          "text": "For federal tax, the whole relationship is weighed, above all the company's right to direct and control the worker.",
+          "sources": [
+            {
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+              "label": "IRS: Independent contractor or employee (irs.gov)"
+            }
+          ]
+        },
+        "employee": {
+          "label": "The employee's own contributions",
+          "text": "Unless it disregarded the rule intentionally, the employer owes 20% of the employee's share, or 40% without Forms 1099, and cannot recover it from the person.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap25-sec3509.htm",
+              "label": "26 U.S.C. 3509(a)(2) (govinfo.gov)"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap25-sec3509.htm",
+              "label": "26 U.S.C. 3509(d)(1) (govinfo.gov)"
+            }
+          ]
+        },
+        "reach": {
+          "label": "How far back",
+          "text": "The IRS has three years from a filed return, deemed filed the following 15 April; with no return or a fraudulent one there is no time limit.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm",
+              "label": "26 U.S.C. 6501(a) (govinfo.gov)"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm",
+              "label": "26 U.S.C. 6501(c)(3) (govinfo.gov)"
+            }
+          ]
+        },
+        "late": {
+          "label": "The late charge",
+          "text": "The IRS underpayment interest rate is 8% a year for January to March 2027 and is reset every quarter.",
+          "sources": [
+            {
+              "url": "https://www.irs.gov/payments/quarterly-interest-rates",
+              "label": "IRS: Quarterly interest rates, 2027 (irs.gov)"
+            }
+          ]
+        },
+        "extra": {
+          "label": "The penalty on the contributions",
+          "text": "Deposits over 15 days late carry a 10% penalty, 15% after an IRS notice goes unmet; fraud adds 75% of the underpayment.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap68-subchapA-partI-sec6656.htm",
+              "label": "26 U.S.C. 6656(b) (govinfo.gov)"
+            },
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap68-subchapA-partII-sec6663.htm",
+              "label": "26 U.S.C. 6663(a) (govinfo.gov)"
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax",
+          "text": "The employer owes 1.5% of wages as income tax withholding, 3% without Forms 1099, whether or not the person paid their own tax.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap25-sec3509.htm",
+              "label": "26 U.S.C. 3509(a)(1) (govinfo.gov)"
+            },
+            {
+              "url": "https://www.irs.gov/publications/p15",
+              "label": "IRS Publication 15, for use in 2027 (irs.gov)"
+            }
+          ]
+        },
+        "fine": {
+          "label": "The fine",
+          "text": "A missing Form W-2 costs USD 340 to file plus 340 to furnish, or 690 each if intentional. California separately fines willful misclassification USD 5,000 to 25,000 per violation.",
+          "sources": [
+            {
+              "url": "https://www.irs.gov/payments/information-return-penalties",
+              "label": "IRS: Information return penalties, due 2027 (irs.gov)"
+            },
+            {
+              "url": "https://www.irs.gov/payments/information-return-penalties",
+              "label": "IRS: Information return penalties (irs.gov)"
+            },
+            {
+              "url": "https://www.labor.ca.gov/employmentstatus/faq/",
+              "label": "California Labor and Workforce Development Agency: FAQ (labor.ca.gov)"
+            }
+          ]
+        },
+        "leave": {
+          "label": "Paid leave",
+          "text": "Federal wage law requires no paid vacation or holidays.",
+          "sources": [
+            {
+              "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+              "label": "U.S. Department of Labor: Vacation leave (dol.gov)"
+            }
+          ]
+        },
+        "claims": {
+          "label": "How far back the person can claim",
+          "text": "Federal minimum wage and overtime claims reach back two years, three for a willful violation, counted back from when the claim is filed.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap9-sec255.htm",
+              "label": "29 U.S.C. 255(a) (govinfo.gov)"
+            }
+          ]
+        },
+        "clean": {
+          "label": "Putting it right yourself",
+          "text": "Under the voluntary settlement program, an eligible employer pays 10% of one year's reduced-rate employment tax, with no interest, penalties or audit of past years.",
+          "sources": [
+            {
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/voluntary-classification-settlement-program",
+              "label": "IRS: Voluntary Classification Settlement Program (irs.gov)"
+            }
+          ]
+        },
+        "changes": {
+          "label": "What changes in 2027",
+          "text": "A new Labor Department test for employee status under federal wage law takes effect on 22 January 2027; the tax test is unchanged.",
+          "sources": [
+            {
+              "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+              "label": "Federal Register 2026-23777, final rule (federalregister.gov)"
+            }
+          ]
+        }
+      },
+      "primary_source_urls": [
+        "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap25-sec3509.htm",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap66-subchapA-sec6501.htm",
+        "https://www.irs.gov/payments/quarterly-interest-rates",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap68-subchapA-partI-sec6656.htm",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap68-subchapA-partII-sec6663.htm",
+        "https://www.irs.gov/publications/p15",
+        "https://www.irs.gov/payments/information-return-penalties",
+        "https://www.labor.ca.gov/employmentstatus/faq/",
+        "https://www.dol.gov/general/topic/workhours/vacation_leave",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap9-sec255.htm",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/voluntary-classification-settlement-program",
+        "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical"
+      ],
+      "calculator_url": "https://besteor.co/contractor-misclassification-cost?team=us.usd.5000.202501#result",
+      "conversion_file_url": "https://besteor.co/contractor-conversion-file?team=us.usd.5000.202501",
+      "country_url": "https://besteor.co/countries/united-states",
+      "get_quotes_url": "https://besteor.co/match?country=united-states&type=eor#matches"
+    }
+  ]
+}
