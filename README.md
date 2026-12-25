@@ -1,6 +1,6 @@
 # BestEOR.co Open Global Employment & EOR Pricing Dataset (2027)
 
-Open, source-cited dataset covering **111 Employer of Record (EOR) providers** and **139 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Open, source-cited dataset covering **160 Employer of Record (EOR) providers** and **139 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
 
@@ -17,7 +17,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Updated 2026-12-24 Datasets & Role Hiring Costs
 
-- **Zenodo Archive (2026-12-24, 111 providers, 139 countries, 3,183 fees):** [DOI 10.5281/zenodo.25592107](https://doi.org/10.5281/zenodo.25592107) (concept DOI [10.5281/zenodo.22845248](https://doi.org/10.5281/zenodo.22845248)) | [Fee Benchmark DOI 10.5281/zenodo.24975552](https://doi.org/10.5281/zenodo.24975552)
+- **Zenodo Archive (2026-12-24, 160 providers, 139 countries, 3,183 fees):** [DOI 10.5281/zenodo.25592107](https://doi.org/10.5281/zenodo.25592107) (concept DOI [10.5281/zenodo.22845248](https://doi.org/10.5281/zenodo.22845248)) | [Fee Benchmark DOI 10.5281/zenodo.24975552](https://doi.org/10.5281/zenodo.24975552)
 - **2027 Statutory Employer Cost Changes (46 decided changes across 33 countries):** [Employer Costs by Country & 2027 Changes](https://besteor.co/employer-costs?utm_source=github&utm_medium=repo&utm_campaign=open-dataset#decided) | [Global Employment News & 2027 Tracker](https://besteor.co/news?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Cost to Hire by Role (Pay + Employer Taxes + Lowest EOR Fee):** [Software Developer by Country](https://besteor.co/cost-to-hire-a-software-developer?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/software-developer-pay.csv)) | [Virtual Assistant & Support Staff by Country](https://besteor.co/cost-to-hire-a-virtual-assistant?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/virtual-assistant-pay.csv)) | [EOR Providers That Also Recruit](https://besteor.co/employer-of-record-that-recruits?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Live MCP Server for AI Agents (9 read-only tools):** [BestEOR.co MCP Server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
@@ -105,3 +105,14 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
   - A2A Agent Card: `https://besteor.co/.well-known/agent-card.json`
   - MCP Server Card: `https://besteor.co/.well-known/mcp/server-card.json`
   - Live Streamable HTTP MCP Endpoint (7 tools incl. `compare_entity_vs_eor`): `https://besteor.co/api/mcp`
+
+### New 2027 Country & Regional Hiring Guides (Added Dec 25, 2026)
+
+- [Best EOR for Hiring Developers in Latin America (2027)](https://besteor.co/blog/best-eor-hiring-developers-latin-america-2027) (Brazil, Mexico, Colombia, Argentina, Costa Rica side by side)
+- [Best Employer of Record in Romania (2027): CAM & Costs](https://besteor.co/blog/romania-eor-hiring-guide-2027)
+- [Best Employer of Record in Costa Rica (2027): CCSS & Costs](https://besteor.co/blog/costa-rica-eor-hiring-guide-2027)
+- [Best Employer of Record in Austria (2027): Costs & Rules](https://besteor.co/blog/austria-eor-hiring-guide-2027)
+- [Best Employer of Record in Denmark (2027): Costs & Rules](https://besteor.co/blog/denmark-eor-hiring-guide-2027)
+- [Best Employer of Record in the UAE (2027): Visas & Costs](https://besteor.co/blog/uae-eor-hiring-guide-2027)
+- [Best Employer of Record in Japan (2027): Costs & Rules](https://besteor.co/blog/japan-eor-hiring-guide-2027)
+- [Best Employer of Record in Argentina (2027): Taxes & Costs](https://besteor.co/blog/argentina-eor-hiring-guide-2027)
