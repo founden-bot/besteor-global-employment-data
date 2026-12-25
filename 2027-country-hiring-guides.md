@@ -59,3 +59,16 @@ The identical starting fee in this table comes from the same provider publishing
 The MCP tool `compare_eor_providers` accepts a country name, slug or two-letter code alongside the providers. The response distinguishes prices stated for the country from a worldwide starting rate and includes each provider’s sources and the corresponding comparison page.
 
 This edition corrects the earlier table, which used worldwide starting fees even where a provider had published no fee for the country.
+
+## Additional 2027 Country & Regional Guides (Added Dec 25, 2026)
+
+| Market | Guide | Focus |
+| --- | --- | --- |
+| Latin America (5 hubs) | [Best EOR for Hiring Developers in Latin America (2027)](https://besteor.co/blog/best-eor-hiring-developers-latin-america-2027) | Brazil, Mexico, Colombia, Argentina, Costa Rica side by side |
+| Romania | [Best Employer of Record in Romania (2027)](https://besteor.co/blog/romania-eor-hiring-guide-2027) | 2.25% CAM employer levy, Revisal, Labor Code notice |
+| Costa Rica | [Best Employer of Record in Costa Rica (2027)](https://besteor.co/blog/costa-rica-eor-hiring-guide-2027) | CCSS employer taxes, mandatory aguinaldo, cesantia |
+| Austria | [Best Employer of Record in Austria (2027)](https://besteor.co/blog/austria-eor-hiring-guide-2027) | Social caps, Abfertigung Neu, 13th/14th salary CBAs |
+| Denmark | [Best Employer of Record in Denmark (2027)](https://besteor.co/blog/denmark-eor-hiring-guide-2027) | Fixed-krone ATP/AUB/Barsel levies, Salaried Employees Act |
+| United Arab Emirates | [Best Employer of Record in the UAE (2027)](https://besteor.co/blog/uae-eor-hiring-guide-2027) | Zero expat payroll tax, residence visa sponsorship, gratuity |
+| Japan | [Best Employer of Record in Japan (2027)](https://besteor.co/blog/japan-eor-hiring-guide-2027) | Shakai Hoken caps, Article 36 overtime, dismissal protection |
+| Argentina | [Best Employer of Record in Argentina (2027)](https://besteor.co/blog/argentina-eor-hiring-guide-2027) | Social security, Obra Social, aguinaldo SAC, severance |
