@@ -116,3 +116,8 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - [Best Employer of Record in the UAE (2027): Visas & Costs](https://besteor.co/blog/uae-eor-hiring-guide-2027)
 - [Best Employer of Record in Japan (2027): Costs & Rules](https://besteor.co/blog/japan-eor-hiring-guide-2027)
 - [Best Employer of Record in Argentina (2027): Taxes & Costs](https://besteor.co/blog/argentina-eor-hiring-guide-2027)
+- [Best Employer of Record in Switzerland (2027): Costs & Rules](https://besteor.co/blog/switzerland-eor-hiring-guide-2027)
+- [Best Employer of Record in Sweden (2027): Taxes & Costs](https://besteor.co/blog/sweden-eor-hiring-guide-2027)
+- [Best Employer of Record in Italy (2027): INPS, TFR & Costs](https://besteor.co/blog/italy-eor-hiring-guide-2027)
+- [Best Employer of Record in Israel (2027): Costs & Rules](https://besteor.co/blog/israel-eor-hiring-guide-2027)
+- [Best Employer of Record in the US (2027): FICA & Costs](https://besteor.co/blog/us-eor-hiring-guide-2027)
