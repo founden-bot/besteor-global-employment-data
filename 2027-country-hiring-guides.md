@@ -90,3 +90,15 @@ This edition corrects the earlier table, which used worldwide starting fees even
 - **Español (Spain hiring abroad):** [/es](https://besteor.co/es) + country pages at [/es/mexico](https://besteor.co/es/mexico), [/es/colombia](https://besteor.co/es/colombia), [/es/argentina](https://besteor.co/es/argentina), [/es/portugal](https://besteor.co/es/portugal), [/es/francia](https://besteor.co/es/francia), [/es/alemania](https://besteor.co/es/alemania)
 - **Français (France hiring abroad):** [/fr](https://besteor.co/fr) + country pages at [/fr/espagne](https://besteor.co/fr/espagne), [/fr/belgique](https://besteor.co/fr/belgique), [/fr/suisse](https://besteor.co/fr/suisse), [/fr/allemagne](https://besteor.co/fr/allemagne), [/fr/portugal](https://besteor.co/fr/portugal), [/fr/maroc](https://besteor.co/fr/maroc)
 - **Nederlands (Netherlands hiring abroad):** [/nl](https://besteor.co/nl) + country pages at [/nl/belgie](https://besteor.co/nl/belgie), [/nl/duitsland](https://besteor.co/nl/duitsland), [/nl/spanje](https://besteor.co/nl/spanje), [/nl/portugal](https://besteor.co/nl/portugal), [/nl/polen](https://besteor.co/nl/polen), [/nl/frankrijk](https://besteor.co/nl/frankrijk)
+
+## 2027 Commercial Buyer & Alternatives Guides
+
+- [EOR vs. Foreign Entity (2027): Break-Even Costs & Rules](https://besteor.co/blog/eor-vs-foreign-entity-2027)
+- [Best Remote.com Alternatives in 2027: Pricing, Entities & FX](https://besteor.co/blog/remote-alternatives-2027)
+- [Best Oyster HR Alternatives (2027): Fees & Owned Entities](https://besteor.co/blog/oyster-alternatives-2027)
+- [Best Employer of Record for Small Businesses in 2027](https://besteor.co/blog/best-eor-for-small-business-2027)
+- [Best Enterprise Employer of Record (2027): Entities & Risk](https://besteor.co/blog/best-eor-for-enterprise-2027)
+
+## Live MCP Server & Interactive MCP Apps Card
+
+Query the entire dataset live over Streamable HTTP MCP at `https://besteor.co/api/mcp` (public, read-only, no API key). MCP Apps-capable hosts (Claude, ChatGPT, VS Code, Cursor) also receive the inline SEP-1865 comparison card (`ui://besteor/results`, `text/html;profile=mcp-app`) across all 7 commercial comparison, matching, cost-estimation, and entity break-even tools.
