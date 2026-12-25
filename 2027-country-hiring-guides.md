@@ -72,3 +72,8 @@ This edition corrects the earlier table, which used worldwide starting fees even
 | United Arab Emirates | [Best Employer of Record in the UAE (2027)](https://besteor.co/blog/uae-eor-hiring-guide-2027) | Zero expat payroll tax, residence visa sponsorship, gratuity |
 | Japan | [Best Employer of Record in Japan (2027)](https://besteor.co/blog/japan-eor-hiring-guide-2027) | Shakai Hoken caps, Article 36 overtime, dismissal protection |
 | Argentina | [Best Employer of Record in Argentina (2027)](https://besteor.co/blog/argentina-eor-hiring-guide-2027) | Social security, Obra Social, aguinaldo SAC, severance |
+| Switzerland | [Best Employer of Record in Switzerland (2027)](https://besteor.co/blog/switzerland-eor-hiring-guide-2027) | SECO staff-leasing licence, AHV/BVG pension |
+| Sweden | [Best Employer of Record in Sweden (2027)](https://besteor.co/blog/sweden-eor-hiring-guide-2027) | Arbetsgivaravgifter payroll tax, LAS protection |
+| Italy | [Best Employer of Record in Italy (2027)](https://besteor.co/blog/italy-eor-hiring-guide-2027) | INPS social security, TFR severance accrual, CCNL |
+| Israel | [Best Employer of Record in Israel (2027)](https://besteor.co/blog/israel-eor-hiring-guide-2027) | Bituach Leumi, Section 14 severance, Shimu'a hearing |
+| United States | [Best Employer of Record in the US (2027)](https://besteor.co/blog/us-eor-hiring-guide-2027) | FICA/FUTA/SUTA payroll taxes, at-will rules, health benefits |
