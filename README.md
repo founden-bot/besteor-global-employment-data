@@ -18,6 +18,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Updated 2026-12-24 Datasets & Role Hiring Costs
 
+- **Zenodo permanent DOI (2027 Contractor Misclassification Dataset, CC BY 4.0):** [10.5281/zenodo.25641095](https://zenodo.org/records/25641095)
 - **Zenodo Archive (2026-12-24, 160 providers, 139 countries, 3,183 fees):** [DOI 10.5281/zenodo.25592107](https://doi.org/10.5281/zenodo.25592107) (concept DOI [10.5281/zenodo.22845248](https://doi.org/10.5281/zenodo.22845248)) | [Fee Benchmark DOI 10.5281/zenodo.24975552](https://doi.org/10.5281/zenodo.24975552)
 - **2027 Statutory Employer Cost Changes (46 decided changes across 33 countries):** [Employer Costs by Country & 2027 Changes](https://besteor.co/employer-costs?utm_source=github&utm_medium=repo&utm_campaign=open-dataset#decided) | [Global Employment News & 2027 Tracker](https://besteor.co/news?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Cost to Hire by Role (Pay + Employer Taxes + Lowest EOR Fee):** [Software Developer by Country](https://besteor.co/cost-to-hire-a-software-developer?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/software-developer-pay.csv)) | [Virtual Assistant & Support Staff by Country](https://besteor.co/cost-to-hire-a-virtual-assistant?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/virtual-assistant-pay.csv)) | [EOR Providers That Also Recruit](https://besteor.co/employer-of-record-that-recruits?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
