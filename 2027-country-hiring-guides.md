@@ -77,3 +77,5 @@ This edition corrects the earlier table, which used worldwide starting fees even
 | Italy | [Best Employer of Record in Italy (2027)](https://besteor.co/blog/italy-eor-hiring-guide-2027) | INPS social security, TFR severance accrual, CCNL |
 | Israel | [Best Employer of Record in Israel (2027)](https://besteor.co/blog/israel-eor-hiring-guide-2027) | Bituach Leumi, Section 14 severance, Shimu'a hearing |
 | United States | [Best Employer of Record in the US (2027)](https://besteor.co/blog/us-eor-hiring-guide-2027) | FICA/FUTA/SUTA payroll taxes, at-will rules, health benefits |
+| Europe (14 hubs) | [Best EOR for Hiring Developers in Europe (2027)](https://besteor.co/blog/best-eor-hiring-developers-europe-2027) | 14 European hubs compared on payroll tax, AUG/SECO/KRAZ & fees |
+| Asia-Pacific (5 hubs) | [Best EOR for Hiring Developers in Asia-Pacific (2027)](https://besteor.co/blog/best-eor-hiring-developers-apac-2027) | Philippines, Vietnam, Singapore, Australia, Japan compared |
