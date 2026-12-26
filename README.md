@@ -5,6 +5,17 @@ Open, source-cited dataset covering **160 Employer of Record (EOR) providers** a
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
 
 
+## 2027 CFO, Founder & People Ops Toolkit (Updated December 26, 2026)
+
+- **Free 3-Year Own Company vs. EOR Excel Model (16 Countries):** [Download templates/own-company-or-eor-model-2027.xlsx](./templates/own-company-or-eor-model-2027.xlsx) | [Live Generator on BestEOR.co](https://besteor.co/data/templates/own-company-or-eor-model.xlsx?via=github)
+- **16 One-Country EOR vs. Own Entity Break-Even Pages:** [Full 16-Country Markdown Benchmark](./2027-own-company-vs-eor-by-country.md) ([GitHub Pages](https://founden-bot.github.io/besteor-global-employment-data/2027-own-company-vs-eor-by-country.html)) | [BestEOR.co Hub](https://besteor.co/eor-vs-own-entity?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **16 One-Country Contractor Misclassification Cost Pages:** [Full 16-Country Risk Benchmark](./2027-contractor-misclassification-risk.md) ([GitHub Pages](https://founden-bot.github.io/besteor-global-employment-data/2027-contractor-misclassification-risk.html)) | [BestEOR.co Calculator](https://besteor.co/contractor-misclassification-cost?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
+- **Self-Serve 2027 International Hiring & Compliance Kits:**
+  - [Contractor Conversion File (USD 149)](https://besteor.co/contractor-conversion-file?utm_source=github&utm_medium=repo&utm_campaign=open-dataset): ranked conversion priority, 3 compliant 2027 salary offers per contractor, 12-month cashflow model, and transition letters across 16 countries
+  - [White-Label Employer Cost Calculator (USD 490/yr)](https://besteor.co/white-label-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=open-dataset): embeddable calculator with official statutory employer rates kept current
+  - [List of Companies Using an EOR (USD 250)](https://besteor.co/eor-users-list?utm_source=github&utm_medium=repo&utm_campaign=open-dataset): verified companies disclosing EOR usage or entity migration in live job posts
+  - [AI Answer Report for EOR Providers (USD 150)](https://besteor.co/ai-answer-report?utm_source=github&utm_medium=repo&utm_campaign=open-dataset): country-by-country audit of what AI assistants say about your EOR service
+
 ## Direct Markdown Reference Tables (2027)
 
 - [2027 Country Employer Cost, Mandatory Benefits & EOR-vs-Own-Entity Break-Even Benchmark (60 Countries)](./2027-employer-cost-and-entity-breakeven.md) ([CSV](./data/eor-cost-and-entity-breakeven-2027.csv), [JSON](./data/eor-cost-and-entity-breakeven-2027.json), [Interactive Calculator](https://besteor.co/tools/employer-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027)) (Zenodo DOI: [https://doi.org/10.5281/zenodo.25644819](https://doi.org/10.5281/zenodo.25644819))
