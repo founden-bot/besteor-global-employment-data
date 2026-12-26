@@ -1,0 +1,61 @@
+country,country_code,currency,changed_jan_2027,usual_dec_2026_local,usual_jan_2027_local,usual_monthly_change_local,high_dec_2026_local,high_jan_2027_local,high_monthly_change_local,ceiling_resets_count,changed_rules,page_url
+"Argentina",AR,ARS,no,2136971.25,2136971.25,0,5278571.25,5278571.25,0,0,"",https://besteor.co/countries/argentina
+"Australia",AU,AUD,no,1413.15,1413.15,0,3303.47,3303.47,0,0,"",https://besteor.co/countries/australia
+"Austria",AT,EUR,yes,1410.21,1409.28,-0.93,2424.82,2521.48,96.66,0,"Health insurance; Pension insurance; Unemployment insurance; Accident insurance; Housing subsidy contribution (Vienna); Insolvency pay fund levy; Family burden fund levy; Chamber surcharge (Vienna)",https://besteor.co/countries/austria
+"Belgium",BE,EUR,no,1285.45,1285.45,0,3008.5,3008.5,0,0,"Index moderation contribution",https://besteor.co/countries/belgium
+"Brazil",BR,BRL,no,9744,9744,0,23664,23664,0,0,"",https://besteor.co/countries/brazil
+"Bulgaria",BG,EUR,yes,435.16,454.08,18.92,435.16,454.08,18.92,0,"State pension insurance; Sickness and maternity; Unemployment insurance; Universal pension fund (second pillar); Health insurance; Work accident and disease",https://besteor.co/countries/bulgaria
+"Canada",CA,CAD,yes,372.4,702.94,330.54,331.5,1682.55,1351.05,2,"Canada Pension Plan; Second CPP contribution; Employment Insurance premium",https://besteor.co/countries/canada
+"Chile",CL,CLP,yes,288572.19,288861.03,288.84,301410.58,301934.5,523.92,0,"Employer pension and SIS; Unemployment insurance; Work accident insurance; Child illness insurance (SANNA)",https://besteor.co/countries/chile
+"China",CN,CNY,no,11451,11451,0,13938.04,13938.04,0,0,"",https://besteor.co/countries/china
+"Colombia",CO,COP,no,2808740,2808740,0,12309020,12309020,0,0,"Pension contribution; Health contribution; SENA training levy; Family welfare levy (ICBF); Family compensation fund; Occupational risk insurance",https://besteor.co/countries/colombia
+"Costa Rica",CR,CRC,no,590260,590260,0,1421990,1421990,0,0,"",https://besteor.co/countries/costa-rica
+"Croatia",HR,EUR,no,775.5,775.5,0,1815,1815,0,0,"",https://besteor.co/countries/croatia
+"Cyprus",CY,EUR,yes,723.8,723.8,0,1141.91,1177.82,35.91,0,"Social Insurance Fund; Redundancy Fund; Human resource development levy",https://besteor.co/countries/cyprus
+"Czechia",CZ,CZK,yes,37488,37488,0,25056,92016,66960,1,"Social insurance and employment policy",https://besteor.co/countries/czechia
+"Denmark",DK,DKK,yes,681.82,689.34,7.52,681.82,689.34,7.52,0,"Employers' education contribution (AUB); Maternity fund (Barsel.dk); Financing contribution (incl. wage guarantee); Work injury and disease (AES)",https://besteor.co/countries/denmark
+"Egypt",EG,EGP,yes,3131.25,3715.25,584,3131.25,3715.25,584,0,"Old age, disability, death; Sickness insurance; Work injury insurance; Unemployment insurance; End of service reward account",https://besteor.co/countries/egypt
+"Estonia",EE,EUR,no,1588.6,1588.6,0,3718,3718,0,0,"Social tax",https://besteor.co/countries/estonia
+"Finland",FI,EUR,yes,976.33,965.05,-11.28,2285.03,2258.63,-26.4,0,"Health insurance contribution; Unemployment insurance; Work accident insurance",https://besteor.co/countries/finland
+"France",FR,EUR,yes,1972.31,1973.43,1.12,4802.41,4803.53,1.12,0,"State pension, capped; Unemployment insurance; Wage guarantee scheme; Supplementary pension; Pension balancing contribution; Pension technical contribution; Executive employment association; Executive death and disability; Levy on insurance premium; General reduction for employers",https://besteor.co/countries/france
+"Germany",DE,EUR,yes,1036.26,1037.2,0.94,1589.58,1695.45,105.87,0,"Pension insurance; Unemployment insurance; Health insurance; Long-term care insurance; Insolvency levy (U3); Maternity pay levy (U2)",https://besteor.co/countries/germany
+"Greece",GR,EUR,no,1024.13,1024.13,0,1691.33,1691.33,0,0,"",https://besteor.co/countries/greece
+"Hong Kong",HK,HKD,no,1500,1500,0,1500,1500,0,0,"",https://besteor.co/countries/hong-kong
+"Hungary",HU,HUF,no,221000,221000,0,533000,533000,0,0,"",https://besteor.co/countries/hungary
+"India",IN,INR,no,3250,3250,0,3250,3250,0,0,"",https://besteor.co/countries/india
+"Indonesia",ID,IDR,no,4602526,4602526,0,10029726,10029726,0,0,"",https://besteor.co/countries/indonesia
+"Ireland",IE,EUR,yes,606.3,606.3,0,1254,1419,165,1,"Employer social insurance (PRSI)",https://besteor.co/countries/ireland
+"Israel",IL,ILS,no,2699.11,2699.11,0,4523.11,4523.11,0,0,"",https://besteor.co/countries/israel
+"Italy",IT,EUR,yes,1433.97,1433.97,0,1045.34,3356.1,2310.76,1,"",https://besteor.co/countries/italy
+"Japan",JP,JPY,no,111970.2,111970.2,0,153759,153759,0,0,"",https://besteor.co/countries/japan
+"Kenya",KE,KES,no,16280,16280,0,30530,30530,0,0,"",https://besteor.co/countries/kenya
+"Latvia",LV,EUR,no,1109.09,1109.09,0,2595.26,2595.26,0,0,"",https://besteor.co/countries/latvia
+"Lithuania",LT,EUR,no,83.19,83.19,0,194.7,194.7,0,0,"Unemployment insurance; Work accident insurance",https://besteor.co/countries/lithuania
+"Luxembourg",LU,EUR,yes,624.63,630.51,5.88,1461.9,1475.65,13.75,0,"Health insurance; Sickness cash benefit supplement; Pension insurance; Accident insurance; Employers' mutual fund; Occupational health service",https://besteor.co/countries/luxembourg
+"Malaysia",MY,MYR,no,2846.03,2846.03,0,6616.03,6616.03,0,0,"",https://besteor.co/countries/malaysia
+"Mexico",MX,MXN,yes,22986.28,23958.04,971.76,28626.28,29598.04,971.76,0,"Sickness cash benefits; Pensioners' medical care; Disability and life insurance; Childcare and social benefits; Work risk insurance; Retirement savings (SAR); Old-age and severance; INFONAVIT housing fund",https://besteor.co/countries/mexico
+"Netherlands",NL,EUR,yes,869.03,902.87,33.84,1223.56,1321.37,97.81,0,"Disability insurance (Aof); Childcare surcharge; Unemployment insurance (Awf); Health insurance employer levy; Return-to-work fund (Whk)",https://besteor.co/countries/netherlands
+"New Zealand",NZ,NZD,no,334.8,334.8,0,783.05,783.05,0,0,"",https://besteor.co/countries/new-zealand
+"Nigeria",NG,NGN,no,840000,840000,0,2040000,2040000,0,0,"",https://besteor.co/countries/nigeria
+"Norway",NO,NOK,no,8191,8191,0,19658.4,19658.4,0,0,"",https://besteor.co/countries/norway
+"Peru",PE,PEN,no,1530,1530,0,3780,3780,0,0,"",https://besteor.co/countries/peru
+"Philippines",PH,PHP,no,6230,6230,0,6230,6230,0,0,"",https://besteor.co/countries/philippines
+"Poland",PL,PLN,yes,4090.8,4090.8,0,1610,9740,8130,2,"Old-age pension insurance; Disability insurance",https://besteor.co/countries/poland
+"Portugal",PT,EUR,no,1116.25,1116.25,0,2612.5,2612.5,0,0,"",https://besteor.co/countries/portugal
+"Romania",RO,RON,no,562.5,562.5,0,1350,1350,0,0,"",https://besteor.co/countries/romania
+"Saudi Arabia",SA,SAR,no,380,380,0,900,900,0,0,"",https://besteor.co/countries/saudi-arabia
+"Serbia",RS,RSD,yes,83325,83325,0,111022.23,123736.11,12713.88,0,"Pension and disability insurance; Health insurance",https://besteor.co/countries/serbia
+"Singapore",SG,SGD,no,1116.25,1116.25,0,1371.25,1371.25,0,0,"",https://besteor.co/countries/singapore
+"Slovakia",SK,EUR,no,1701.4,1701.4,0,3982,3982,0,0,"Sickness insurance; Old-age pension insurance; Disability insurance; Unemployment insurance; Short-time work support insurance; Wage guarantee insurance; Reserve solidarity fund",https://besteor.co/countries/slovakia
+"South Africa",ZA,ZAR,no,1067.12,1067.12,0,2277.12,2277.12,0,0,"",https://besteor.co/countries/south-africa
+"South Korea",KR,KRW,yes,740042.8,758346.9,18304.1,1332769,1353612,20843,0,"National Pension; Long-term care insurance",https://besteor.co/countries/south-korea
+"Spain",ES,EUR,yes,1511.05,1514.81,3.76,1707.01,1797.95,90.94,0,"Common contingencies; Unemployment (indefinite contract); Wage guarantee fund (FOGASA); Vocational training; Intergenerational equity levy (MEI); Work accident and illness; Solidarity levy above ceiling",https://besteor.co/countries/spain
+"Sweden",SE,SEK,no,16338.4,16338.4,0,40846,40846,0,0,"",https://besteor.co/countries/sweden
+"Switzerland",CH,CHF,yes,424.03,422.28,-1.75,1010.25,1014.5,4.25,0,"Occupational pension minimum (at age thirty-five)",https://besteor.co/countries/switzerland
+"Thailand",TH,THB,yes,915,1340,425,915,1940,1025,0,"Employee Welfare Fund",https://besteor.co/countries/thailand
+"Turkey",TR,TRY,yes,56550,56550,0,64656.23,84105.95,19449.72,0,"Social security (SGK) premiums; Unemployment insurance",https://besteor.co/countries/turkey
+"Ukraine",UA,UAH,yes,38046.8,42002.4,3955.6,38046.8,42002.4,3955.6,0,"Unified social contribution",https://besteor.co/countries/ukraine
+"United Arab Emirates",AE,AED,no,0,0,0,0,0,0,0,"",https://besteor.co/countries/united-arab-emirates
+"United Kingdom",GB,GBP,no,643.35,643.35,0,1504.52,1504.52,0,0,"",https://besteor.co/countries/united-kingdom
+"United States",US,USD,yes,382.5,587.5,205,918,1205,287,3,"Social Security tax; Federal unemployment tax",https://besteor.co/countries/united-states
+"Vietnam",VN,VND,yes,12447000,12525000,78000,12447000,12525000,78000,0,"Unemployment insurance (Region I)",https://besteor.co/countries/vietnam
