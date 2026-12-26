@@ -1,0 +1,15 @@
+comparison_slug,provider_a,provider_a_fee,provider_a_model,provider_a_deposit,provider_b,provider_b_fee,provider_b_model,provider_b_deposit,live_comparison_url
+deel-vs-remote,Deel,$599 /mo,Hybrid EOR,required,Remote,$599 /mo,Owned-entity EOR,sometimes,https://besteor.co/compare/deel-vs-remote
+deel-vs-oyster-hr,Deel,$599 /mo,Hybrid EOR,required,Oyster HR,$599 /mo,Aggregator EOR,required,https://besteor.co/compare/deel-vs-oyster-hr
+deel-vs-rippling,Deel,$599 /mo,Hybrid EOR,required,Rippling,Custom quote,Hybrid EOR,required,https://besteor.co/compare/deel-vs-rippling
+deel-vs-remofirst,Deel,$599 /mo,Hybrid EOR,required,RemoFirst,$199 /mo,Aggregator EOR,required,https://besteor.co/compare/deel-vs-remofirst
+deel-vs-velocity-global-pebl,Deel,$599 /mo,Hybrid EOR,required,Velocity Global (Pebl),$399 /mo,Hybrid EOR,required,https://besteor.co/compare/deel-vs-velocity-global-pebl
+remofirst-vs-remote,RemoFirst,$199 /mo,Aggregator EOR,required,Remote,$599 /mo,Owned-entity EOR,sometimes,https://besteor.co/compare/remofirst-vs-remote
+oyster-hr-vs-remofirst,Oyster HR,$599 /mo,Aggregator EOR,required,RemoFirst,$199 /mo,Aggregator EOR,required,https://besteor.co/compare/oyster-hr-vs-remofirst
+oyster-hr-vs-velocity-global-pebl,Oyster HR,$599 /mo,Aggregator EOR,required,Velocity Global (Pebl),$399 /mo,Hybrid EOR,required,https://besteor.co/compare/oyster-hr-vs-velocity-global-pebl
+remote-vs-velocity-global-pebl,Remote,$599 /mo,Owned-entity EOR,sometimes,Velocity Global (Pebl),$399 /mo,Hybrid EOR,required,https://besteor.co/compare/remote-vs-velocity-global-pebl
+rippling-vs-velocity-global-pebl,Rippling,Custom quote,Hybrid EOR,required,Velocity Global (Pebl),$399 /mo,Hybrid EOR,required,https://besteor.co/compare/rippling-vs-velocity-global-pebl
+remofirst-vs-velocity-global-pebl,RemoFirst,$199 /mo,Aggregator EOR,required,Velocity Global (Pebl),$399 /mo,Hybrid EOR,required,https://besteor.co/compare/remofirst-vs-velocity-global-pebl
+papaya-global-vs-remote,Papaya Global,$499 /mo,Aggregator EOR,not-published,Remote,$599 /mo,Owned-entity EOR,sometimes,https://besteor.co/compare/papaya-global-vs-remote
+oyster-hr-vs-playroll,Oyster HR,$599 /mo,Aggregator EOR,required,Playroll,$399 /mo,Hybrid EOR,required,https://besteor.co/compare/oyster-hr-vs-playroll
+playroll-vs-remote,Playroll,$399 /mo,Hybrid EOR,required,Remote,$599 /mo,Owned-entity EOR,sometimes,https://besteor.co/compare/playroll-vs-remote
