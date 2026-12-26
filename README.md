@@ -183,3 +183,16 @@ Live zero-auth JSON query example (OpenAPI 3.1 spec at `https://besteor.co/opena
 ```bash
 curl -s "https://besteor.co/api/public/budget?hires=germany:95000:2,united-kingdom:85000:1&role=Engineering"
 ```
+
+### Pay-Per-Call AI Agent API (Stripe MPP & x402)
+
+Autonomous procurement, finance, and HR agents that cannot sign up or hold an API key can call BestEOR.co's comprehensive 2027 hiring compliance endpoint per request for **$0.05/call** via **Stripe Machine Payments Protocol (MPP on Tempo USDC.e, gas sponsored)** or **x402 (Base USDC)**:
+
+```bash
+curl -i "https://besteor.co/api/v1/eor-audit?country=germany&salary=100000&people=2&months=12"
+```
+
+- **Discovery:** OpenAPI 3.1 payment metadata (`x-payment-info` for both `mppx`/`mpp.dev` and `@agentcash/discovery`/`x402scan`/`MPPScan`) is served at `https://besteor.co/openapi.json`, alongside `https://besteor.co/.well-known/agent-card.json` (A2A) and `https://besteor.co/.well-known/ai-catalog.json`.
+- **Single-request payload:** January 2027 rule-by-rule statutory employer payroll taxes, ranked EOR quotes, 3-year entity-vs-EOR break-even modeling (16 core markets), statutory contractor misclassification back-liability (16 core markets), and prefilled Excel workbook URLs.
+- **No charge on bad input:** Requests carrying a decoded MPP or x402 credential with invalid parameters return `400` before payment verification.
+- **Interactive 6-Corridor Benchmark:** `https://besteor.co/tools/hiring-corridors-2027` (permanent Figshare DOI `https://doi.org/10.6084/m9.figshare.35496349.v1`).
