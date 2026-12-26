@@ -7,6 +7,7 @@ Plan 2027 hires across multiple countries in one Excel or Google Sheets workbook
 - **Interactive page and custom team prefill:** [besteor.co/headcount-budget-template](https://besteor.co/headcount-budget-template?utm_source=github&utm_medium=pages&utm_campaign=headcount-budget-2027)
 - **Direct Excel download (repo copy):** [`templates/international-headcount-budget-2027.xlsx`](./templates/international-headcount-budget-2027.xlsx)
 - **Dynamic URL prefill for any team:** `https://besteor.co/data/templates/international-headcount-budget-2027.xlsx?hires=germany:85000:2,united-kingdom:90000:1,poland:60000:1&via=github`
+- **Zenodo CC BY 4.0 DOI Archive:** [10.5281/zenodo.25657035](https://zenodo.org/records/25657035)
 - **Multi-country EOR cost calculator:** [besteor.co/tools/eor-cost-calculator](https://besteor.co/tools/eor-cost-calculator?utm_source=github&utm_medium=pages&utm_campaign=headcount-budget-2027)
 
 ## What Is Inside the Workbook
