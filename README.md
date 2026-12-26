@@ -69,6 +69,10 @@ Query live EOR fees, country employer costs, and side-by-side provider compariso
 - **Endpoint:** `https://besteor.co/api/mcp` (Streamable HTTP, public, read-only, no API key required)
 - **Setup instructions & tool schema:** [https://besteor.co/mcp-server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Tools:** `list_eor_providers`, `get_eor_provider`, `compare_eor_providers`, `get_country_employment_costs`, `match_eor_providers`, `estimate_eor_cost`, `build_headcount_budget`
+- **OpenAPI 3.1 REST API (Custom GPT Actions, Gemini, LangChain, n8n, Zapier, CFO scripts; no key required):**
+  - OpenAPI 3.1 Spec: `https://besteor.co/openapi.json`
+  - Multi-country 2027 hiring budget JSON (1 to 5 countries, returns prefilled 12-month Excel workbook, CFO PDF/CSV brief, and quote links): `https://besteor.co/api/public/budget?hires=germany:95000:2,united-kingdom:85000:1&role=Engineering`
+  - Single-country 2027 employer cost & EOR fee JSON (139 countries): `https://besteor.co/api/public/country?country=germany`
 
 ## Files in this repository
 
