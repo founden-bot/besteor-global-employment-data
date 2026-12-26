@@ -21,7 +21,7 @@ Maintained by [BestEOR.co](https://besteor.co/tools/eor-invoice-check?utm_source
 - **Contractor Conversion File (Self-Serve, USD 149 once, instant download):** Ranked back-liability, three compliant 2027 salary offers per contractor, 12-month budget, transition letters, CSV workbook & board PDF: [besteor.co/contractor-conversion-file](https://besteor.co/contractor-conversion-file?utm_source=github&utm_medium=benchmark&utm_campaign=jan-2027-invoice) ([inspect sample](https://besteor.co/contractor-conversion-file/sample?utm_source=github&utm_medium=benchmark&utm_campaign=jan-2027-invoice))
 - **White-Label 2027 Hiring Cost Calculator for EOR/Payroll Sites (Self-Serve, USD 490/yr):** [besteor.co/white-label-cost-calculator](https://besteor.co/white-label-cost-calculator?utm_source=github&utm_medium=benchmark&utm_campaign=jan-2027-invoice)
 - **Permanent Zenodo Archive (CC BY 4.0 PDF + CSV + JSON):** [DOI 10.5281/zenodo.25650464](https://doi.org/10.5281/zenodo.25650464)
-- **Download raw CSV:** [data/january-2027-employer-tax-changes.csv](./data/january-2027-employer-tax-changes.csv)
+- **Download raw data (CC BY 4.0):** [CSV](./data/january-2027-employer-tax-changes.csv) | [JSON](./data/january-2027-employer-tax-changes.json) | [RSS 2.0 Feed](https://besteor.co/feed.xml)
 
 ## The 26 Countries Where Statutory Employer Costs Change on January 1, 2027
 
