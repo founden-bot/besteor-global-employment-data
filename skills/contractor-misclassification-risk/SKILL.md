@@ -28,3 +28,9 @@ Supported 16 countries: Australia (AU), Belgium (BE), Canada (CA), Chile (CL), F
 2. **Itemized statutory breakdown:** Employer social contributions, employee contributions where owed by the employer, statutory late interest/surcharges, penalties, per-worker fines, wage-tax liability where applicable, paid annual leave, and mandatory extra months.
 3. **What the sum leaves out:** Always surface `left_out` (dismissal, overtime, and case-specific claims) and cite the primary statutory source URLs in `cited_rules`.
 4. **Action links:** Link the pre-filled interactive calculator (`calculator_url`), the USD 149 board-ready Contractor Conversion File (`conversion_file_url` and live sample `conversion_file_sample_url`), and EOR quotes for converting the worker compliantly (`get_quotes_url`).
+
+## Direct Web & Open Data References
+
+- **One-Country 2027 Misclassification Cost Pages (16 countries):** `https://besteor.co/contractor-misclassification-cost/<country-slug>` (e.g. `/contractor-misclassification-cost/germany`, `/contractor-misclassification-cost/france`, `/contractor-misclassification-cost/poland`)
+- **Self-Serve Contractor Conversion File (USD 149 once):** `https://besteor.co/contractor-conversion-file` (live sample: `https://besteor.co/contractor-conversion-file/sample`)
+- **CC BY 4.0 Open Dataset:** `https://besteor.co/data/contractor-misclassification-2027.json` | `https://besteor.co/data/contractor-misclassification-2027.csv` (Zenodo DOI `10.5281/zenodo.25641095`)
