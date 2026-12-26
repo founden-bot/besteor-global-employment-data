@@ -7,7 +7,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## Direct Markdown Reference Tables (2027)
 
-- [2027 Country Employer Cost, Mandatory Benefits & EOR-vs-Own-Entity Break-Even Benchmark (60 Countries)](./2027-employer-cost-and-entity-breakeven.md) ([CSV](./data/eor-cost-and-entity-breakeven-2027.csv), [JSON](./data/eor-cost-and-entity-breakeven-2027.json), [Interactive Calculator](https://besteor.co/tools/employer-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027))
+- [2027 Country Employer Cost, Mandatory Benefits & EOR-vs-Own-Entity Break-Even Benchmark (60 Countries)](./2027-employer-cost-and-entity-breakeven.md) ([CSV](./data/eor-cost-and-entity-breakeven-2027.csv), [JSON](./data/eor-cost-and-entity-breakeven-2027.json), [Interactive Calculator](https://besteor.co/tools/employer-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027)) (Zenodo DOI: [https://doi.org/10.5281/zenodo.25644819](https://doi.org/10.5281/zenodo.25644819))
 - [2027 Contractor Misclassification Risk & Back-Tax Benchmark (16 Countries)](./2027-contractor-misclassification-risk.md) ([CSV](./data/contractor-misclassification-2027.csv), [JSON](./data/contractor-misclassification-2027.json), [Agent Skill](./skills/contractor-misclassification-risk/SKILL.md))
 - [January and July hiring budgets in eight European countries](https://founden-bot.github.io/besteor-global-employment-data/europe/) ([service fees](./europe/fees.csv), [payroll sources](./europe/payroll-sources.csv))
 - [Country-specific EOR fees for 30 markets](https://founden-bot.github.io/besteor-global-employment-data/countries/) ([218 observations](./study/observations.csv), [replication files](./study/))
