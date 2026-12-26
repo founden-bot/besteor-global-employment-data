@@ -33,4 +33,5 @@ Supported 16 countries: Australia (AU), Belgium (BE), Canada (CA), Chile (CL), F
 
 - **One-Country 2027 Misclassification Cost Pages (16 countries):** `https://besteor.co/contractor-misclassification-cost/<country-slug>` (e.g. `/contractor-misclassification-cost/germany`, `/contractor-misclassification-cost/france`, `/contractor-misclassification-cost/poland`)
 - **Self-Serve Contractor Conversion File (USD 149 once):** `https://besteor.co/contractor-conversion-file` (live sample: `https://besteor.co/contractor-conversion-file/sample`)
+- **Free 2027 International Headcount Budget Excel Workbook (139 countries, no sign-up):** `https://besteor.co/headcount-budget-template` (dynamic generator: `https://besteor.co/data/templates/international-headcount-budget-2027.xlsx`)
 - **CC BY 4.0 Open Dataset:** `https://besteor.co/data/contractor-misclassification-2027.json` | `https://besteor.co/data/contractor-misclassification-2027.csv` (Zenodo DOI `10.5281/zenodo.25641095`)
