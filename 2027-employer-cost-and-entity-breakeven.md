@@ -7,6 +7,7 @@ Primary-source-cited January 2027 statutory employer payroll taxes (computed rul
 - **Full 139-Country EOR Cost Calculator & PDF/CSV CFO Briefs:** [besteor.co/tools/eor-cost-calculator](https://besteor.co/tools/eor-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027)
 - **Self-serve CFO products:** [Contractor Conversion File (USD 149)](https://besteor.co/contractor-conversion-file?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027) and [White-Label Hiring Cost Calculator (USD 490/yr)](https://besteor.co/white-label-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=employer-cost-2027)
 - **Raw data (CC BY 4.0):** [eor-cost-and-entity-breakeven-2027.csv](./data/eor-cost-and-entity-breakeven-2027.csv), [eor-cost-and-entity-breakeven-2027.json](./data/eor-cost-and-entity-breakeven-2027.json), and live JSON at `https://besteor.co/data/eor-cost-and-entity-breakeven-2027.json`
+- **Zenodo Citable Archive (DOI):** [https://doi.org/10.5281/zenodo.25644819](https://doi.org/10.5281/zenodo.25644819) (includes the [house-styled 2027 PDF benchmark report](https://zenodo.org/records/25644820/files/BestEOR-2027-Global-Employer-Cost-and-Entity-Breakeven-Report.pdf?download=1))
 - **Live MCP server (Streamable HTTP, public, read-only, no key):** `https://besteor.co/api/mcp` (`estimate_eor_cost`, `compare_entity_vs_eor`, `get_country_employment_costs`, `match_eor_providers`)
 
 ## 1. Major Hiring Markets: 2027 Statutory Taxes, Mandatory Benefits & Entity Break-Even (16 Countries)
