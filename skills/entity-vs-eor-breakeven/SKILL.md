@@ -35,3 +35,10 @@ Optional overrides: `monthly_fee_usd`, `setup_cost_usd`, `annual_compliance_usd`
 - Interactive Break-Even Calculator: `https://besteor.co/tools/entity-vs-eor-breakeven`
 - CFO Break-Even Playbook: `https://besteor.co/playbooks/entity-setup-vs-eor-breakeven`
 - EOR vs. Foreign Entity (2027 Guide): `https://besteor.co/blog/eor-vs-foreign-entity-2027`
+
+## Machine-Readable 2027 Dataset & Unified Calculator
+
+- **Unified 2027 Country Employer Cost & EOR-vs-Own-Entity Calculator (20 major markets):** `https://besteor.co/tools/employer-cost-calculator`
+- **Dedicated Entity vs. EOR Break-Even Workspace (16 markets, 1 to 50 hires):** `https://besteor.co/tools/entity-vs-eor-breakeven`
+- **Open CC BY 4.0 JSON & CSV Dataset (60 rule-by-rule countries, January 2027 statutory payroll taxes at $60k/$100k/$120k, mandatory benefits, EOR fees, and 3-year break-even headcounts):** `https://besteor.co/data/eor-cost-and-entity-breakeven-2027.json` | `https://besteor.co/data/eor-cost-and-entity-breakeven-2027.csv`
+- **Self-serve CFO products:** Contractor Conversion File (USD 149) at `https://besteor.co/contractor-conversion-file` and White-Label Hiring Cost Calculator (USD 490/yr) at `https://besteor.co/white-label-cost-calculator`.
