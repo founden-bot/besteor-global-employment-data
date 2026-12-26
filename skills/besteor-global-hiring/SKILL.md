@@ -23,10 +23,11 @@ Connect via Streamable HTTP MCP:
 - **Cursor (`.cursor/mcp.json`):** `{"mcpServers":{"besteor":{"url":"https://besteor.co/api/mcp"}}}`
 - **VS Code (`.vscode/mcp.json`):** `{"servers":{"besteor":{"type":"http","url":"https://besteor.co/api/mcp"}}}`
 
-## Tools to Call (10 Read-Only Tools)
+## Tools to Call (11 Read-Only Tools, MCP Registry `v1.0.4`)
 
 1. **`get_country_employment_costs`** (`{ "country": "Germany" }`): Returns 2027 statutory employer contribution rates, minimum wage, leave, notice, severance, upcoming statutory changes, and country-specific published EOR fees.
-2. **`estimate_eor_cost`** (`{ "country": "DE", "annual_salary_usd": 85000, "employees": 2, "provider": "Remote" }`): Computes line-by-line annual and monthly employer contributions using January 2027 caps/ceilings plus EOR platform fees, returning calculator, prefilled 12-month Excel budget (`headcount_budget_excel_url`), and CFO PDF/CSV brief URLs.
+2. **`build_headcount_budget`** (`{ "hires": [{"country": "DE", "annual_salary_usd": 95000, "people": 2}, {"country": "GB", "annual_salary_usd": 85000, "people": 1}], "role": "Q1 Engineering" }`): Build a combined 2027 multi-country hiring budget (1 to 5 countries) with January 2027 statutory employer taxes, ranked single-provider EOR matches, and a prefilled 12-month Excel workbook download URL.
+3. **`estimate_eor_cost`** (`{ "country": "DE", "annual_salary_usd": 85000, "employees": 2, "provider": "Remote" }`): Computes line-by-line annual and monthly employer contributions using January 2027 caps/ceilings plus EOR platform fees, returning calculator, prefilled 12-month Excel budget (`headcount_budget_excel_url`), and CFO PDF/CSV brief URLs.
 3. **`match_eor_providers`** (`{ "country": "Brazil", "hire_type": "employee", "team_size": "2-5", "needs_visa": false }`): Ranks EOR providers on published facts (owned entity, country fee, visa support, deposit terms) with a direct quote link (`get_quotes_url`).
 4. **`compare_eor_providers`** (`{ "providers": ["Deel", "Remote", "Oyster"], "country": "GB" }`): Compares 2 to 3 providers side by side on fees, coverage, owned entities, deposits, and FX policy.
 5. **`list_eor_providers`** (`{ "max_monthly_fee_usd": 400, "min_countries": 100 }`): Filters all 160 tracked providers by fee cap, coverage, or delivery model (`owned-entity`, `hybrid`, `aggregator`).
