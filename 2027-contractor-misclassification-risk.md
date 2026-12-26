@@ -123,3 +123,24 @@ Two statutory cases are reported side by side: **Usual (good faith)** models an 
 Data checked on 2026-12-25 from national tax, social-security, and labor statutes. License: CC BY 4.0 (BestEOR.co).
 
 - **Zenodo permanent archive (CC BY 4.0):** [DOI 10.5281/zenodo.25641095](https://zenodo.org/records/25641095)
+
+## One-Country 2027 Misclassification Cost Pages (Primary-Source Cited)
+
+| Country | 24-Month Usual Exposure ($5k/mo) | 24-Month Deliberate Exposure | Direct Country Analysis & Statutory Sources |
+| --- | ---: | ---: | --- |
+| Australia | $33,991 | $403,030 | [Australia Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/australia?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Belgium | $77,890 | $105,291 | [Belgium Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/belgium?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Canada | $26,906 | $28,806 | [Canada Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/canada?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Chile | $29,665 | $29,952 | [Chile Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/chile?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| France | $92,562 | $115,174 | [France Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/france?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Germany | $68,790 | $95,549 | [Germany Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/germany?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Ireland | $28,269 | $45,864 | [Ireland Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/ireland?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Netherlands | $67,580 | $90,748 | [Netherlands Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/netherlands?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Philippines | $17,305 | $17,305 | [Philippines Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/philippines?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Poland | $64,237 | $127,412 | [Poland Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/poland?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Portugal | $58,961 | $89,530 | [Portugal Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/portugal?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| South Africa | $8,954 | $12,145 | [South Africa Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/south-africa?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Spain | $74,890 | $90,696 | [Spain Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/spain?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| Sweden | $58,865 | $58,865 | [Sweden Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/sweden?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| United Kingdom | $41,989 | $68,820 | [United Kingdom Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/united-kingdom?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
+| United States | $16,195 | $37,892 | [United States Misclassification Cost (2027)](https://besteor.co/contractor-misclassification-cost/united-states?utm_source=github&utm_medium=repo&utm_campaign=misclassification-2027) |
