@@ -196,3 +196,11 @@ curl -i "https://besteor.co/api/v1/eor-audit?country=germany&salary=100000&peopl
 - **Single-request payload:** January 2027 rule-by-rule statutory employer payroll taxes, ranked EOR quotes, 3-year entity-vs-EOR break-even modeling (16 core markets), statutory contractor misclassification back-liability (16 core markets), and prefilled Excel workbook URLs.
 - **No charge on bad input:** Requests carrying a decoded MPP or x402 credential with invalid parameters return `400` before payment verification.
 - **Interactive 6-Corridor Benchmark:** `https://besteor.co/tools/hiring-corridors-2027` (permanent Figshare DOI `https://doi.org/10.6084/m9.figshare.35496349.v1`).
+
+## December 26, 2026 Update: 2027 6-Corridor Employer Tax & 14 Head-to-Head EOR Comparisons
+
+- **Markdown + Tables:** [benchmarks/2027-corridors-and-head-to-head-eor.md](benchmarks/2027-corridors-and-head-to-head-eor.md)
+- **17-Market 6-Corridor Employer Tax CSV:** [data/2027-hiring-corridors-employer-tax-benchmark.csv](data/2027-hiring-corridors-employer-tax-benchmark.csv)
+- **14 Head-to-Head EOR Matchups CSV:** [data/2027-head-to-head-eor-matchups.csv](data/2027-head-to-head-eor-matchups.csv)
+- **Permanent Zenodo DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25670716 (https://zenodo.org/record/25670716)
+- **Live Interactive Corridors & Head-to-Head Comparisons:** https://besteor.co/tools/hiring-corridors-2027 | https://besteor.co/compare/deel-vs-remote | https://besteor.co/compare/oyster-hr-vs-remofirst | https://besteor.co/compare/remote-vs-velocity-global-pebl | https://besteor.co/prices | https://besteor.co/sponsored-guides
