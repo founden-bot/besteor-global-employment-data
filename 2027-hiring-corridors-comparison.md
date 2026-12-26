@@ -2,7 +2,7 @@
 
 Compiled directly from BestEOR.co's live 2027 statutory engine (`/api/public/budget`) using primary-source January 1, 2027 employer social security rates, thresholds, and salary ceilings across 17 hiring markets.
 
-- Interactive side-by-side corridor picker: https://besteor.co/compare-countries
+- Interactive side-by-side corridor picker: https://besteor.co/tools/hiring-corridors-2027
 - January 2027 EOR invoice check: https://besteor.co/tools/eor-invoice-check
 - Free 139-country Excel headcount budget workbook: https://besteor.co/headcount-budget-template
 - Zero-auth OpenAPI 3.1 REST API: https://besteor.co/openapi.json
@@ -10,7 +10,7 @@ Compiled directly from BestEOR.co's live 2027 statutory engine (`/api/public/bud
 
 ## Eastern Europe: Poland vs Romania vs Ukraine (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=eastern-europe](https://besteor.co/compare-countries?corridor=eastern-europe)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=eastern-europe](https://besteor.co/tools/hiring-corridors-2027?corridor=eastern-europe)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
@@ -20,7 +20,7 @@ Live interactive comparison: [https://besteor.co/compare-countries?corridor=east
 
 ## Latin America: Mexico vs Colombia vs Brazil (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=latam](https://besteor.co/compare-countries?corridor=latam)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=latam](https://besteor.co/tools/hiring-corridors-2027?corridor=latam)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
@@ -30,7 +30,7 @@ Live interactive comparison: [https://besteor.co/compare-countries?corridor=lata
 
 ## Western Europe: Germany vs France vs Netherlands (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=western-europe](https://besteor.co/compare-countries?corridor=western-europe)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=western-europe](https://besteor.co/tools/hiring-corridors-2027?corridor=western-europe)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
@@ -40,7 +40,7 @@ Live interactive comparison: [https://besteor.co/compare-countries?corridor=west
 
 ## UK & EU Hubs: United Kingdom vs Ireland vs Spain (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=uk-eu](https://besteor.co/compare-countries?corridor=uk-eu)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=uk-eu](https://besteor.co/tools/hiring-corridors-2027?corridor=uk-eu)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
@@ -50,7 +50,7 @@ Live interactive comparison: [https://besteor.co/compare-countries?corridor=uk-e
 
 ## APAC Talent Hubs: Singapore vs Philippines vs Vietnam (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=apac](https://besteor.co/compare-countries?corridor=apac)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=apac](https://besteor.co/tools/hiring-corridors-2027?corridor=apac)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
@@ -60,7 +60,7 @@ Live interactive comparison: [https://besteor.co/compare-countries?corridor=apac
 
 ## North America & UK: United States vs Canada vs United Kingdom (2027)
 
-Live interactive comparison: [https://besteor.co/compare-countries?corridor=north-america-uk](https://besteor.co/compare-countries?corridor=north-america-uk)
+Live interactive comparison: [https://besteor.co/tools/hiring-corridors-2027?corridor=north-america-uk](https://besteor.co/tools/hiring-corridors-2027?corridor=north-america-uk)
 
 | Country | Employer Tax ($60k) | Rate ($60k) | Total w/ Lowest EOR ($60k) | Employer Tax ($100k) | Rate ($100k) | Statutory Table |
 |---|---:|---:|---:|---:|---:|---|
