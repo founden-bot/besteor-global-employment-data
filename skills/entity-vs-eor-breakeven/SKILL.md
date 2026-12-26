@@ -43,5 +43,6 @@ Optional overrides: `monthly_fee_usd`, `setup_cost_usd`, `annual_compliance_usd`
 - **Open CC BY 4.0 JSON & CSV Dataset (60 rule-by-rule countries, January 2027 statutory payroll taxes at $60k/$100k/$120k, mandatory benefits, EOR fees, and 3-year break-even headcounts):** `https://besteor.co/data/eor-cost-and-entity-breakeven-2027.json` | `https://besteor.co/data/eor-cost-and-entity-breakeven-2027.csv`
 - **Self-serve CFO products:** Contractor Conversion File (USD 149) at `https://besteor.co/contractor-conversion-file` and White-Label Hiring Cost Calculator (USD 490/yr) at `https://besteor.co/white-label-cost-calculator`.
 
+- **Free 2027 International Headcount Budget Excel Workbook (139 countries, no sign-up):** `https://besteor.co/headcount-budget-template` (GitHub copy: `templates/international-headcount-budget-2027.xlsx`)
 - **Free 3-Year Excel Cost Model (16 countries, dynamic formulas + official registry setup facts):** `https://besteor.co/data/templates/own-company-or-eor-model.xlsx` (GitHub copy: `templates/own-company-or-eor-model-2027.xlsx`)
 - **One-Country Cited Break-Even Pages:** `https://besteor.co/eor-vs-own-entity/<country-slug>` (all 16 markets, e.g. `/eor-vs-own-entity/germany`, `/eor-vs-own-entity/spain`, `/eor-vs-own-entity/united-kingdom`)
