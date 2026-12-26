@@ -47,7 +47,7 @@ Every country below has a dedicated, source-cited 2027 answer page (statutory ru
 - **Zenodo Archive (2026-12-24, 160 providers, 139 countries, 3,183 fees):** [DOI 10.5281/zenodo.25592107](https://doi.org/10.5281/zenodo.25592107) (concept DOI [10.5281/zenodo.22845248](https://doi.org/10.5281/zenodo.22845248)) | [Fee Benchmark DOI 10.5281/zenodo.24975552](https://doi.org/10.5281/zenodo.24975552)
 - **2027 Statutory Employer Cost Changes (46 decided changes across 33 countries):** [Employer Costs by Country & 2027 Changes](https://besteor.co/employer-costs?utm_source=github&utm_medium=repo&utm_campaign=open-dataset#decided) | [Global Employment News & 2027 Tracker](https://besteor.co/news?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 - **Cost to Hire by Role (Pay + Employer Taxes + Lowest EOR Fee):** [Software Developer by Country](https://besteor.co/cost-to-hire-a-software-developer?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/software-developer-pay.csv)) | [Virtual Assistant & Support Staff by Country](https://besteor.co/cost-to-hire-a-virtual-assistant?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) ([CSV](./data/virtual-assistant-pay.csv)) | [EOR Providers That Also Recruit](https://besteor.co/employer-of-record-that-recruits?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
-- **Live MCP Server & SEP-1865 MCP Apps UI (9 read-only tools + inline comparison cards):** [BestEOR.co MCP Server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) (`https://besteor.co/api/mcp`, UI resource `ui://besteor/results`, `text/html;profile=mcp-app`)
+- **Live MCP Server & SEP-1865 MCP Apps UI (11 read-only tools incl. `build_headcount_budget` + inline comparison cards):** [BestEOR.co MCP Server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) (`https://besteor.co/api/mcp`, UI resource `ui://besteor/results`, `text/html;profile=mcp-app`)
 - **Agent Skills for Claude Code, Cursor, Codex & Antigravity:** [`besteor-global-hiring`](./skills/besteor-global-hiring/SKILL.md) | [`entity-vs-eor-breakeven`](./skills/entity-vs-eor-breakeven/SKILL.md) (`npx skills add founden-bot/besteor-global-employment-data`)
 - **2027 Country, Regional & Commercial Hiring Guides (28 countries + 26 European home-market editions in DE/NL/FR/ES):** [Full 2027 Guide Index](./2027-country-hiring-guides.md) | [EOR vs. Foreign Entity (2027)](https://besteor.co/blog/eor-vs-foreign-entity-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Global Payroll vs. EOR (2027)](https://besteor.co/blog/global-payroll-vs-eor-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Remote.com Alternatives (2027)](https://besteor.co/blog/remote-alternatives-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) | [Oyster HR Alternatives (2027)](https://besteor.co/blog/oyster-alternatives-2027?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
 
@@ -68,7 +68,7 @@ Query live EOR fees, country employer costs, and side-by-side provider compariso
 
 - **Endpoint:** `https://besteor.co/api/mcp` (Streamable HTTP, public, read-only, no API key required)
 - **Setup instructions & tool schema:** [https://besteor.co/mcp-server](https://besteor.co/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=open-dataset)
-- **Tools:** `list_eor_providers`, `get_eor_provider`, `compare_eor_providers`, `get_country_employment_costs`, `match_eor_providers`, `estimate_eor_cost`
+- **Tools:** `list_eor_providers`, `get_eor_provider`, `compare_eor_providers`, `get_country_employment_costs`, `match_eor_providers`, `estimate_eor_cost`, `build_headcount_budget`
 
 ## Files in this repository
 
@@ -96,7 +96,7 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 ## AI Assistant & Agent Access (Updated December 2026)
 
 - **Full Machine-Readable Reference:** [https://besteor.co/llms-full.txt](https://besteor.co/llms-full.txt) (complete catalog of 93 EOR providers, 139 countries, statutory payroll tax rates, notice periods, and calculator URL patterns; compact index at [https://besteor.co/llms.txt](https://besteor.co/llms.txt))
-- **Remote MCP Server (Official MCP Registry `co.besteor/eor-data` v1.0.2):** `https://besteor.co/api/mcp` (Streamable HTTP, public, zero-auth, read-only; 6 tools including `get_country_employment_costs` and `estimate_eor_cost` with instant CFO PDF/CSV quote brief URLs)
+- **Remote MCP Server (Official MCP Registry `co.besteor/eor-data` v1.0.4):** `https://besteor.co/api/mcp` (Streamable HTTP, public, zero-auth, read-only; 6 tools including `get_country_employment_costs` and `estimate_eor_cost` with instant CFO PDF/CSV quote brief URLs)
 - **Downloadable CFO Cost Briefs (PDF & CSV):** `https://besteor.co/api/cost-brief?format=pdf&hires=germany:85000:2,united-kingdom:90000:1,canada:100000:1` (paired with the interactive [Multi-Country Employer Cost Calculator](https://besteor.co/tools/eor-cost-calculator))
 
 ## Interactive 20-Country Calculator & 2027 Statutory Country Hiring Guides
@@ -133,7 +133,7 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - **Agent & Assistant Discovery Endpoints:**
   - A2A Agent Card: `https://besteor.co/.well-known/agent-card.json`
   - MCP Server Card: `https://besteor.co/.well-known/mcp/server-card.json`
-  - Live Streamable HTTP MCP Endpoint (7 tools incl. `compare_entity_vs_eor`): `https://besteor.co/api/mcp`
+  - Live Streamable HTTP MCP Endpoint (11 tools incl. `build_headcount_budget`, `compare_entity_vs_eor`, `estimate_misclassification_risk`): `https://besteor.co/api/mcp`
 
 ### New 2027 Country & Regional Hiring Guides (Added Dec 25, 2026)
 
