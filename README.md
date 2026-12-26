@@ -156,3 +156,26 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 - [Best Employer of Record in the US (2027): FICA & Costs](https://besteor.co/blog/us-eor-hiring-guide-2027)
 - [Best EOR for Hiring Developers in Europe (2027)](https://besteor.co/blog/best-eor-hiring-developers-europe-2027)
 - [Best EOR for Hiring Developers in Asia-Pacific (2027)](https://besteor.co/blog/best-eor-hiring-developers-apac-2027)
+
+## Itemized January 2027 Statutory Employer Tax Rate Tables (60 Countries)
+
+Every major hiring market page on BestEOR.co now includes an itemized `#employer-tax-rates-2027` table showing each statutory employer social security contribution, 2026 vs. January 2027 rate and wage-ceiling resets, and primary government citations:
+
+- [Germany 2027 Employer Tax Rates & Ceilings](https://besteor.co/countries/germany#employer-tax-rates-2027) (Bundesrat doc 576/26: pension/unemployment ceiling EUR 8,850/mo, health ceiling EUR 6,375/mo)
+- [United Kingdom 2027 Employer Tax Rates & Thresholds](https://besteor.co/countries/united-kingdom#employer-tax-rates-2027) (HMRC: 15% Employer NIC above GBP 5,000/yr + 3% pension qualifying earnings)
+- [France 2027 Employer Tax Rates & PASS Ceilings](https://besteor.co/countries/france#employer-tax-rates-2027)
+- [Netherlands 2027 Employer Tax Rates & Ceilings](https://besteor.co/countries/netherlands#employer-tax-rates-2027)
+- [United States 2027 Employer Payroll Taxes (FICA/FUTA)](https://besteor.co/countries/united-states#employer-tax-rates-2027)
+- [Brazil 2027 Employer Tax Rates (INSS/FGTS)](https://besteor.co/countries/brazil#employer-tax-rates-2027)
+- [Canada 2027 Employer Tax Rates (CPP/EI)](https://besteor.co/countries/canada#employer-tax-rates-2027)
+- [Spain 2027 Employer Social Security Ceilings](https://besteor.co/countries/spain#employer-tax-rates-2027)
+- [Ireland 2027 Employer PRSI Rates](https://besteor.co/countries/ireland#employer-tax-rates-2027)
+- [Poland 2027 Employer ZUS Rates & Ceilings](https://besteor.co/countries/poland#employer-tax-rates-2027)
+- [Singapore 2027 Employer CPF Rates & Ceilings](https://besteor.co/countries/singapore#employer-tax-rates-2027)
+- [Japan 2027 Employer Shakai Hoken Rates](https://besteor.co/countries/japan#employer-tax-rates-2027)
+
+Live zero-auth JSON query example (OpenAPI 3.1 spec at `https://besteor.co/openapi.json`):
+
+```bash
+curl -s "https://besteor.co/api/public/budget?hires=germany:95000:2,united-kingdom:85000:1&role=Engineering"
+```
