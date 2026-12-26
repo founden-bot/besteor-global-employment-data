@@ -224,3 +224,39 @@ Oyster HR is a dedicated distributed-hiring and EOR platform with published star
 ### 2027 budget checks before signing
 - Confirm whether Rippling requires core platform modules alongside EOR seats when calculating total annual cost.
 - Check both providers' entity structure, FX settlement terms, and offboarding notice rules for your target countries.
+
+## December 26, 2026 Expansion: All 14 Live 2027 Paying-Partner Head-to-Head Matchups
+
+## Part 2: 14 Live 2027 Head-to-Head EOR Provider Comparisons (Published Pricing, Models & Deposits)
+
+| Head-to-Head Comparison (2027) | Provider A (Published Fee, Model, Deposit) | Provider B (Published Fee, Model, Deposit) |
+| --- | --- | --- |
+| [Deel vs Remote](https://besteor.co/compare/deel-vs-remote) | $599 /mo (Hybrid EOR, deposit: required) | $599 /mo (Owned-entity EOR, deposit: sometimes) |
+| [Deel vs Oyster HR](https://besteor.co/compare/deel-vs-oyster-hr) | $599 /mo (Hybrid EOR, deposit: required) | $599 /mo (Aggregator EOR, deposit: required) |
+| [Deel vs Rippling](https://besteor.co/compare/deel-vs-rippling) | $599 /mo (Hybrid EOR, deposit: required) | Custom quote (Hybrid EOR, deposit: required) |
+| [Deel vs RemoFirst](https://besteor.co/compare/deel-vs-remofirst) | $599 /mo (Hybrid EOR, deposit: required) | $199 /mo (Aggregator EOR, deposit: required) |
+| [Deel vs Velocity Global (Pebl)](https://besteor.co/compare/deel-vs-velocity-global-pebl) | $599 /mo (Hybrid EOR, deposit: required) | $399 /mo (Hybrid EOR, deposit: required) |
+| [RemoFirst vs Remote](https://besteor.co/compare/remofirst-vs-remote) | $199 /mo (Aggregator EOR, deposit: required) | $599 /mo (Owned-entity EOR, deposit: sometimes) |
+| [Oyster HR vs RemoFirst](https://besteor.co/compare/oyster-hr-vs-remofirst) | $599 /mo (Aggregator EOR, deposit: required) | $199 /mo (Aggregator EOR, deposit: required) |
+| [Oyster HR vs Velocity Global (Pebl)](https://besteor.co/compare/oyster-hr-vs-velocity-global-pebl) | $599 /mo (Aggregator EOR, deposit: required) | $399 /mo (Hybrid EOR, deposit: required) |
+| [Remote vs Velocity Global (Pebl)](https://besteor.co/compare/remote-vs-velocity-global-pebl) | $599 /mo (Owned-entity EOR, deposit: sometimes) | $399 /mo (Hybrid EOR, deposit: required) |
+| [Rippling vs Velocity Global (Pebl)](https://besteor.co/compare/rippling-vs-velocity-global-pebl) | Custom quote (Hybrid EOR, deposit: required) | $399 /mo (Hybrid EOR, deposit: required) |
+| [RemoFirst vs Velocity Global (Pebl)](https://besteor.co/compare/remofirst-vs-velocity-global-pebl) | $199 /mo (Aggregator EOR, deposit: required) | $399 /mo (Hybrid EOR, deposit: required) |
+| [Papaya Global vs Remote](https://besteor.co/compare/papaya-global-vs-remote) | $499 /mo (Aggregator EOR, deposit: not-published) | $599 /mo (Owned-entity EOR, deposit: sometimes) |
+| [Oyster HR vs Playroll](https://besteor.co/compare/oyster-hr-vs-playroll) | $599 /mo (Aggregator EOR, deposit: required) | $399 /mo (Hybrid EOR, deposit: required) |
+| [Playroll vs Remote](https://besteor.co/compare/playroll-vs-remote) | $399 /mo (Hybrid EOR, deposit: required) | $599 /mo (Owned-entity EOR, deposit: sometimes) |
+
+Full CSV included in `2027-head-to-head-eor-matchups.csv`. Every published monthly fee across all 86 priced providers (of 161 tracked): https://besteor.co/prices.
+
+## Live Interactive Calculators, Open API & Partner Pages
+
+- **6-Corridor Hiring Cost Comparison Tool:** https://besteor.co/tools/hiring-corridors-2027
+- **60-Country 2027 Employer Cost Calculator:** https://besteor.co/tools/employer-cost-calculator
+- **January 2027 EOR Invoice Check (statutory reset vs provider fee/FX):** https://besteor.co/tools/eor-invoice-check
+- **Free 139-Country 2027 Excel Headcount Budget Workbook:** https://besteor.co/headcount-budget-template
+- **Contractor Conversion File (self-serve misclassification audit & compliant offers):** https://besteor.co/contractor-conversion-file
+- **Country-by-Country EOR Comparisons & 2027 Statutory Tables:** https://besteor.co/countries/germany | https://besteor.co/countries/united-kingdom | https://besteor.co/countries/canada | https://besteor.co/countries/netherlands | https://besteor.co/countries/mexico | https://besteor.co/countries/colombia | https://besteor.co/countries/brazil
+- **For EOR & Global Payroll Providers (Sponsored Guides & Notes):** https://besteor.co/sponsored-guides
+- **Zero-Auth OpenAPI 3.1 Spec & MCP Server:** https://besteor.co/openapi.json | https://besteor.co/llms.txt
+
+- Permanent Zenodo CC BY 4.0 DOI: https://doi.org/10.5281/zenodo.25670716
