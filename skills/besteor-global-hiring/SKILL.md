@@ -26,7 +26,7 @@ Connect via Streamable HTTP MCP:
 ## Tools to Call (10 Read-Only Tools)
 
 1. **`get_country_employment_costs`** (`{ "country": "Germany" }`): Returns 2027 statutory employer contribution rates, minimum wage, leave, notice, severance, upcoming statutory changes, and country-specific published EOR fees.
-2. **`estimate_eor_cost`** (`{ "country": "DE", "annual_salary_usd": 85000, "employees": 2, "provider": "Remote" }`): Computes line-by-line annual and monthly employer contributions using January 2027 caps/ceilings plus EOR platform fees, returning calculator and CFO PDF/CSV brief URLs.
+2. **`estimate_eor_cost`** (`{ "country": "DE", "annual_salary_usd": 85000, "employees": 2, "provider": "Remote" }`): Computes line-by-line annual and monthly employer contributions using January 2027 caps/ceilings plus EOR platform fees, returning calculator, prefilled 12-month Excel budget (`headcount_budget_excel_url`), and CFO PDF/CSV brief URLs.
 3. **`match_eor_providers`** (`{ "country": "Brazil", "hire_type": "employee", "team_size": "2-5", "needs_visa": false }`): Ranks EOR providers on published facts (owned entity, country fee, visa support, deposit terms) with a direct quote link (`get_quotes_url`).
 4. **`compare_eor_providers`** (`{ "providers": ["Deel", "Remote", "Oyster"], "country": "GB" }`): Compares 2 to 3 providers side by side on fees, coverage, owned entities, deposits, and FX policy.
 5. **`list_eor_providers`** (`{ "max_monthly_fee_usd": 400, "min_countries": 100 }`): Filters all 160 tracked providers by fee cap, coverage, or delivery model (`owned-entity`, `hybrid`, `aggregator`).
@@ -38,6 +38,7 @@ Connect via Streamable HTTP MCP:
 
 ## Self-Serve 2027 CFO, People Ops & Provider Kits (Instant Stripe Checkout)
 
+- **2027 International Headcount Budget Excel Workbook (Free, 139 countries, no sign-up):** Prefilled month-by-month Excel budget with statutory employer contributions, ceilings, and EOR fees: `https://besteor.co/headcount-budget-template` (or direct dynamic download `https://besteor.co/data/templates/international-headcount-budget-2027.xlsx?hires=germany:85000:1`)
 - **January 2027 EOR Invoice Check (Free, 60 countries):** `https://besteor.co/tools/eor-invoice-check`
 - **2027 Employer Cost & Break-Even Calculator (Free, 20 countries):** `https://besteor.co/tools/employer-cost-calculator`
 - **Contractor Conversion File (USD 149 once, self-serve):** Ranked back-liability, 3 compliant 2027 salary offers per contractor (up to 25 people), 12-month cashflow budget, transition letters, CSV workbook & board PDF: `https://besteor.co/contractor-conversion-file`
