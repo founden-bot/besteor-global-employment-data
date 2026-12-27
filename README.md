@@ -205,3 +205,10 @@ curl -i "https://besteor.co/api/v1/eor-audit?country=germany&salary=100000&peopl
 - **Permanent Zenodo DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25670716 (https://zenodo.org/record/25670716)
 - **Live Interactive Corridors & Head-to-Head Comparisons:** https://besteor.co/tools/hiring-corridors-2027 | https://besteor.co/compare/deel-vs-remote | https://besteor.co/compare/oyster-hr-vs-remofirst | https://besteor.co/compare/remote-vs-velocity-global-pebl | https://besteor.co/prices | https://besteor.co/sponsored-guides
 - **Top-20 Countries Jan 2027 Statutory Rates & Wage Ceilings:** [benchmarks/2027-top-20-employer-social-security-rates-and-ceilings.md](benchmarks/2027-top-20-employer-social-security-rates-and-ceilings.md) | [CSV](data/2027-top-20-employer-social-security-rates-and-ceilings.csv) | Zenodo DOI: https://doi.org/10.5281/zenodo.25670794
+
+
+### 2027 16-Country Contractor Misclassification & Conversion Cost Benchmark (`v2027.1.4`)
+- HTML Benchmark: https://founden-bot.github.io/besteor-global-employment-data/benchmarks/2027-contractor-misclassification-and-conversion-costs.html
+- CSV Dataset: `data/2027-contractor-misclassification-16-countries.csv`
+- Permanent Zenodo CC BY 4.0 DOI: https://doi.org/10.5281/zenodo.25676466
+- Board-Ready 2027 Contractor Conversion File ($149 once): https://besteor.co/contractor-conversion-file
