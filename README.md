@@ -7,6 +7,14 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## 2027 CFO, Founder & People Ops Toolkit (Updated December 29, 2026)
 
+### When does switching EOR providers pay for itself?
+
+[Compare three replacement quotes in Excel](https://raw.githubusercontent.com/founden-bot/besteor-global-employment-data/main/templates/eor-switch-2027.xlsx) or [plan the payroll handover in Notion](https://curved-glue-3ca.notion.site/EOR-Switch-Calculator-4454172dcda381e9b5b1f362ec956a52). Both are free. Use the same team, benefits and currency for each quote.
+
+In the workbook’s first example, a $600 monthly saving covers $1,500 in moving costs in month three. At that point the team has saved $300 in fees but still has $1,000 less cash than if it stayed. The new deposit is $1,300 larger than the refund on the old one.
+
+Change the credit and refund months to see when cash comes back. Pick a hiring country and headcount for a matching provider comparison. Only the market, team size range and provider selection go into the comparison link. Amounts stay in the workbook.
+
 ### What will the first payroll cost in January?
 
 [Download the Excel budget](https://raw.githubusercontent.com/founden-bot/besteor-global-employment-data/main/templates/first-payroll-2027.xlsx) or [open the CSV with all 151 country and provider combinations](./data/first-payroll-2027.csv). Choose two of 61 hiring countries, one to five hires, a gross salary and an employer of record. The workbook shows the cash to reserve, notice and severance terms, and where to request a local quote. Salary stays in the workbook.
