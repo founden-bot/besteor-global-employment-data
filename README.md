@@ -9,7 +9,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ### When does switching EOR providers pay for itself?
 
-[Compare three replacement quotes in Excel](https://raw.githubusercontent.com/founden-bot/besteor-global-employment-data/main/templates/eor-switch-2027.xlsx) or [plan the payroll handover in Notion](https://curved-glue-3ca.notion.site/EOR-Switch-Calculator-4454172dcda381e9b5b1f362ec956a52). Both are free. Use the same team, benefits and currency for each quote.
+[Compare three replacement quotes in Excel](https://raw.githubusercontent.com/founden-bot/besteor-global-employment-data/main/templates/eor-switch-2027.xlsx) or [plan the payroll handover in Notion](https://curved-glue-3ca.notion.site/EOR-Switch-Calculator-4454172dcda381e9b5b1f362ec956a52), or read the [Q1 2027 EOR Switch & Cash Flow Guide](./2027-eor-switch-and-cash-flow.md) ([GitHub Pages](https://founden-bot.github.io/besteor-global-employment-data/2027-eor-switch-and-cash-flow.html)). All three are free. Use the same team, benefits and currency for each quote.
 
 In the workbook’s first example, a $600 monthly saving covers $1,500 in moving costs in month three. At that point the team has saved $300 in fees but still has $1,000 less cash than if it stayed. The new deposit is $1,300 larger than the refund on the old one.
 
