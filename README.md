@@ -5,7 +5,22 @@ Open, source-cited dataset covering **160 Employer of Record (EOR) providers** a
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
 
 
-## 2027 CFO, Founder & People Ops Toolkit (Updated December 26, 2026)
+## 2027 CFO, Founder & People Ops Toolkit (Updated December 29, 2026)
+
+### What will the first payroll cost in January?
+
+[Download the Excel budget](https://raw.githubusercontent.com/founden-bot/besteor-global-employment-data/main/templates/first-payroll-2027.xlsx) or [open the CSV with all 151 country and provider combinations](./data/first-payroll-2027.csv). Choose two of 61 hiring countries, one to five hires, a gross salary and an employer of record. The workbook shows the cash to reserve, notice and severance terms, and where to request a local quote. Salary stays in the workbook.
+
+One $60,000 hire in Germany, using $13,241 in estimated employer charges and published starting fees as of 29 December 2026.
+
+| Plan | Fee per month | Deposit | January including deposit | Q1 including deposit | Annual expense |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kleos | $200 | $6,103 | $12,407 | $25,014 | $75,641 |
+| RemotePeople Global | $499 | $5,000 | $11,602 | $24,807 | $79,229 |
+
+Kleos bases its deposit on salary plus employer contributions. RemotePeople uses salary. The lower fee catches up in April if both deposits are still held. Annual expense is pay plus employer charges plus twelve monthly fees. Divide by twelve for the average month or four for the quarter, then add the deposit once. Figures round after calculation. Quotes may include other fees, benefits and currency charges.
+
+The CSV uses this same salary for each country. The spreadsheet estimates charges between salary points. [Check the calculation at your salary](https://besteor.co/tools/eor-cost-calculator?country=germany&salary=60000&utm_source=github&utm_medium=template&utm_campaign=first-payroll-2027#costs) and [check deposit terms](https://besteor.co/deposits-and-fees?utm_source=github&utm_medium=template&utm_campaign=first-payroll-2027) before signing.
 
 ### Side-by-Side 2027 Hiring Corridor Comparisons
 - **Compare 2027 Employer Costs & EOR Fees by Country Corridor:** [besteor.co/tools/hiring-corridors-2027](https://besteor.co/tools/hiring-corridors-2027) (Poland vs Romania vs Ukraine, Mexico vs Colombia vs Brazil, Germany vs France vs Netherlands, UK vs Ireland vs Spain, Singapore vs Philippines vs Vietnam, US vs Canada vs UK, with single-vendor EOR coverage)
