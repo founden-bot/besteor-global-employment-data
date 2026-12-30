@@ -1,9 +1,16 @@
 # BestEOR.co Open Global Employment & EOR Pricing Dataset (2027)
 
-Open, source-cited dataset covering **285 tracked Employer of Record (EOR) providers** (138 with published monthly fees) and **139 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Open, source-cited dataset covering **310 tracked Employer of Record (EOR) providers** (138 with published monthly fees) and **140 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
 
+
+## January 2027 Statutory Payroll Reset & Verified EOR Discounts (Updated December 30, 2026)
+
+- **January 1, 2027 Payroll Tax Reset (42 changes across 28 countries) & 5 Exclusive Free-Month Offers:** [Read the full benchmark guide](./jan-2027-eor-discounts-and-payroll-tax-reset.md) ([GitHub Pages](https://founden-bot.github.io/besteor-global-employment-data/jan-2027-eor-discounts-and-payroll-tax-reset))
+- **Active EOR discounts & free months (RemoFirst 2 mo free, Kleos 1 mo free w/ code `BESTEOR`, Thera waived onboarding, Nhan Kiet 1 mo free, EORCyprus 1 mo free + 23 published offers):** [besteor.co/eor-discounts](https://besteor.co/eor-discounts?utm_source=github&utm_medium=repo&utm_campaign=jan2027-eor-discounts)
+- **Compare 2027 hiring corridors side by side (UK, Germany, Netherlands, France, Canada, Australia, Poland, Mexico, Brazil, Philippines, Vietnam, Singapore):** [besteor.co/tools/hiring-corridors-2027](https://besteor.co/tools/hiring-corridors-2027?utm_source=github&utm_medium=repo&utm_campaign=jan2027-eor-discounts)
+- **Get matched & request EOR quotes for your hiring country:** [besteor.co/match](https://besteor.co/match?utm_source=github&utm_medium=repo&utm_campaign=jan2027-eor-discounts)
 
 ## 2027 CFO, Founder & People Ops Toolkit (Updated December 29, 2026)
 
