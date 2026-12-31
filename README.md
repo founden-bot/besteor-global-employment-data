@@ -1,5 +1,8 @@
 # BestEOR.co Open Global Employment & EOR Pricing Dataset (2027)
 
+> **New (December 31, 2026):** [January 1, 2027 Multi-Country Payroll Reset & 8-Flagship-Market EOR Fee Comparison](2027-multi-country-payroll-reset-comparison.md) ([CSV](data/january-2027-flagship-8-markets-reset.csv) | [Live Interactive Hub](https://besteor.co/2027-payroll-reset?utm_source=github&utm_medium=readme&utm_campaign=jan2027-payroll-reset) | [Board-Ready $99 Brief](https://besteor.co/2027-payroll-reset-brief?utm_source=github&utm_medium=readme&utm_campaign=jan2027-payroll-reset))
+
+
 Open, source-cited dataset covering **310 tracked Employer of Record (EOR) providers** (138 with published monthly fees) and **140 countries** of statutory employer costs, maintained by [BestEOR.co](https://besteor.co/?utm_source=github&utm_medium=repo&utm_campaign=open-dataset) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Every monthly fee, country coverage count, owned-entity footprint, deposit policy, and statutory employer contribution rate links back to the provider or government source page that states it.
