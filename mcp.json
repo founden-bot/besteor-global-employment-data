@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "besteor": {
+      "type": "http",
+      "url": "https://besteor.co/api/mcp/grok"
+    }
+  }
+}

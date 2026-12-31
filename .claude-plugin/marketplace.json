@@ -1,0 +1,15 @@
+{
+  "name": "besteor",
+  "description": "BestEOR.co official plugin: live 2027 EOR provider pricing across 310 providers and statutory employment costs across 140 countries.",
+  "owner": {
+    "name": "BestEOR.co",
+    "email": "hello@besteor.co"
+  },
+  "plugins": [
+    {
+      "name": "besteor",
+      "source": "./",
+      "description": "Compare 2027 Employer of Record (EOR) provider fees across 310 tracked providers and calculate statutory employer payroll costs, minimum wages, leave rules, local entity break-even, and contractor misclassification exposure across 140 countries. Read-only, no account or API key."
+    }
+  ]
+}

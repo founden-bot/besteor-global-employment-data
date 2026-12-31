@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.json",
+  "name": "besteor",
+  "version": "1.0.0",
+  "description": "Compare 2027 Employer of Record (EOR) provider fees across 310 tracked providers and calculate statutory employer payroll costs, minimum wages, leave rules, local entity break-even, and contractor misclassification exposure across 140 countries. Read-only, no account or API key.",
+  "author": {
+    "name": "BestEOR.co",
+    "email": "hello@besteor.co",
+    "url": "https://besteor.co"
+  },
+  "homepage": "https://besteor.co/mcp-server",
+  "repository": "https://github.com/founden-bot/besteor-global-employment-data",
+  "license": "MIT",
+  "keywords": [
+    "eor",
+    "employer-of-record",
+    "global-payroll",
+    "global-hiring",
+    "international-hiring",
+    "employer-costs",
+    "payroll-taxes",
+    "contractor-misclassification",
+    "entity-vs-eor",
+    "hr-compliance",
+    "deel",
+    "remote",
+    "oyster",
+    "mcp",
+    "grok",
+    "cursor"
+  ]
+}
