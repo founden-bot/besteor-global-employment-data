@@ -7,6 +7,7 @@ Every monthly fee, country coverage count, owned-entity footprint, deposit polic
 
 ## January 2027 Statutory Payroll Reset & Verified EOR Discounts (Updated December 30, 2026)
 
+- **2027 EOR Payroll Cutoff Dates, Off-Cycle Rules & First-Payday Checker (10 verified providers):** [Read the cutoff table](./2027-eor-payroll-cutoffs-and-first-payday.md) | [CSV](./data/eor-payroll-cutoffs-2027.csv) | [Check your hire dates on BestEOR.co](https://besteor.co/eor-payroll-cutoff?utm_source=github&utm_medium=repo&utm_campaign=payroll-cutoff)
 - **January 1, 2027 Payroll Tax Reset (42 changes across 28 countries) & 5 Exclusive Free-Month Offers:** [Read the full benchmark guide](./jan-2027-eor-discounts-and-payroll-tax-reset.md) ([GitHub Pages](https://founden-bot.github.io/besteor-global-employment-data/jan-2027-eor-discounts-and-payroll-tax-reset))
 - **Active EOR discounts & free months (RemoFirst 2 mo free, Kleos 1 mo free w/ code `BESTEOR`, Thera waived onboarding, Nhan Kiet 1 mo free, EORCyprus 1 mo free + 23 published offers):** [besteor.co/eor-discounts](https://besteor.co/eor-discounts?utm_source=github&utm_medium=repo&utm_campaign=jan2027-eor-discounts)
 - **Compare 2027 hiring corridors side by side (UK, Germany, Netherlands, France, Canada, Australia, Poland, Mexico, Brazil, Philippines, Vietnam, Singapore):** [besteor.co/tools/hiring-corridors-2027](https://besteor.co/tools/hiring-corridors-2027?utm_source=github&utm_medium=repo&utm_campaign=jan2027-eor-discounts)
