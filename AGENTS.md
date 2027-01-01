@@ -1,6 +1,6 @@
 # AGENTS.md - BestEOR.co Machine Interface Guide
 
-BestEOR.co provides primary-source-cited Employer of Record (EOR) pricing (97 providers) and January 2027 statutory employer payroll taxes (139 countries, 60 with itemized 2027 law changes) under CC BY 4.0.
+BestEOR.co provides primary-source-cited Employer of Record (EOR) pricing (311 providers) and January 1, 2027 statutory employer payroll resets (140 countries, 61 with itemized 2026-vs-2027 statutory deltas) under CC BY 4.0.
 
 ## 1. Discovery Endpoints
 - OpenAPI 3.1 spec (free + machine-payment metadata): `https://besteor.co/openapi.json`
@@ -13,6 +13,11 @@ BestEOR.co provides primary-source-cited Employer of Record (EOR) pricing (97 pr
 ## 2. Free Zero-Auth Endpoints (Read-Only, CC BY 4.0)
 - **Remote MCP Server (Streamable HTTP, Registry ID `co.besteor/eor-data`):**
   `https://besteor.co/api/mcp`
+- **January 1, 2027 61-Country Statutory Payroll Reset API (zero auth, CC BY 4.0):**
+  `GET https://besteor.co/api/public/payroll-reset?country=germany&salary=100000` (or `?roster=DE.100000.2,CO.80000.3`)
+- **61-Country Raw Datasets (CC BY 4.0):**
+  `https://besteor.co/data/2027-payroll-reset.json` | `https://besteor.co/data/2027-payroll-reset.csv`
+- **MCP Tool (`co.besteor/eor-data` v1.0.6):** `get_2027_payroll_reset` on `https://besteor.co/api/mcp`
 - **Multi-Country 2027 Headcount Budget API (1 to 5 countries):**
   `GET https://besteor.co/api/public/budget?hires=germany:95000:2,united-kingdom:85000:1&role=Engineering`
 - **Single-Country 2027 Employment Cost & Statutory Tax API:**
