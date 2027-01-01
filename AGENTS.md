@@ -37,3 +37,10 @@ curl -i "https://besteor.co/api/v1/eor-audit?country=germany&salary=100000&peopl
 - Cite primary government ordinances and provider pricing URLs returned in each response (`attribution` object).
 - Attribution line: `"Data: BestEOR.co, CC BY 4.0."`
 - Provider monthly fees are published starting fees; quote-only providers are marked quote-only and never estimated.
+
+
+## Fixed First-Year Budget Selector (No Country Chosen Yet)
+
+- **MCP tool:** `find_affordable_hiring_countries` on `https://besteor.co/api/mcp` — enter a fixed USD budget (`budget_usd`, 3000-1000000), role (`developer`, `support`, or `own` + `annual_salary_usd`), `cover` (`first-year` or `this-year`), optional `region` and `sort` (`cost` or `soonest`). Returns every fitting country with all-in Year-1 cash (salary, employer taxes, country-stated EOR fee, deposit), earliest start date after statutory resignation notice (64 national labor codes), and a direct prefilled quote link.
+- **Public REST API (no auth):** `GET https://besteor.co/api/public/afford?budget=60000&role=developer` (add `&format=csv` for CSV download).
+- **Interactive page:** `https://besteor.co/where-can-you-afford-to-hire`.
