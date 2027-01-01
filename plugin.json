@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.json",
   "name": "besteor",
-  "version": "1.0.0",
-  "description": "Compare 2027 Employer of Record (EOR) provider fees across 310 tracked providers and calculate statutory employer payroll costs, minimum wages, leave rules, local entity break-even, and contractor misclassification exposure across 140 countries. Read-only, no account or API key.",
+  "version": "1.0.6",
+  "description": "Compare 2027 Employer of Record (EOR) fees across 311 tracked providers and calculate January 1, 2027 61-country statutory payroll changes (social-contribution ceilings, minimum wages, cap-restart cash shocks), local entity break-even, and contractor misclassification across 140 countries. Read-only, no API key.",
   "author": {
     "name": "BestEOR.co",
     "email": "hello@besteor.co",
@@ -27,6 +27,9 @@
     "oyster",
     "mcp",
     "grok",
-    "cursor"
+    "cursor",
+    "2027-payroll-reset",
+    "minimum-wage-2027",
+    "statutory-employer-costs"
   ]
 }
