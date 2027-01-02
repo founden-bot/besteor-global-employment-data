@@ -1,0 +1,141 @@
+country,country_code,slug,region,tracked_providers,country_priced_providers,lowest_country_fee_usd_mo,lowest_country_provider,median_country_fee_usd_mo,highest_country_fee_usd_mo,statutory_employer_cost_pct_2027,jan_2027_statutory_changes,annual_total_cost_100k_lowest_eor_usd,annual_total_cost_100k_599_eor_usd,annual_eor_fee_spread_vs_599_usd,besteor_country_url
+Albania,AL,albania,,34,8,299,Shor,599,699,16.7,0,120288,123888,3600,https://besteor.co/countries/albania
+Andorra,AD,andorra,,14,1,599,ChaadHR,599,599,15.5,0,122688,122688,,https://besteor.co/countries/andorra
+Angola,AO,angola,,37,3,549,Skuad (Payoneer),599,699,8,0,114588,115188,600,https://besteor.co/countries/angola
+Argentina,AR,argentina,,60,11,199,Gloroots,400,699,26.4,0,128788,133588,4800,https://besteor.co/countries/argentina
+Armenia,AM,armenia,,39,9,199,Collab Fabrik,599,699,0,0,102388,107188,4800,https://besteor.co/countries/armenia
+Australia,AU,australia,,69,11,199,Gloroots,599,699,12,0,114388,119188,4800,https://besteor.co/countries/australia
+Austria,AT,austria,,51,9,199,Gloroots,599,699,21.07,3,123458,128258,4800,https://besteor.co/countries/austria
+Azerbaijan,AZ,azerbaijan,,37,5,549,Skuad (Payoneer),599,699,22,0,128588,129188,600,https://besteor.co/countries/azerbaijan
+Bahamas,BS,bahamas,,20,2,599,ChaadHR,599,599,6.65,0,113838,113838,,https://besteor.co/countries/bahamas
+Bahrain,BH,bahrain,,41,5,199,Gloroots,599,999,18,0,120388,125188,4800,https://besteor.co/countries/bahrain
+Bangladesh,BD,bangladesh,,46,10,199,Gloroots,300,699,8,0,110388,115188,4800,https://besteor.co/countries/bangladesh
+Barbados,BB,barbados,,21,2,599,ChaadHR,599,599,12.75,0,119938,119938,,https://besteor.co/countries/barbados
+Belarus,BY,belarus,,14,3,199,Gloroots,599,699,34,0,136388,141188,4800,https://besteor.co/countries/belarus
+Belgium,BE,belgium,,50,8,199,Gloroots,549,699,27,1,129388,134188,4800,https://besteor.co/countries/belgium
+Benin,BJ,benin,,25,1,599,ChaadHR,599,599,16.4,0,123588,123588,,https://besteor.co/countries/benin
+Bolivia,BO,bolivia,,33,8,199,Gloroots,599,699,17.21,0,119598,124398,4800,https://besteor.co/countries/bolivia
+Bosnia and Herzegovina,BA,bosnia-and-herzegovina,,31,7,299,Shor,599,699,6,0,109588,113188,3600,https://besteor.co/countries/bosnia-and-herzegovina
+Botswana,BW,botswana,,33,3,399,Skuad (Payoneer),599,599,0,0,104788,107188,2400,https://besteor.co/countries/botswana
+Brazil,BR,brazil,,73,12,199,Gloroots,400,699,36,0,138388,143188,4800,https://besteor.co/countries/brazil
+Brunei,BN,brunei,,10,2,599,ChaadHR,599,599,8.5,0,115688,115688,,https://besteor.co/countries/brunei
+Bulgaria,BG,bulgaria,,51,10,199,Gloroots,549,699,19,1,121388,126188,4800,https://besteor.co/countries/bulgaria
+Burkina Faso,BF,burkina-faso,,26,1,599,ChaadHR,599,599,16,0,123188,123188,,https://besteor.co/countries/burkina-faso
+Cabo Verde,CV,cabo-verde,,11,0,,,,,16,0,,123188,,https://besteor.co/countries/cabo-verde
+Cambodia,KH,cambodia,,34,5,299,ChaadHR,599,799,5.4,0,108988,112588,3600,https://besteor.co/countries/cambodia
+Cameroon,CM,cameroon,,41,5,199,Gloroots,599,699,15.45,0,117838,122638,4800,https://besteor.co/countries/cameroon
+Canada,CA,canada,,73,10,199,Gloroots,549,699,8,4,110388,115188,4800,https://besteor.co/countries/canada
+Chile,CL,chile,,61,11,199,Gloroots,400,699,6.8,0,109188,113988,4800,https://besteor.co/countries/chile
+China,CN,china,,64,13,150,HROne China,299,699,33,0,134800,140188,5388,https://besteor.co/countries/china
+Colombia,CO,colombia,,70,13,199,Gloroots,399,599,33,1,135388,140188,4800,https://besteor.co/countries/colombia
+"Congo, Rep.",CG,congo-rep,,13,0,,,,,20.3,0,,127488,,https://besteor.co/countries/congo-rep
+Costa Rica,CR,costa-rica,,49,9,199,Gloroots,599,699,26.83,0,129218,134018,4800,https://besteor.co/countries/costa-rica
+Cote d'Ivoire,CI,cote-d-ivoire,,41,4,199,Gloroots,424,599,15.45,0,117838,122638,4800,https://besteor.co/countries/cote-d-ivoire
+Croatia,HR,croatia,,52,10,199,Gloroots,549,699,16.5,0,118888,123688,4800,https://besteor.co/countries/croatia
+Cyprus,CY,cyprus,,47,10,199,Gloroots,549,699,15.4,1,117788,122588,4800,https://besteor.co/countries/cyprus
+Czechia,CZ,czechia,,45,9,199,Gloroots,599,699,33.8,1,136188,140988,4800,https://besteor.co/countries/czechia
+Denmark,DK,denmark,,55,9,199,Gloroots,599,699,,2,,,4800,https://besteor.co/countries/denmark
+Dominican Republic,DO,dominican-republic,,39,8,199,Gloroots,599,699,16.39,0,118778,123578,4800,https://besteor.co/countries/dominican-republic
+DR Congo,CD,dr-congo,,25,0,,,,,13,0,,120188,,https://besteor.co/countries/dr-congo
+Ecuador,EC,ecuador,,38,8,199,Gloroots,599,699,12.15,0,114538,119338,4800,https://besteor.co/countries/ecuador
+Egypt,EG,egypt,,73,11,199,Gloroots,399,699,19.25,2,121638,126438,4800,https://besteor.co/countries/egypt
+El Salvador,SV,el-salvador,,38,8,199,Gloroots,599,699,16.25,0,118638,123438,4800,https://besteor.co/countries/el-salvador
+Estonia,EE,estonia,,45,8,199,Gloroots,599,699,33.8,0,136188,140988,4800,https://besteor.co/countries/estonia
+Ethiopia,ET,ethiopia,,41,7,199,Gloroots,599,699,11,0,113388,118188,4800,https://besteor.co/countries/ethiopia
+Fiji,FJ,fiji,,12,2,599,ChaadHR,599,599,8,0,115188,115188,,https://besteor.co/countries/fiji
+Finland,FI,finland,,54,10,199,Gloroots,599,699,19.8,3,122188,126988,4800,https://besteor.co/countries/finland
+France,FR,france,,63,11,199,Gloroots,599,699,42.5,1,144888,149688,4800,https://besteor.co/countries/france
+Gabon,GA,gabon,,20,1,599,ChaadHR,599,599,20.1,0,127288,127288,,https://besteor.co/countries/gabon
+Georgia,GE,georgia,,44,10,319,Team Up,549,699,2,0,105828,109188,3360,https://besteor.co/countries/georgia
+Germany,DE,germany,,67,11,199,Gloroots,599,699,21,1,123388,128188,4800,https://besteor.co/countries/germany
+Ghana,GH,ghana,,51,8,199,Gloroots,450,699,13,0,115388,120188,4800,https://besteor.co/countries/ghana
+Greece,GR,greece,,47,9,199,Gloroots,599,699,21.79,0,124178,128978,4800,https://besteor.co/countries/greece
+Guatemala,GT,guatemala,,40,9,199,Gloroots,599,699,12.67,0,115058,119858,4800,https://besteor.co/countries/guatemala
+Guyana,GY,guyana,,22,1,449,Skuad (Payoneer),449,449,8.4,0,113788,115588,1800,https://besteor.co/countries/guyana
+Honduras,HN,honduras,,36,6,549,Skuad (Payoneer),599,699,11.2,0,117788,118388,600,https://besteor.co/countries/honduras
+Hong Kong,HK,hong-kong,,56,9,199,Gloroots,599,699,5,0,107388,112188,4800,https://besteor.co/countries/hong-kong
+Hungary,HU,hungary,,50,9,199,Gloroots,599,699,13,0,115388,120188,4800,https://besteor.co/countries/hungary
+Iceland,IS,iceland,,31,5,599,ChaadHR,599,699,17.85,0,125038,125038,,https://besteor.co/countries/iceland
+India,IN,india,,66,10,99,Asanify,349,599,13,0,114188,120188,6000,https://besteor.co/countries/india
+Indonesia,ID,indonesia,,70,13,100,RainTech,299,599,10.24,0,111440,117428,5988,https://besteor.co/countries/indonesia
+Iraq,IQ,iraq,,16,1,599,Teamed,599,599,12,0,119188,119188,,https://besteor.co/countries/iraq
+Ireland,IE,ireland,,60,10,199,Gloroots,549,699,12.9,0,115288,120088,4800,https://besteor.co/countries/ireland
+Israel,IL,israel,,40,9,199,Gloroots,599,699,18.55,0,120938,125738,4800,https://besteor.co/countries/israel
+Italy,IT,italy,,57,9,199,Gloroots,599,699,30,0,132388,137188,4800,https://besteor.co/countries/italy
+Jamaica,JM,jamaica,,29,7,349,Employ Latam,599,699,12.5,0,116688,119688,3000,https://besteor.co/countries/jamaica
+Japan,JP,japan,,55,10,199,Gloroots,599,699,16,0,118388,123188,4800,https://besteor.co/countries/japan
+Jordan,JO,jordan,,35,5,349,Skuad (Payoneer),599,699,14.25,0,118438,121438,3000,https://besteor.co/countries/jordan
+Kazakhstan,KZ,kazakhstan,,38,4,299,ChaadHR,599,699,18.5,2,122088,125688,3600,https://besteor.co/countries/kazakhstan
+Kenya,KE,kenya,,71,11,150,Two Max Group,399,599,7.5,0,109300,114688,5388,https://besteor.co/countries/kenya
+Kuwait,KW,kuwait,,40,5,199,Gloroots,549,599,11.5,0,113888,118688,4800,https://besteor.co/countries/kuwait
+Kyrgyzstan,KG,kyrgyzstan,,25,3,499,Skuad (Payoneer),599,599,2.25,0,108238,109438,1200,https://besteor.co/countries/kyrgyzstan
+Laos,LA,laos,,15,1,299,ChaadHR,299,299,6,0,109588,113188,3600,https://besteor.co/countries/laos
+Latvia,LV,latvia,,44,7,199,Gloroots,599,699,23.59,0,125978,130778,4800,https://besteor.co/countries/latvia
+Lebanon,LB,lebanon,,30,4,349,Skuad (Payoneer),599,599,19,0,123188,126188,3000,https://besteor.co/countries/lebanon
+Liechtenstein,LI,liechtenstein,,14,1,599,ChaadHR,599,599,7.9,0,115088,115088,,https://besteor.co/countries/liechtenstein
+Lithuania,LT,lithuania,,48,7,199,Gloroots,599,699,1.77,0,104158,108958,4800,https://besteor.co/countries/lithuania
+Luxembourg,LU,luxembourg,,39,7,199,Gloroots,599,699,14,1,116388,121188,4800,https://besteor.co/countries/luxembourg
+Madagascar,MG,madagascar,,36,4,499,Skuad (Payoneer),599,699,19,0,124988,126188,1200,https://besteor.co/countries/madagascar
+Malawi,MW,malawi,,30,1,599,ChaadHR,599,599,10,0,117188,117188,,https://besteor.co/countries/malawi
+Malaysia,MY,malaysia,,71,11,199,Gloroots,299,599,13.95,0,116338,121138,4800,https://besteor.co/countries/malaysia
+Mali,ML,mali,,19,1,599,ChaadHR,599,599,18.9,0,126088,126088,,https://besteor.co/countries/mali
+Malta,MT,malta,,42,8,199,Gloroots,599,699,10,0,112388,117188,4800,https://besteor.co/countries/malta
+Mauritius,MU,mauritius,,39,6,499,Skuad (Payoneer),599,699,7,0,112988,114188,1200,https://besteor.co/countries/mauritius
+Mexico,MX,mexico,,72,13,199,Gloroots,400,699,28,1,130388,135188,4800,https://besteor.co/countries/mexico
+Moldova,MD,moldova,,33,7,249,Skuad (Payoneer),599,699,24,0,126988,131188,4200,https://besteor.co/countries/moldova
+Monaco,MC,monaco,,15,1,599,ChaadHR,599,599,31.9,0,139088,139088,,https://besteor.co/countries/monaco
+Mongolia,MN,mongolia,,22,4,599,ChaadHR,599,799,12.5,0,119688,119688,,https://besteor.co/countries/mongolia
+Montenegro,ME,montenegro,,33,6,299,Shor,599,699,0.5,0,104088,107688,3600,https://besteor.co/countries/montenegro
+Morocco,MA,morocco,,59,9,299,Shor,599,699,21.1,0,124688,128288,3600,https://besteor.co/countries/morocco
+Mozambique,MZ,mozambique,,36,4,599,ChaadHR,599,699,4,0,111188,111188,,https://besteor.co/countries/mozambique
+Myanmar,MM,myanmar,,14,2,199,Gloroots,249,299,3,0,105388,110188,4800,https://besteor.co/countries/myanmar
+Namibia,NA,namibia,,34,4,599,ChaadHR,599,699,0.9,0,108088,108088,,https://besteor.co/countries/namibia
+Nepal,NP,nepal,,32,6,299,ChaadHR,449,699,20,0,123588,127188,3600,https://besteor.co/countries/nepal
+Netherlands,NL,netherlands,,66,10,199,Gloroots,549,699,20,2,122388,127188,4800,https://besteor.co/countries/netherlands
+New Zealand,NZ,new-zealand,,53,9,199,Gloroots,599,699,4.19,0,106578,111378,4800,https://besteor.co/countries/new-zealand
+Nicaragua,NI,nicaragua,,27,7,349,Employ Latam,599,699,21.5,0,125688,128688,3000,https://besteor.co/countries/nicaragua
+Nigeria,NG,nigeria,,69,10,199,Gloroots,399,599,12,0,114388,119188,4800,https://besteor.co/countries/nigeria
+North Macedonia,MK,north-macedonia,,29,7,299,Shor,599,699,0,0,103588,107188,3600,https://besteor.co/countries/north-macedonia
+Norway,NO,norway,,51,9,199,Gloroots,599,699,16.1,0,118488,123288,4800,https://besteor.co/countries/norway
+Oman,OM,oman,,36,6,199,Gloroots,574,999,14.5,0,116888,121688,4800,https://besteor.co/countries/oman
+Pakistan,PK,pakistan,,49,9,120,e-square Global Partners,299,699,11,0,112440,118188,5748,https://besteor.co/countries/pakistan
+Panama,PA,panama,,37,8,199,Gloroots,599,699,14.75,0,117138,121938,4800,https://besteor.co/countries/panama
+Papua New Guinea,PG,papua-new-guinea,,14,0,,,,,8.4,0,,115588,,https://besteor.co/countries/papua-new-guinea
+Paraguay,PY,paraguay,,35,8,199,Gloroots,599,699,16.5,0,118888,123688,4800,https://besteor.co/countries/paraguay
+Peru,PE,peru,,52,9,199,Gloroots,599,699,9,0,111388,116188,4800,https://besteor.co/countries/peru
+Philippines,PH,philippines,,82,14,150,Comply.ph,299,599,14.5,0,116300,121688,5388,https://besteor.co/countries/philippines
+Poland,PL,poland,,69,12,199,Gloroots,499,699,20.8,1,123188,127988,4800,https://besteor.co/countries/poland
+Portugal,PT,portugal,,61,9,199,Gloroots,599,699,23.75,0,126138,130938,4800,https://besteor.co/countries/portugal
+Qatar,QA,qatar,,48,6,199,Gloroots,574,999,14,0,116388,121188,4800,https://besteor.co/countries/qatar
+Romania,RO,romania,,60,11,199,Gloroots,499,699,2.25,0,104638,109438,4800,https://besteor.co/countries/romania
+Russia,RU,russia,,2,0,,,,,30,1,,137188,,https://besteor.co/countries/russia
+Rwanda,RW,rwanda,,45,6,299,Shor,599,699,8.3,0,111888,115488,3600,https://besteor.co/countries/rwanda
+Saudi Arabia,SA,saudi-arabia,,63,8,199,Gloroots,599,999,11.75,0,114138,118938,4800,https://besteor.co/countries/saudi-arabia
+Senegal,SN,senegal,,42,5,449,Skuad (Payoneer),599,699,21,0,126388,128188,1800,https://besteor.co/countries/senegal
+Serbia,RS,serbia,,49,8,299,Shor,599,699,15.15,1,118738,122338,3600,https://besteor.co/countries/serbia
+Singapore,SG,singapore,,79,10,199,Gloroots,399,699,17,1,119388,124188,4800,https://besteor.co/countries/singapore
+Slovakia,SK,slovakia,,46,8,199,Gloroots,599,699,36.2,1,138588,143388,4800,https://besteor.co/countries/slovakia
+Slovenia,SI,slovenia,,38,8,199,Gloroots,599,699,17.1,0,119488,124288,4800,https://besteor.co/countries/slovenia
+South Africa,ZA,south-africa,,75,10,199,Gloroots,574,699,2,0,104388,109188,4800,https://besteor.co/countries/south-africa
+South Korea,KR,south-korea,,49,10,199,Gloroots,574,699,10.8,3,113188,117988,4800,https://besteor.co/countries/south-korea
+Spain,ES,spain,,66,10,199,Gloroots,549,699,31,2,133388,138188,4800,https://besteor.co/countries/spain
+Sri Lanka,LK,sri-lanka,,31,6,249,Skuad (Payoneer),599,699,15,0,117988,122188,4200,https://besteor.co/countries/sri-lanka
+Sweden,SE,sweden,,61,9,199,Gloroots,599,699,31.42,0,133808,138608,4800,https://besteor.co/countries/sweden
+Switzerland,CH,switzerland,,53,9,199,Gloroots,599,699,9.5,1,111888,116688,4800,https://besteor.co/countries/switzerland
+Taiwan,TW,taiwan,,56,11,235,Wanch,449,699,20.1,1,122920,127288,4368,https://besteor.co/countries/taiwan
+Tanzania,TZ,tanzania,,49,5,199,Gloroots,299,599,14,0,116388,121188,4800,https://besteor.co/countries/tanzania
+Thailand,TH,thailand,,68,10,199,Gloroots,324,699,5,0,107388,112188,4800,https://besteor.co/countries/thailand
+Togo,TG,togo,,22,0,,,,,17.5,0,,124688,,https://besteor.co/countries/togo
+Tunisia,TN,tunisia,,47,7,299,Skuad (Payoneer),599,699,17.07,0,120658,124258,3600,https://besteor.co/countries/tunisia
+Turkey,TR,turkey,,57,10,199,Gloroots,549,699,23.75,2,126138,130938,4800,https://besteor.co/countries/turkey
+Uganda,UG,uganda,,49,7,199,Gloroots,599,699,10,0,112388,117188,4800,https://besteor.co/countries/uganda
+Ukraine,UA,ukraine,,37,8,399,Asanify,599,799,22,1,126788,129188,2400,https://besteor.co/countries/ukraine
+United Arab Emirates,AE,united-arab-emirates,,79,12,199,Gloroots,499,699,0,0,102388,107188,4800,https://besteor.co/countries/united-arab-emirates
+United Kingdom,GB,united-kingdom,,75,12,199,Gloroots,549,699,16,0,118388,123188,4800,https://besteor.co/countries/united-kingdom
+United States,US,united-states,,66,9,199,Gloroots,599,699,9,1,111388,116188,4800,https://besteor.co/countries/united-states
+Uruguay,UY,uruguay,,44,10,199,Gloroots,574,699,12.625,0,115013,119813,4800,https://besteor.co/countries/uruguay
+Uzbekistan,UZ,uzbekistan,,35,3,599,Deel,599,699,12,0,119188,119188,,https://besteor.co/countries/uzbekistan
+Venezuela,VE,venezuela,,10,1,400,Europortage,400,400,13,0,117800,120188,2388,https://besteor.co/countries/venezuela
+Vietnam,VN,vietnam,,66,13,199,EORVietnam.co,349,599,21.5,1,123888,128688,4800,https://besteor.co/countries/vietnam
+Zambia,ZM,zambia,,37,3,599,Deel,599,699,6.5,0,113688,113688,,https://besteor.co/countries/zambia
+Zimbabwe,ZW,zimbabwe,,29,1,599,Remote,599,599,4.5,0,111688,111688,,https://besteor.co/countries/zimbabwe
